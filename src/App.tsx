@@ -3,6 +3,7 @@ import {
   AlertCircle,
   Check,
   ChevronRight,
+  CircleHelp,
   FileUp,
   Layers,
   ListChecks,
@@ -36,6 +37,7 @@ import { Layers as LayerPanel, ItemBrowser, SearchResults } from './ui/Layers'
 import { Dialog, ImportDialog, Progress, ReportDetails, SaveBanner } from './ui/Saves'
 import { Details, EditPin, RoutePanel } from './ui/Details'
 import { Settings } from './ui/Settings'
+import { SaveGuide } from './ui/SaveGuide'
 
 const seed: Report | null = JSON.parse(document.getElementById('atlas-seed')?.textContent ?? 'null')
 const storageKey = 'leonida.atlas.v1' + (seed ? '.personal' : '')
@@ -44,7 +46,7 @@ type Tab = 'layers' | 'progress' | 'route'
 type Toast = { message: string; error?: boolean; undo?: Profile }
 type Modal =
   | { kind: 'reports'; batch: ScanBatch }
-  | { kind: 'settings' | 'summary' }
+  | { kind: 'settings' | 'summary' | 'save-guide' }
   | { kind: 'pin'; pin: Pin }
   | { kind: 'restore'; data: Profile }
 function loadProfile() {
@@ -366,6 +368,7 @@ export function App() {
     return () => window.removeEventListener('keydown', onKey)
   }, [modal, query, current, scope])
   const summary = () => setModal({ kind: 'summary' })
+  const saveGuide = () => setModal({ kind: 'save-guide' })
   const showSearch = !!query.trim()
   const notification = toast && (
     <div role={toast.error ? 'alert' : 'status'} className={'toast glass ' + (toast.error ? 'error' : '')}>
@@ -571,6 +574,14 @@ export function App() {
                 <MapPin size={14} />
                 {visible.length.toLocaleString()} spots
               </span>
+              <button
+                className="save-guide-link"
+                onClick={saveGuide}
+                title="Get a decrypted save with GarlicTransfer"
+              >
+                <CircleHelp size={15} />
+                Save guide
+              </button>
               <button onClick={load}>
                 <FileUp size={15} />
                 Import save
@@ -627,11 +638,13 @@ export function App() {
           </div>
         </Dialog>
       )}
+      {modal?.kind === 'save-guide' && <SaveGuide close={close} importSave={load} />}
       {modal?.kind === 'settings' && (
         <Settings
           profile={profile}
           close={close}
           importSave={load}
+          saveGuide={saveGuide}
           labels={() => patch({ labels: !profile.labels })}
           restore={() => {
             close()

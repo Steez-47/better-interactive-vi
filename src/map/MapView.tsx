@@ -62,6 +62,7 @@ function Controls({
   zoomBy,
   focus,
   offline,
+  retry,
 }: {
   map: L.Map
   props: Props
@@ -69,6 +70,7 @@ function Controls({
   zoomBy: (delta: number) => void
   focus: MapControl['focus']
   offline: boolean
+  retry: () => void
 }) {
   const [open, setOpen] = useState(false)
   const [Icon, title] = layers[props.basemap]
@@ -159,7 +161,7 @@ function Controls({
       </div>
       {offline && (
         <div className="offline" role="status">
-          Imagery unavailable · Showing offline roads
+          Some map detail is unavailable. <button onClick={retry}>Retry imagery</button>
         </div>
       )}
       <footer className="attribution">
@@ -183,7 +185,8 @@ export const MapView = forwardRef<MapControl, Props>(function MapView(props, ref
   const container = useRef<HTMLDivElement>(null)
   const [map, setMap] = useState<L.Map>()
   const [view, setView] = useState<Viewport>()
-  const [fallback, setFallback] = useState(false)
+  const [missing, setMissing] = useState(false)
+  const tiles = useRef<AtlasTiles | null>(null)
   const camera = useRef<ReturnType<typeof attachCamera> | null>(null)
   const live = useRef(props)
   live.current = props
@@ -283,16 +286,16 @@ export const MapView = forwardRef<MapControl, Props>(function MapView(props, ref
     if (map) map.setMaxBounds(viewLimits(map.getZoom(), inset))
   }, [map, inset])
   useEffect(() => {
-    setFallback(false)
-  }, [props.basemap])
-  useEffect(() => {
     if (!map) return
-    const base = new AtlasTiles(fallback ? 'roads' : props.basemap, () => setFallback(true))
+    setMissing(false)
+    const base = new AtlasTiles(props.basemap, setMissing)
+    tiles.current = base
     base.addTo(map)
     return () => {
+      tiles.current = null
       base.remove()
     }
-  }, [map, props.basemap, fallback])
+  }, [map, props.basemap])
   useEffect(() => {
     if (!map || !props.trip) return
     const lines = L.layerGroup()
@@ -320,7 +323,7 @@ export const MapView = forwardRef<MapControl, Props>(function MapView(props, ref
       <div
         ref={container}
         className="world"
-        data-style={fallback ? 'roads' : props.basemap}
+        data-style={props.basemap}
         role="region"
         aria-label="Interactive map of Leonida"
       />
@@ -352,7 +355,8 @@ export const MapView = forwardRef<MapControl, Props>(function MapView(props, ref
             }}
             zoomBy={(delta) => camera.current?.zoomBy(delta)}
             focus={focus}
-            offline={fallback}
+            offline={missing}
+            retry={() => tiles.current?.retry()}
           />
           <div className="map-scale">
             <span style={{ width: legend / unit }}>

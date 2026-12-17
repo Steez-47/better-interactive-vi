@@ -6,14 +6,14 @@ import { assert, MAX_ARCHIVE, MAX_SAVE, readBlocks, readStats } from './jsav'
 
 export type { Report, Evidence } from './collectibles'
 export type Input = { name: string; bytes: Uint8Array }
-export type ScanBatch = { reports: Report[]; skipped: string[] }
+export type ScanBatch = { reports: Report[]; skipped: string[]; singleSlotZip: boolean }
+const isZip = ({ bytes }: Input) => bytes[0] === 80 && bytes[1] === 75
 const basename = (path: string) => path.split(/[\\/]/).pop() || 'Story save'
 const slotName = /^(SARC\d{4}|memory\.dat)$/i
 
 function candidates(input: Input, remaining: number): Input[] {
   const { bytes, name } = input
-  const zipped = bytes[0] === 80 && bytes[1] === 75
-  if (!zipped) return [{ name: basename(name), bytes }]
+  if (!isZip(input)) return [{ name: basename(name), bytes }]
   assert(
     bytes.length <= MAX_ARCHIVE,
     'The ZIP exceeds 256 MB. Select the decrypted story files individually.',
@@ -36,7 +36,7 @@ function candidates(input: Input, remaining: number): Input[] {
   const saves = Object.entries(entries).map(([path, bytes]) => ({ name: basename(path), bytes }))
   assert(
     saves.length,
-    'No decrypted SARC slots or memory.dat found. Choose the Export All Decrypted ZIP, not the console backup.',
+    'No decrypted SARC slots or memory.dat found. In GarlicTransfer, choose Decrypt all and export on the GTA VI game row.',
   )
   return saves
 }
@@ -104,7 +104,8 @@ export function scanFiles(files: Input[]): ScanBatch {
       if (report.timestamp) rememberPositions(history, containers)
     i = end
   }
-  return { reports: slots.reverse().map((s) => s.report), skipped }
+  const singleSlotZip = slots.length === 1 && files.length === 1 && isZip(files[0])
+  return { reports: slots.reverse().map((s) => s.report), skipped, singleSlotZip }
 }
 
 export function slotLabel(name: string) {

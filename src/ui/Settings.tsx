@@ -4,7 +4,7 @@ import garageNotice from '../../notices/save-garage-NOTICE.txt?raw'
 import garageLicense from '../../notices/save-garage-LICENSE.txt?raw'
 import { CardCredit } from './Credits'
 import { useState } from 'react'
-import { Check, Circle, Download, FileUp, Trash2 } from 'lucide-react'
+import { Check, Circle, CircleHelp, Download, FileUp, Trash2 } from 'lucide-react'
 import { Dialog } from './Saves'
 import { downloadBackup, type Profile } from '../progress'
 
@@ -15,6 +15,7 @@ export function Settings({
   reset,
   restore,
   importSave,
+  saveGuide,
 }: {
   profile: Profile
   close: () => void
@@ -22,6 +23,7 @@ export function Settings({
   reset: () => void
   restore: () => void
   importSave: () => void
+  saveGuide: () => void
 }) {
   const [confirm, setConfirm] = useState(false)
   return (
@@ -60,10 +62,14 @@ export function Settings({
           </p>
         )}
         <div className="section-label">Importing a save</div>
+        <button className="setting" onClick={saveGuide}>
+          <CircleHelp />
+          Get a decrypted save with GarlicTransfer
+        </button>
         <p>
           Choose the decrypted ZIP, individual SARC files or memory.dat. Use Compare saves to see new finds
-          before applying a slot. The slot with the newest in-game timestamp is selected first. The original
-          files are never uploaded or edited.
+          before applying a slot. The slot with the newest in-game timestamp is selected first. Leonida Atlas
+          never uploads or edits your save files.
         </p>
         <p>
           Icons, street imagery, location photos and optional wildlife positions load from public map servers.

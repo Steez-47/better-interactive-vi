@@ -567,6 +567,11 @@ strong {
   top: 76px;
   bottom: auto;
 }
+.offline button {
+  color: var(--mint);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .storage-warn {
   color: #ffd397;
   bottom: 68px;
@@ -1033,6 +1038,12 @@ strong {
   font-size: 12px;
   color: var(--mint);
   height: 100%;
+}
+.side-foot .save-guide-link {
+  color: var(--soft);
+}
+.side-foot .save-guide-link:hover {
+  color: var(--mint);
 }
 
 /* Browsing, progress, and route planning */
@@ -1613,6 +1624,40 @@ dialog::backdrop {
 .settings .section-label {
   margin-top: 8px;
 }
+dialog:has(.save-guide) {
+  width: min(550px, calc(100% - 26px));
+}
+.save-guide ol {
+  padding-left: 21px;
+  margin: 16px 0;
+  font-size: 13px;
+  color: var(--soft);
+  line-height: 1.6;
+}
+.save-guide li {
+  padding-left: 5px;
+}
+.save-guide li + li {
+  margin-top: 12px;
+}
+.save-guide strong,
+.save-guide b {
+  color: var(--ink);
+}
+.save-guide li::marker,
+.save-guide a {
+  color: var(--mint);
+  font-weight: 800;
+}
+.save-guide > p:first-child {
+  padding: 11px 14px;
+  border-radius: 10px;
+  background: #67ebcc0f;
+}
+.save-guide > p:last-child {
+  font-size: 12px;
+  color: var(--muted);
+}
 .setting {
   min-height: 42px;
   font-size: 13px;
@@ -2143,6 +2188,12 @@ dialog::backdrop {
   }
 }
 @media (max-width: 365px) {
+  .side-foot {
+    padding: 0 11px;
+  }
+  .side-foot .save-guide-link svg {
+    display: none;
+  }
   .mode-switch button {
     padding: 0 6px;
     font-size: 11px;

@@ -14,16 +14,20 @@ Find collectibles across Leonida, mark what you’ve found and plan a route to w
 
 ## Import a PS5 save
 
+**[Get a decrypted ZIP with GarlicTransfer](docs/guide.md#get-a-decrypted-zip-with-garlictransfer)** or open **Save guide** beside **Import save** on the map. A standard PS5 can use GarlicTransfer’s remote option, which sends the save to a GarlicSaves volunteer console for decryption. The map itself reads the resulting file locally.
+
+For a complete export, download all GTA VI saves for your profile. In GarlicTransfer’s **Library**, open the menu on the **Grand Theft Auto VI** game row and choose **Decrypt all and export**. An individual save’s menu gives you just that slot.
+
 Choose **Import PS5 save** or drop a decrypted ZIP, `SARC####` file or `memory.dat` onto the map. The scanner supports **decrypted JSAV v3 story saves**. Encrypted console backups and disk images are unsupported.
 
 The scanner selects the newest slot by its in-game timestamp. Compare slots, review the preview and choose **Add ticks only** to keep manual checks. **Sync with save** can clear checks for items the save can rule out. You can undo either import. [See which items the scanner can identify](docs/guide.md#what-the-scanner-can-establish).
 
 ## Privacy and offline use
 
-- **Save files stay on your device.** The scanner reads them without uploading or editing them. The browser stores a progress summary, checklist, saved position, settings, pins and route locally.
+- **Atlas scans files locally.** The scanner reads your saves without uploading or editing them. The browser stores a progress summary, checklist, saved position, settings, pins and route locally.
 - **Back up your progress** in **Settings & data → Export map backup** before clearing browser data or moving between the website, a downloaded copy or another browser. Restore the JSON through Settings or drop it onto the map.
 - **Download the offline map** from **Settings & data** on the website. Open the HTML file directly in a browser. It starts with an empty checklist. The street network, route planner, location catalogue and save scanner work offline.
-- **Online imagery** comes from external map servers. Day and Night tiles, marker icons, photos and wildlife requests can reveal which areas or items you view. The map uses built-in symbols and roads when imagery is unavailable.
+- **Online imagery** comes from external map servers. Day and Night tiles, marker icons, photos and wildlife requests can reveal which areas or items you view. The map keeps the clearest available image while you zoom and fills gaps with roads when needed. Select **Retry imagery** to reload missing detail.
 
 If you [report a problem](https://github.com/Steez-47/better-interactive-vi/issues), include the browser, steps and error message. Keep saves, private HTML files, scan reports and backups out of public issues.
 

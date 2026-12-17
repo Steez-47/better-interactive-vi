@@ -396,6 +396,12 @@ export function ImportDialog({
                 <b>{r.name}</b> · {slotLabel(r.name)}
               </div>
               <small>{savedAt(r.timestamp)}</small>
+              {batch.singleSlotZip && (
+                <p className="explain">
+                  One readable save in this ZIP. For every slot, choose{' '}
+                  <strong>Decrypt all and export</strong> on the GTA VI game row in GarlicTransfer.
+                </p>
+              )}
             </div>
             <ReportDetails r={r} />
             <CompareSaves selected={r} others={comparison} key={index} />

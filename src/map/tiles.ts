@@ -4,6 +4,7 @@ import type { XY } from '../catalog'
 import urls from '../../data/tiles.json' with { type: 'json' }
 import roadData from '../../data/roads.gz?inline'
 import { RoadNetwork } from './network'
+import { MapArchive } from './archive'
 import { LEFT, TOP, UNIT } from './geometry'
 import { paintRoads, type TilePosition } from './streets'
 import StreetWorker from './streets.worker?worker&inline'
@@ -24,7 +25,21 @@ export const bounds = L.latLngBounds([
 ])
 export const home = { x: -55, y: 40 }
 export const land = L.latLngBounds(latLng({ x: -9500, y: -8400 }), latLng({ x: 4100, y: 10500 }))
-const archives = { night: new PMTiles(urls.night), day: new PMTiles(urls.day) }
+type Imagery = Exclude<Style, 'roads'>
+const archives: Partial<Record<Imagery, Promise<PMTiles>>> = {}
+
+async function openArchive(style: Imagery) {
+  const archive = new PMTiles(new MapArchive(urls[style]))
+  try {
+    await archive.getHeader()
+    return archive
+  } catch (error) {
+    // PMTiles caches even rejected header promises. Retry a failed open
+    // from scratch, but keep a good index when only a tile request fails.
+    delete archives[style]
+    throw error
+  }
+}
 
 function decode(text: string) {
   const encoded = atob(text)
@@ -64,15 +79,21 @@ function cachedImage(key: string, load: () => Promise<ImageBitmap | undefined>) 
   return result
 }
 
-function bitmap(archive: PMTiles, zoom: number, x: number, y: number) {
-  const key = [archive.source.getKey(), zoom, x, y].join('/')
+function bitmap(style: Imagery, coords: L.Coords, zoom: number, cachedOnly = false) {
+  const factor = 2 ** (coords.z - zoom)
+  const offset = 127 * 2 ** zoom
+  const x = Math.floor(coords.x / factor) + offset
+  const y = Math.floor(coords.y / factor) + offset
+  const key = [style, zoom, x, y].join('/')
+  if (cachedOnly) return decoded.get(key)
   return cachedImage(key, async () => {
+    const archive =
+      style === 'night' && overview && zoom <= 5 ? overview : await (archives[style] ??= openArchive(style))
     const response = await archive.getZxy(zoom + 8, x, y)
-    if (!response) return
+    if (!response) throw new Error('No imagery at this location.')
     const image = await createImageBitmap(new Blob([response.data], { type: 'image/jpeg' }))
-    if (archive === archives.day) return image
-    // Apply the night contrast once. Filtering every visible map tile
-    // during each zoom frame otherwise requires a new compositing pass.
+    if (style === 'day') return image
+    // Apply the night contrast once per decoded tile.
     const tile = document.createElement('canvas')
     tile.width = image.width
     tile.height = image.height
@@ -84,32 +105,23 @@ function bitmap(archive: PMTiles, zoom: number, x: number, y: number) {
   })
 }
 
-async function drawImage(canvas: HTMLCanvasElement, coords: L.Coords, archive: PMTiles, zoom = coords.z) {
-  const offset = 127 * 2 ** zoom,
-    factor = 2 ** (coords.z - zoom)
-  const image = await bitmap(
-    archive,
-    zoom,
-    Math.floor(coords.x / factor) + offset,
-    Math.floor(coords.y / factor) + offset,
-  )
-  if (!image || !canvas.isConnected) return false
+function drawImage(canvas: HTMLCanvasElement, coords: L.Coords, image: ImageBitmap, zoom: number) {
+  const factor = 2 ** (coords.z - zoom)
   const width = image.width / factor,
     height = image.height / factor
-  canvas
-    .getContext('2d')!
-    .drawImage(
-      image,
-      (coords.x % factor) * width,
-      (coords.y % factor) * height,
-      width,
-      height,
-      0,
-      0,
-      canvas.width,
-      canvas.height,
-    )
-  return true
+  const ctx = canvas.getContext('2d')!
+  ctx.resetTransform()
+  ctx.drawImage(
+    image,
+    (coords.x % factor) * width,
+    (coords.y % factor) * height,
+    width,
+    height,
+    0,
+    0,
+    canvas.width,
+    canvas.height,
+  )
 }
 
 // Rendering thousands of road segments at once can stall the next zoom
@@ -162,84 +174,133 @@ async function streetTile(canvas: HTMLCanvasElement, coords: L.Coords, show = ()
 
 export class AtlasTiles extends L.GridLayer {
   private stopped = false
-  private settled?: Promise<void>
+  private failed = new Map<HTMLElement, () => void>()
+  private retryDelay?: Promise<void>
+
   constructor(
     private style: Style,
-    private unavailable: () => void,
+    private unavailable: (missing: boolean) => void,
   ) {
     super({
       tileSize: 256,
       minZoom: 0,
       maxZoom: 10,
+      // The imagery ends at PMTiles z16. Leaflet scales the same native
+      // tiles for the final zoom step, even with fractional wheel input.
       maxNativeZoom: 8,
       noWrap: true,
       bounds,
       keepBuffer: 1,
       updateWhenIdle: true,
+      updateWhenZooming: false,
       className: 'map-' + style,
     })
+    this.on('tileunload', ({ tile }) => {
+      if (this.failed.delete(tile) && !this.failed.size && !this.stopped) this.unavailable(false)
+    })
   }
+
+  retry = () => {
+    if (!this.failed.size) return
+    const pending = [...this.failed.values()]
+    this.failed.clear()
+    this.unavailable(false)
+    for (const retry of pending) retry()
+  }
+
+  onAdd(map: L.Map) {
+    this.stopped = false
+    window.addEventListener('online', this.retry)
+    return super.onAdd(map)
+  }
+
+  onRemove(map: L.Map) {
+    this.stopped = true
+    window.removeEventListener('online', this.retry)
+    this.failed.clear()
+    return super.onRemove(map)
+  }
+
   protected createTile(coords: L.Coords, done: L.DoneCallback) {
     const canvas = document.createElement('canvas')
     canvas.width = canvas.height = 256
-    if (this.style === 'roads') {
+    const style = this.style
+    const live = () => !this.stopped && canvas.isConnected
+    if (style === 'roads') {
       streetTile(canvas, coords).then(() => {
-        if (!this.stopped && canvas.isConnected) done(undefined, canvas)
+        if (live()) done(undefined, canvas)
       })
       return canvas
     }
-    // When zooming in, paint a crop immediately, then refine it in place.
-    // The private overview never makes a network request at map zoom 5 or below.
-    const cached = this.style === 'night' && overview
-    const archive = archives[this.style]
+
     let ready = false
+    let quality = -1
     const show = () => {
-      if (ready || this.stopped || !canvas.isConnected) return
+      if (ready || !live()) return
       ready = true
       done(undefined, canvas)
     }
-    const timer = setTimeout(() => {
-      if (!ready && !this.stopped && canvas.isConnected) {
-        streetTile(canvas, coords, () => !ready && !this.stopped).then(show)
-      }
-    }, 550)
-    const paint = async () => {
-      if (cached && (await drawImage(canvas, coords, cached, Math.min(5, coords.z)))) {
-        show()
-        if (coords.z <= 5 || !navigator.onLine || this.stopped) return
-        // The local crop covers intermediate zoom levels. Download detail
-        // only for the level where the wheel or pinch gesture actually ends.
-        const map = this._map
-        if (map.getContainer().classList.contains('in-motion')) {
-          this.settled ??= new Promise<void>((resolve) => {
-            map.once('moveend', () => {
-              this.settled = undefined
+    const paint = (image: ImageBitmap | undefined, level: number) => {
+      // Old previews, failed neighbours and the street worker must never
+      // replace sharper imagery, irrespective of completion order.
+      if (!image || !live() || quality >= level) return
+      quality = level
+      drawImage(canvas, coords, image, level)
+      canvas.dataset.quality = level === coords.z ? 'detail' : 'preview'
+      show()
+    }
+    const streets = async () => {
+      if (!live() || quality >= 0) return
+      await streetTile(canvas, coords, () => live() && quality < 0)
+      if (!live() || quality >= 0) return
+      quality = 0
+      canvas.dataset.quality = 'roads'
+      show()
+    }
+
+    const preview = (z: number, cachedOnly = false) =>
+      bitmap(style, coords, z, cachedOnly)?.then(
+        (image) => paint(image, z),
+        () => {},
+      )
+    const load = async (retryOnce: boolean) => {
+      if (!live()) return
+      const timer = setTimeout(streets, 1200)
+      try {
+        const image = await bitmap(style, coords, coords.z)
+        paint(image, coords.z)
+      } catch {
+        if (!live()) return
+        if (retryOnce && navigator.onLine) {
+          // A jump to a distant marker or a style change can leave only
+          // the island overview. Recover a city-scale crop for that area.
+          if (coords.z > 5 && quality < 5 && archives[style]) preview(5)
+          // Let all tiles in a failed range retry together in one batch.
+          this.retryDelay ??= new Promise((resolve) => {
+            setTimeout(() => {
+              this.retryDelay = undefined
               resolve()
-            })
+            }, 600)
           })
-          await this.settled
+          void this.retryDelay.then(() => load(false))
+        } else {
+          this.failed.set(canvas, () => void load(false))
+          this.unavailable(true)
         }
-        if (this.stopped || coords.z !== Math.min(8, Math.round(map.getZoom()))) return
+        await streets()
+      } finally {
+        clearTimeout(timer)
       }
-      if (this.stopped || !canvas.isConnected) return
-      if (!(await drawImage(canvas, coords, archive)) && !ready && canvas.isConnected)
-        await streetTile(canvas, coords)
     }
     // Leaflet attaches the tile synchronously after createTile returns.
-    queueMicrotask(() =>
-      paint()
-        .catch(() => {
-          if (!this.stopped && canvas.isConnected && !(cached && ready)) this.unavailable()
-        })
-        .finally(() => {
-          clearTimeout(timer)
-          show()
-        }),
-    )
+    queueMicrotask(() => {
+      if (!live()) return
+      // Carry the best available parent through the zoom. The small
+      // overview comes from the first remote range or the private build.
+      const low = style === 'night' && overview ? 5 : 1
+      for (let z = coords.z - 1; z >= low; z--) preview(z, z !== low)
+      void load(true)
+    })
     return canvas
-  }
-  onRemove(map: L.Map) {
-    this.stopped = true
-    return super.onRemove(map)
   }
 }

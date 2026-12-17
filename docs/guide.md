@@ -2,6 +2,19 @@
 
 [Open the map](https://steez-47.github.io/better-interactive-vi/) · [Project overview](../README.md)
 
+## Get a decrypted ZIP with GarlicTransfer
+
+You can use a standard PS5 and a PC on the same network. [GarlicTransfer](https://github.com/earthonion/GarlicTransfer#readme) is a separate desktop tool. Its [remote option](https://github.com/earthonion/GarlicTransfer/blob/v0.4.28/electron/index.html#L705-L739) connects to a GarlicSaves volunteer console for decryption, so you do not need a jailbroken PS5 of your own. **The save leaves your PC for this step.** Leonida Atlas only needs the resulting ZIP and reads it in your browser. If you prefer to avoid remote processing, you can track finds manually.
+
+1. **Prepare the console.** Save your game, close GTA VI and leave your PS5 on the home screen. GarlicTransfer calls for current PS5 system software. Connect the console and PC to the same network using Wi-Fi or Ethernet.
+2. **Authorize the desktop app.** Get the [official GarlicTransfer release](https://github.com/earthonion/GarlicTransfer/releases/latest) for your PC. Under **Settings → Oracle**, enable the remote option and select **Authorize this installation**. Sign in to [GarlicSaves](https://garlicsaves.com/), verify the code matches and approve the request. The [hosted queue](https://garlictransfer.com/#faq) can be busy or temporarily closed.
+3. **Connect to your own PS5.** In **Console**, choose **Find PlayStations** and select your console. Follow the [pairing prompts](https://github.com/earthonion/GarlicTransfer#download-saves) for your profile. If requested, the numeric account ID is different from your online name. Keep account details and authorization codes private.
+4. **Copy the whole game’s saves.** In **Download**, choose **Browse Console Saves**. If the app asks, briefly press the console’s power button and release it at the first beep. Select all Grand Theft Auto VI saves for your user and choose **Download selected**. Wait for completion, then finish the download session as prompted. These copies are still encrypted.
+5. **Export every slot.** In **Library**, open the menu beside the **Grand Theft Auto VI** game title. Choose **Decrypt all and export** and save the ZIP to your PC. [GarlicTransfer’s game and file menus](https://github.com/earthonion/GarlicTransfer/blob/v0.4.28/electron/my_saves.js#L666-L749) have similar names. **Decrypt and export** on an individual file includes only that slot. **Export all** keeps the original encryption.
+6. **Check the ZIP in Atlas.** Drop it onto the map without unzipping it. Look for the slot count, in-game date, story percentage and **Newest** badge before applying. If only one slot appears and you expected several, repeat step 5 from the game title and check you chose the new ZIP.
+
+Keep your original saves on the console and keep the export private. You can skip all editing, deletion and upload steps.
+
 ## Import progress in the browser
 
 1. Choose **Import save**, or drop an exported decrypted ZIP, one or more SARC slots, or `memory.dat` onto the map. A full export is best when a few containers need coordinates from earlier saves.
@@ -21,7 +34,8 @@ Encrypted PS5 backups and disk images cannot be scanned. The reader accepts decr
 - Under **Exploration**, enable **Cocaine Flamingos** to see the pink flamingos. Use the eye button to isolate a layer. The default layers show gold cards and WAiNK locations. Some WAiNK categories share artwork. Icons shrink as you zoom into a street. Select a spot up close to see its exact position marked by a white dot. Crowded island overviews also use smaller icons to keep the map readable.
 - Under **Progress**, inspect your collection, vehicle and animal compendium entries, and region discovery flags. A compendium entry may link to possible spawn locations. It cannot prove where you found something.
 - Use the crosshair to return to the saved position. Right-click the map or use the pin button to add a personal note. Add individual stops to a route or select **Add 5 nearest remaining**. The latter selects remaining items from active layers by straight-line proximity, excluding duplicates. The route follows the bundled directed road graph where possible. Dashed sections are estimates that can cross obstacles or water.
-- Switch between **Night**, **Day** and **Roads**. Roads, routes, the core location catalogue and the scanner work offline. Day imagery, high-resolution night tiles, location photos and wildlife coordinates use external map servers. The personal copy caches the map icons for offline use. The unseeded copy loads them as needed and uses built-in symbols if the server is unreachable. The personal overview uses a pinned, checked range of the public night archive. If it cannot be cached, the street network remains available.
+- Switch between **Night**, **Day** and **Roads**. Night and Day keep the previous image visible during zoom and sharpen it when detail arrives. The closest zoom magnifies the highest available resolution. If a tile fails, the map keeps a lower-resolution image or shows roads in that area. Use **Retry imagery** to try again. The map also retries when the browser reconnects.
+- Roads, routes, the core location catalogue and the scanner work offline. Imagery, location photos and wildlife coordinates use external map servers. The personal copy caches icons and, when available, a checked overview of the night map. The public copy loads icons on demand and uses built-in symbols offline.
 
 ## What the scanner can establish
 

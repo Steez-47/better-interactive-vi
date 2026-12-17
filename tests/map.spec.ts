@@ -2,7 +2,8 @@ import { test, expect, type Page } from '@playwright/test'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { readFile } from 'node:fs/promises'
-import { bundle, cardKeys } from './fixture'
+import { zipSync } from 'fflate'
+import { bundle, cardKeys, makeSlot } from './fixture'
 import { byId, byKey, itemId } from '../src/catalog'
 import { parseProfile } from '../src/progress'
 
@@ -29,6 +30,36 @@ test.beforeEach(async ({ page }) => {
 })
 test.afterEach(({ page }) => {
   expect(errors.get(page)).toEqual([])
+})
+
+test('the save guide opens the ZIP picker and explains a single-slot export', async ({ page }) => {
+  await button(page, 'Save guide').click()
+  const guide = page.locator('.save-guide')
+  await expect(guide).toContainText('volunteer console')
+  await expect(guide).toContainText('Decrypt all and export')
+  await expect(guide.getByRole('link', { name: 'GarlicTransfer' })).toHaveAttribute(
+    'href',
+    'https://github.com/earthonion/GarlicTransfer/releases/latest',
+  )
+  const selection = page.waitForEvent('filechooser')
+  await button(page, 'Choose decrypted ZIP').click()
+  await (
+    await selection
+  ).setFiles({
+    name: 'single.zip',
+    mimeType: 'application/zip',
+    buffer: Buffer.from(zipSync({ 'root/SARC0000': makeSlot() })),
+  })
+  await expect(page.locator('.picked')).toContainText('SARC0000')
+  await expect(page.locator('.picked')).toContainText('One readable save in this ZIP')
+  await button(page, 'Cancel').click()
+  await button(page, 'Settings and data').click()
+  await button(page, 'Get a decrypted save with GarlicTransfer').click()
+  await expect(guide).toBeVisible()
+  await button(page, 'Close dialog').click()
+  await load(page)
+  await expect(page.locator('.picked')).toContainText('memory.dat')
+  await expect(page.locator('.picked .explain')).toHaveCount(0)
 })
 
 test('previews the newest slot, applies just its records, persists and warns on older imports', async ({
@@ -172,6 +203,10 @@ test.describe('small touch layout', () => {
   test.use({ viewport: { width: 320, height: 568 }, hasTouch: true })
   test('import, review and navigate on a narrow phone', async ({ page }) => {
     await button(page, 'Open map menu').click()
+    await button(page, 'Save guide').click()
+    await expect(button(page, 'Choose decrypted ZIP')).toBeInViewport()
+    expect(await page.locator('.save-guide').evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true)
+    await button(page, 'Close dialog').click()
     await load(page)
     await expect(page.locator('.slot-scroll')).toBeVisible()
     await expect(button(page, 'Apply progress')).toBeInViewport()
