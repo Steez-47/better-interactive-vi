@@ -1,0 +1,1180 @@
+{
+  "categories": {
+    "native_gun_stores": "ammu_nations_blip",
+    "native_shops": "casual_street_blip",
+    "native_hair_beauty": "hair_beauty_blip",
+    "native_tattoos": "tattoos_blip",
+    "native_classified_sportswear": "casual_street_blip",
+    "native_classified_casual_street": "casual_street_blip",
+    "native_classified_footwear": "casual_street_blip",
+    "native_classified_souvenir_swimwear": "casual_street_blip",
+    "native_region_thrift": "thrift_blip",
+    "keypad_doors": "blip_door",
+    "native_vehicle_spawns": "standout_vehicles_blip",
+    "native_keypad_safes": "safes_blip",
+    "native_vehicle_model_edd516c6": "standout_vehicles_blip",
+    "native_vehicle_model_36f2d2cf": "standout_vehicles_blip",
+    "native_vehicle_model_8a6354b8": "standout_vehicles_blip",
+    "native_vehicle_model_fa9d4065": "standout_vehicles_blip",
+    "native_vehicle_model_cc891feb": "standout_vehicles_blip",
+    "native_vehicle_model_3c4e2113": "standout_vehicles_blip",
+    "native_vehicle_model_14d69010": "standout_vehicles_blip",
+    "native_vehicle_model_e2234987": "standout_vehicles_blip",
+    "native_vehicle_model_a6a7128a": "standout_vehicles_blip",
+    "native_vehicle_model_cb84df29": "standout_vehicles_blip",
+    "native_vehicle_model_59e0fbf3": "standout_vehicles_blip",
+    "native_vehicle_model_56d42971": "standout_vehicles_blip",
+    "native_vehicle_model_6882fa73": "standout_vehicles_blip",
+    "native_vehicle_model_17420102": "standout_vehicles_blip",
+    "native_vehicle_model_44546439": "standout_vehicles_blip",
+    "native_vehicle_model_fd128dfd": "standout_vehicles_blip",
+    "native_vehicle_model_81634188": "standout_vehicles_blip",
+    "native_vehicle_model_831a21d5": "standout_vehicles_blip",
+    "native_vehicle_model_f8d48e7a": "standout_vehicles_blip",
+    "native_vehicle_model_1779bdf3": "standout_vehicles_blip",
+    "native_vehicle_model_b12314e0": "standout_vehicles_blip",
+    "native_vehicle_model_62d848c4": "standout_vehicles_blip",
+    "native_vehicle_model_0a90ed5c": "standout_vehicles_blip",
+    "native_vehicle_model_cf37bcc3": "standout_vehicles_blip",
+    "native_vehicle_model_f26ceff9": "standout_vehicles_blip",
+    "native_vehicle_model_dff0594c": "standout_vehicles_blip",
+    "native_vehicle_model_3e5dc117": "standout_vehicles_blip",
+    "native_vehicle_model_3fc5d440": "standout_vehicles_blip",
+    "native_vehicle_model_b802dd46": "standout_vehicles_blip",
+    "native_vehicle_model_d7278283": "standout_vehicles_blip",
+    "native_vehicle_model_3dee5eda": "standout_vehicles_blip",
+    "native_vehicle_model_7836ce2f": "standout_vehicles_blip",
+    "native_vehicle_model_dcbe2e3f": "standout_vehicles_blip",
+    "native_vehicle_model_fc878c91": "standout_vehicles_blip",
+    "native_vehicle_model_52db01e0": "standout_vehicles_blip",
+    "native_vehicle_model_0bba2261": "standout_vehicles_blip",
+    "native_vehicle_model_2a083060": "standout_vehicles_blip",
+    "native_vehicle_model_d80f4a44": "standout_vehicles_blip",
+    "native_vehicle_model_7eaac5f4": "standout_vehicles_blip",
+    "native_vehicle_model_32f45821": "standout_vehicles_blip",
+    "native_vehicle_model_ea6a047f": "standout_vehicles_blip",
+    "native_vehicle_model_ab092c04": "standout_vehicles_blip",
+    "native_vehicle_model_e3788bb1": "standout_vehicles_blip",
+    "native_vehicle_model_11598105": "standout_vehicles_blip",
+    "native_vehicle_model_ac33179c": "standout_vehicles_blip",
+    "native_vehicle_model_7a61b330": "standout_vehicles_blip",
+    "native_vehicle_model_d3be5f0c": "standout_vehicles_blip",
+    "native_vehicle_model_afbb2ca4": "standout_vehicles_blip",
+    "native_vehicle_model_3a196cea": "standout_vehicles_blip",
+    "native_vehicle_model_a7ede74d": "standout_vehicles_blip",
+    "native_vehicle_model_6827cf72": "standout_vehicles_blip",
+    "native_vehicle_model_843b73de": "standout_vehicles_blip",
+    "native_vehicle_model_70792e8b": "standout_vehicles_blip",
+    "native_vehicle_model_22fba983": "standout_vehicles_blip",
+    "native_vehicle_model_32e37f93": "standout_vehicles_blip",
+    "native_vehicle_model_c29f8f4e": "standout_vehicles_blip",
+    "native_vehicle_model_bb6b404f": "standout_vehicles_blip",
+    "native_vehicle_model_56cdee7d": "standout_vehicles_blip",
+    "native_vehicle_model_bf21b971": "standout_vehicles_blip",
+    "native_vehicle_model_e55b138e": "standout_vehicles_blip",
+    "native_vehicle_model_e550775b": "standout_vehicles_blip",
+    "native_vehicle_model_0db71d5f": "standout_vehicles_blip",
+    "native_vehicle_model_c7b68315": "standout_vehicles_blip",
+    "native_vehicle_model_6e132b60": "standout_vehicles_blip",
+    "native_vehicle_model_01cbdef4": "standout_vehicles_blip",
+    "native_vehicle_model_3d0ae4d0": "standout_vehicles_blip",
+    "native_vehicle_model_e4a66ed0": "standout_vehicles_blip",
+    "native_vehicle_model_462fe277": "standout_vehicles_blip",
+    "native_vehicle_model_cff986eb": "standout_vehicles_blip",
+    "native_vehicle_model_a774b5a6": "standout_vehicles_blip",
+    "native_vehicle_model_34cfa6fa": "standout_vehicles_blip",
+    "native_vehicle_model_5f1cde43": "standout_vehicles_blip",
+    "native_vehicle_model_47bbcf2e": "standout_vehicles_blip",
+    "native_vehicle_model_b5c00ec0": "standout_vehicles_blip",
+    "native_vehicle_model_edb3aebd": "standout_vehicles_blip",
+    "native_vehicle_model_a0d6e555": "standout_vehicles_blip",
+    "native_vehicle_model_a8afcfc9": "standout_vehicles_blip",
+    "native_vehicle_model_774971c3": "standout_vehicles_blip",
+    "native_vehicle_model_3c7261b2": "standout_vehicles_blip",
+    "native_vehicle_model_c0fdb773": "standout_vehicles_blip",
+    "native_vehicle_model_a00ef733": "standout_vehicles_blip",
+    "native_vehicle_model_d1c6b30c": "standout_vehicles_blip",
+    "native_vehicle_model_235764f0": "standout_vehicles_blip",
+    "native_vehicle_model_270b486f": "standout_vehicles_blip",
+    "native_vehicle_model_83320098": "standout_vehicles_blip",
+    "native_vehicle_model_f3bac7c7": "standout_vehicles_blip",
+    "native_vehicle_model_8e6971d3": "standout_vehicles_blip",
+    "native_vehicle_model_39d6779e": "standout_vehicles_blip",
+    "native_vehicle_model_afca1a4f": "standout_vehicles_blip",
+    "native_vehicle_model_c1e908d2": "standout_vehicles_blip",
+    "native_vehicle_model_fefd644f": "standout_vehicles_blip",
+    "native_vehicle_model_17b17bf8": "standout_vehicles_blip",
+    "native_vehicle_model_50a8bee2": "standout_vehicles_blip",
+    "native_vehicle_model_ff2cd77b": "standout_vehicles_blip",
+    "native_vehicle_model_d2389392": "standout_vehicles_blip",
+    "native_vehicle_model_734c5e50": "standout_vehicles_blip",
+    "native_vehicle_model_d7c7b446": "standout_vehicles_blip",
+    "native_vehicle_model_ed7eada4": "standout_vehicles_blip",
+    "native_vehicle_model_12516aec": "standout_vehicles_blip",
+    "native_vehicle_model_a450e72b": "standout_vehicles_blip",
+    "native_vehicle_model_898eccea": "standout_vehicles_blip",
+    "native_vehicle_model_b822a1aa": "standout_vehicles_blip",
+    "native_vehicle_model_be819c63": "standout_vehicles_blip",
+    "native_vehicle_model_cd935ef9": "standout_vehicles_blip",
+    "native_vehicle_model_60bdcfcd": "standout_vehicles_blip",
+    "native_vehicle_model_1b8165d3": "standout_vehicles_blip",
+    "native_vehicle_model_9d0450ca": "standout_vehicles_blip",
+    "native_vehicle_model_b79c1bf5": "standout_vehicles_blip",
+    "native_vehicle_model_ebc24df2": "standout_vehicles_blip",
+    "native_vehicle_model_920016f1": "standout_vehicles_blip",
+    "native_vehicle_model_8cf5cae1": "standout_vehicles_blip",
+    "native_vehicle_model_ee805833": "standout_vehicles_blip",
+    "native_vehicle_model_6c2bb75f": "standout_vehicles_blip",
+    "native_vehicle_model_50f2d941": "standout_vehicles_blip",
+    "native_vehicle_model_c1ce1183": "standout_vehicles_blip",
+    "native_vehicle_model_5f677ec0": "standout_vehicles_blip",
+    "native_vehicle_model_aa8e730d": "standout_vehicles_blip",
+    "native_vehicle_model_c50e1fdc": "standout_vehicles_blip",
+    "native_vehicle_model_283ca5fb": "standout_vehicles_blip",
+    "native_vehicle_model_c364f9fd": "standout_vehicles_blip",
+    "native_vehicle_model_f8c2e0e7": "standout_vehicles_blip",
+    "native_vehicle_model_36848602": "standout_vehicles_blip",
+    "native_vehicle_model_32b91ae8": "standout_vehicles_blip",
+    "native_vehicle_model_5a82f9ae": "standout_vehicles_blip",
+    "native_vehicle_model_67ae2ad1": "standout_vehicles_blip",
+    "native_vehicle_model_e53b3054": "standout_vehicles_blip",
+    "native_vehicle_model_bb27f000": "standout_vehicles_blip",
+    "native_vehicle_model_5429b908": "standout_vehicles_blip",
+    "native_vehicle_model_69f61675": "standout_vehicles_blip",
+    "native_vehicle_model_a4d99b7d": "standout_vehicles_blip",
+    "native_vehicle_model_acf677a7": "standout_vehicles_blip",
+    "native_vehicle_model_e593f7e3": "standout_vehicles_blip",
+    "native_vehicle_model_ef1d450a": "standout_vehicles_blip",
+    "native_vehicle_model_6b59623f": "standout_vehicles_blip",
+    "native_vehicle_model_2427c93d": "standout_vehicles_blip",
+    "native_vehicle_model_883da9e1": "standout_vehicles_blip",
+    "native_vehicle_model_8777ee43": "standout_vehicles_blip",
+    "native_vehicle_model_45d56ada": "standout_vehicles_blip",
+    "native_vehicle_model_02e19879": "standout_vehicles_blip",
+    "native_vehicle_model_9628879c": "standout_vehicles_blip",
+    "native_vehicle_model_1677cbb9": "standout_vehicles_blip",
+    "native_vehicle_model_1635c007": "standout_vehicles_blip",
+    "native_vehicle_model_8ef5e388": "standout_vehicles_blip",
+    "native_vehicle_model_7324e3d9": "standout_vehicles_blip",
+    "native_vehicle_model_f4e1aa15": "standout_vehicles_blip",
+    "native_vehicle_model_3d961290": "standout_vehicles_blip",
+    "native_vehicle_model_8c308d16": "standout_vehicles_blip",
+    "native_vehicle_model_16186345": "standout_vehicles_blip",
+    "native_vehicle_model_3adb9758": "standout_vehicles_blip",
+    "native_vehicle_model_11cbc051": "standout_vehicles_blip",
+    "native_vehicle_model_b6a86885": "standout_vehicles_blip",
+    "native_vehicle_model_dcfa746e": "standout_vehicles_blip",
+    "native_vehicle_model_fb94d563": "standout_vehicles_blip",
+    "native_vehicle_model_9c2859e6": "standout_vehicles_blip",
+    "native_vehicle_model_3bad7c24": "standout_vehicles_blip",
+    "native_vehicle_model_34980c21": "standout_vehicles_blip",
+    "native_vehicle_model_b3f46357": "standout_vehicles_blip",
+    "native_vehicle_model_ae1f0b09": "standout_vehicles_blip",
+    "native_vehicle_model_dbad8e5d": "standout_vehicles_blip",
+    "native_vehicle_model_9b5807e5": "standout_vehicles_blip",
+    "native_vehicle_model_2aad89ea": "standout_vehicles_blip",
+    "native_vehicle_model_810369e2": "standout_vehicles_blip",
+    "native_vehicle_model_ce0b9f22": "standout_vehicles_blip",
+    "native_vehicle_model_6f691726": "standout_vehicles_blip",
+    "native_vehicle_model_d9510b52": "standout_vehicles_blip",
+    "native_vehicle_model_39da2754": "standout_vehicles_blip",
+    "native_vehicle_model_a42fc3a5": "standout_vehicles_blip",
+    "native_vehicle_model_4339cd69": "standout_vehicles_blip",
+    "native_vehicle_model_dfad0ea9": "standout_vehicles_blip",
+    "native_vehicle_model_e43c11e5": "standout_vehicles_blip",
+    "native_vehicle_model_5db2284c": "standout_vehicles_blip",
+    "native_vehicle_model_bea54383": "standout_vehicles_blip",
+    "native_vehicle_model_08852855": "standout_vehicles_blip",
+    "native_vehicle_model_ae4e9174": "standout_vehicles_blip",
+    "native_vehicle_model_5772eb1f": "standout_vehicles_blip",
+    "native_vehicle_model_d122e505": "standout_vehicles_blip",
+    "native_vehicle_model_6a3806d9": "standout_vehicles_blip",
+    "native_vehicle_model_ec526709": "standout_vehicles_blip",
+    "native_vehicle_model_d757d97d": "standout_vehicles_blip",
+    "native_vehicle_model_77b61b90": "standout_vehicles_blip",
+    "native_vehicle_model_7b8ab45f": "standout_vehicles_blip",
+    "native_vehicle_model_0aa70462": "standout_vehicles_blip",
+    "native_vehicle_model_cbb02426": "standout_vehicles_blip",
+    "native_vehicle_model_6b5cd6bb": "standout_vehicles_blip",
+    "native_vehicle_model_0273c534": "standout_vehicles_blip",
+    "native_vehicle_model_220b7718": "standout_vehicles_blip",
+    "native_vehicle_model_65ec9656": "standout_vehicles_blip",
+    "native_vehicle_model_9a0dc77f": "standout_vehicles_blip",
+    "native_vehicle_model_5d0aac8f": "standout_vehicles_blip",
+    "native_vehicle_model_7074f39d": "standout_vehicles_blip",
+    "native_vehicle_model_8e08ec82": "standout_vehicles_blip",
+    "native_vehicle_model_d09e6bcd": "standout_vehicles_blip",
+    "native_vehicle_model_067bc037": "standout_vehicles_blip",
+    "native_vehicle_model_98f65a5e": "standout_vehicles_blip",
+    "native_vehicle_model_9330c9c3": "standout_vehicles_blip",
+    "native_vehicle_model_dd3ad68c": "standout_vehicles_blip",
+    "native_vehicle_model_9a5b1dcc": "standout_vehicles_blip",
+    "native_vehicle_model_e8ee6ce3": "standout_vehicles_blip",
+    "native_vehicle_model_d3d366b1": "standout_vehicles_blip",
+    "native_vehicle_model_28b67aca": "standout_vehicles_blip",
+    "native_vehicle_model_34dd8aa1": "standout_vehicles_blip",
+    "native_vehicle_model_ae2cc02a": "standout_vehicles_blip",
+    "native_vehicle_model_b26cbbb3": "standout_vehicles_blip",
+    "native_vehicle_model_ca82007f": "standout_vehicles_blip",
+    "native_vehicle_model_8c0b8052": "standout_vehicles_blip",
+    "native_vehicle_model_97e55d11": "standout_vehicles_blip",
+    "native_vehicle_model_b2cf7250": "standout_vehicles_blip",
+    "native_vehicle_model_81e38f7f": "standout_vehicles_blip",
+    "native_vehicle_model_58e49664": "standout_vehicles_blip",
+    "native_vehicle_model_a442345e": "standout_vehicles_blip",
+    "native_vehicle_model_9c63a4a4": "standout_vehicles_blip",
+    "native_vehicle_model_fa2f8c2f": "standout_vehicles_blip",
+    "native_vehicle_model_f388c1d5": "standout_vehicles_blip",
+    "native_vehicle_model_add130de": "standout_vehicles_blip",
+    "native_vehicle_model_928c8bbc": "standout_vehicles_blip",
+    "native_vehicle_model_8332a49a": "standout_vehicles_blip",
+    "native_vehicle_model_44623884": "standout_vehicles_blip",
+    "native_vehicle_model_2954a08a": "standout_vehicles_blip",
+    "native_vehicle_model_a5325278": "standout_vehicles_blip",
+    "native_vehicle_model_35ed670b": "standout_vehicles_blip",
+    "native_vehicle_model_e9805550": "standout_vehicles_blip",
+    "native_vehicle_model_2ef89e46": "standout_vehicles_blip",
+    "native_vehicle_model_ca495705": "standout_vehicles_blip",
+    "native_vehicle_model_194c4397": "standout_vehicles_blip",
+    "native_vehicle_model_185e2ff3": "standout_vehicles_blip",
+    "native_vehicle_model_236b45dd": "standout_vehicles_blip",
+    "native_vehicle_model_ba8dfc4c": "standout_vehicles_blip",
+    "native_vehicle_model_f9e846db": "standout_vehicles_blip",
+    "native_vehicle_model_5e2e6cb6": "standout_vehicles_blip",
+    "native_vehicle_model_21eee87d": "standout_vehicles_blip",
+    "native_vehicle_model_65bca221": "standout_vehicles_blip",
+    "native_vehicle_model_6d67c734": "standout_vehicles_blip",
+    "native_vehicle_model_084b316a": "standout_vehicles_blip",
+    "native_vehicle_model_00abb0c0": "standout_vehicles_blip",
+    "native_vehicle_model_a91f52d1": "standout_vehicles_blip",
+    "native_vehicle_model_d4ae63d9": "standout_vehicles_blip",
+    "native_vehicle_model_e5ba6858": "standout_vehicles_blip",
+    "native_vehicle_model_bdfea41a": "standout_vehicles_blip",
+    "native_vehicle_model_148e3b60": "standout_vehicles_blip",
+    "native_vehicle_model_54f80f13": "standout_vehicles_blip",
+    "native_vehicle_model_28eab80f": "standout_vehicles_blip",
+    "native_vehicle_model_b98738f8": "standout_vehicles_blip",
+    "native_vehicle_model_b5d306a4": "standout_vehicles_blip",
+    "native_vehicle_model_6d7489a3": "standout_vehicles_blip",
+    "native_vehicle_model_540aa6fd": "standout_vehicles_blip",
+    "native_vehicle_model_9556b575": "standout_vehicles_blip",
+    "native_vehicle_model_03ddeef4": "standout_vehicles_blip",
+    "native_vehicle_model_0ab22d5b": "standout_vehicles_blip",
+    "native_vehicle_model_b0d6247e": "standout_vehicles_blip",
+    "native_vehicle_model_1044926f": "standout_vehicles_blip",
+    "native_vehicle_model_ba5334ac": "standout_vehicles_blip",
+    "native_vehicle_model_78529595": "standout_vehicles_blip",
+    "native_vehicle_model_3390171f": "standout_vehicles_blip",
+    "native_vehicle_model_258c9364": "standout_vehicles_blip",
+    "native_vehicle_model_4dc079d7": "standout_vehicles_blip",
+    "native_vehicle_model_91ca96ee": "standout_vehicles_blip",
+    "native_vehicle_model_5b88a42c": "standout_vehicles_blip",
+    "native_vehicle_model_3944d5a0": "standout_vehicles_blip",
+    "native_vehicle_model_d1e4f6c0": "standout_vehicles_blip",
+    "native_vehicle_model_993e3cb6": "standout_vehicles_blip",
+    "native_vehicle_model_0420945d": "standout_vehicles_blip",
+    "native_vehicle_model_c9c8417d": "standout_vehicles_blip",
+    "native_vehicle_model_b80c8db9": "standout_vehicles_blip",
+    "native_vehicle_model_2d6d913b": "standout_vehicles_blip",
+    "native_vehicle_model_794cb30c": "standout_vehicles_blip",
+    "native_vehicle_model_a0c42eb1": "standout_vehicles_blip",
+    "native_vehicle_model_955ba150": "standout_vehicles_blip",
+    "native_vehicle_model_389fa419": "standout_vehicles_blip",
+    "native_vehicle_model_0302bd72": "standout_vehicles_blip",
+    "native_vehicle_model_68874308": "standout_vehicles_blip",
+    "native_vehicle_model_255fc509": "standout_vehicles_blip",
+    "native_vehicle_model_4912da6a": "standout_vehicles_blip",
+    "native_vehicle_model_f219af13": "standout_vehicles_blip",
+    "native_vehicle_model_05e0fdb3": "standout_vehicles_blip",
+    "native_vehicle_model_20fe4623": "standout_vehicles_blip",
+    "native_vehicle_model_b66ead61": "standout_vehicles_blip",
+    "native_vehicle_model_c2974024": "standout_vehicles_blip",
+    "native_vehicle_model_e36b87a2": "standout_vehicles_blip",
+    "native_vehicle_model_0e3292e8": "standout_vehicles_blip",
+    "native_vehicle_model_9cc332fd": "standout_vehicles_blip",
+    "native_vehicle_model_328dcdd4": "standout_vehicles_blip",
+    "native_vehicle_model_17df5ec2": "standout_vehicles_blip",
+    "native_vehicle_model_4e0f7865": "standout_vehicles_blip",
+    "native_vehicle_model_56e2e2f9": "standout_vehicles_blip",
+    "native_vehicle_model_7c0d5fbd": "standout_vehicles_blip",
+    "native_vehicle_model_375e35b9": "standout_vehicles_blip",
+    "native_vehicle_model_584159a0": "standout_vehicles_blip",
+    "native_vehicle_model_4dae8100": "standout_vehicles_blip",
+    "native_vehicle_model_503a05a9": "standout_vehicles_blip",
+    "native_vehicle_model_8a7c7ac3": "standout_vehicles_blip",
+    "native_vehicle_model_4acfe1df": "standout_vehicles_blip",
+    "native_vehicle_model_5dbbf4ba": "standout_vehicles_blip",
+    "native_vehicle_model_a5aaf75f": "standout_vehicles_blip",
+    "native_vehicle_model_e10576e1": "standout_vehicles_blip",
+    "native_vehicle_model_f916eb7d": "standout_vehicles_blip",
+    "native_vehicle_model_43779c54": "standout_vehicles_blip",
+    "native_vehicle_model_b8e2ae18": "standout_vehicles_blip",
+    "native_vehicle_model_68a5d1ef": "standout_vehicles_blip",
+    "native_vehicle_model_d77e5276": "standout_vehicles_blip",
+    "native_vehicle_model_fdaebf27": "standout_vehicles_blip",
+    "native_vehicle_model_f3a5f200": "standout_vehicles_blip",
+    "native_vehicle_model_04ce68ac": "standout_vehicles_blip",
+    "native_vehicle_model_196f9418": "standout_vehicles_blip",
+    "native_vehicle_model_e5b3aca1": "standout_vehicles_blip",
+    "native_vehicle_model_70cb15b3": "standout_vehicles_blip",
+    "native_vehicle_model_57a536c6": "standout_vehicles_blip",
+    "native_vehicle_model_49863e9c": "standout_vehicles_blip",
+    "native_vehicle_model_e1b7c320": "standout_vehicles_blip",
+    "native_vehicle_model_4e393796": "standout_vehicles_blip",
+    "native_vehicle_model_16c43d15": "standout_vehicles_blip",
+    "native_vehicle_model_39dd8bb8": "standout_vehicles_blip",
+    "native_vehicle_model_4543b74d": "standout_vehicles_blip",
+    "native_vehicle_model_ddc0337e": "standout_vehicles_blip",
+    "native_vehicle_model_5255a737": "standout_vehicles_blip",
+    "native_vehicle_model_ae679517": "standout_vehicles_blip",
+    "native_vehicle_model_875550ce": "standout_vehicles_blip",
+    "native_vehicle_model_cfb3870c": "standout_vehicles_blip",
+    "native_vehicle_model_33f2dea5": "standout_vehicles_blip",
+    "native_vehicle_model_5fafaf2f": "standout_vehicles_blip",
+    "native_vehicle_model_b5b18426": "standout_vehicles_blip",
+    "native_vehicle_model_1aba13b5": "standout_vehicles_blip",
+    "native_vehicle_model_20898aff": "standout_vehicles_blip",
+    "native_vehicle_model_4b70d427": "standout_vehicles_blip",
+    "native_vehicle_model_0aaa8b43": "standout_vehicles_blip",
+    "native_vehicle_model_de05fb87": "standout_vehicles_blip",
+    "native_vehicle_model_4c80eb0e": "standout_vehicles_blip",
+    "native_vehicle_model_84718d34": "standout_vehicles_blip",
+    "native_vehicle_model_b5eedf9c": "standout_vehicles_blip",
+    "native_vehicle_model_737daec2": "standout_vehicles_blip",
+    "native_vehicle_model_b91f76b2": "standout_vehicles_blip",
+    "native_vehicle_model_c2cfe624": "standout_vehicles_blip",
+    "native_vehicle_model_23ca25f2": "standout_vehicles_blip",
+    "native_vehicle_model_4ee74355": "standout_vehicles_blip",
+    "standout_vehicles": "standout_vehicles_blip",
+    "native_vehicle_model_f38c4245": "standout_vehicles_blip",
+    "rental_vehicles": "rental_vehicles_blip",
+    "train_stations": "train_stations_blip",
+    "ferry_terminals": "ferry_terminals_blip",
+    "purchasable_garages": "purchasable_garages_blip",
+    "garages": "garages_blip",
+    "contacts": "contacts_blip",
+    "randy_dropoff": "blip_mission_randy",
+    "moses_dropoff": "blip_mission_moses",
+    "dunk_dropoff": "contacts_blip",
+    "yasmani_dropoff": "blip_mission_yasmani",
+    "tyrone_dropoff": "blip_mission_tyrone",
+    "brian_dropoff": "blip_location_lock_up",
+    "donnie_dropoff": "contacts_blip",
+    "gas_stations": "gas_stations_blip",
+    "native_mod_shops": "mod_shops_blip",
+    "native_pay_n_spray": "pay_n_spray_blip",
+    "native_region_gyms": "gyms_blip",
+    "native_region_bars": "bars_blip",
+    "native_region_street_food": "street_food_blip",
+    "native_region_banks": "banks_blip",
+    "big_banks": "big_banks_blip",
+    "native_region_clubs": "clubs_blip",
+    "native_region_liquor_stores": "liquor_stores_blip",
+    "native_region_car_washes": "car_washes_blip",
+    "native_region_shooting_ranges": "shooting_ranges_blip",
+    "native_region_pawn_shops": "pawn_shops_blip",
+    "native_region_juice_bars": "bars_blip",
+    "native_region_payday_loans": "payday_loans_blip",
+    "native_region_food_kiosks": "street_food_blip",
+    "native_region_fast_food": "fast_food_blip",
+    "native_region_souvenir_swimwear": "souvenir_swimwear_blip",
+    "native_region_electronics": "electronics_blip",
+    "native_region_formal": "formal_blip",
+    "native_base_jumps": "base_jumps_blip",
+    "native_region_electric_chargers": "electric_chargers_blip",
+    "native_stunt_jumps": "stunt_jumps_blip",
+    "native_vehicle_model_1004eda4": "standout_vehicles_blip",
+    "native_vehicle_model_c189e231": "standout_vehicles_blip",
+    "native_vehicle_model_a5be6c3c": "standout_vehicles_blip",
+    "native_vehicle_model_e82ae656": "standout_vehicles_blip",
+    "native_vehicle_model_744ca80d": "standout_vehicles_blip",
+    "native_vehicle_model_c9c60901": "standout_vehicles_blip",
+    "native_vehicle_model_cc8a305c": "standout_vehicles_blip",
+    "native_vehicle_model_bb78956a": "standout_vehicles_blip",
+    "native_vehicle_model_440851d8": "standout_vehicles_blip",
+    "native_vehicle_model_8ba251f2": "standout_vehicles_blip",
+    "native_vehicle_model_3a23b2a1": "standout_vehicles_blip",
+    "native_vehicle_model_8682a85c": "standout_vehicles_blip",
+    "native_vehicle_model_08a1e122": "standout_vehicles_blip",
+    "native_vehicle_model_c69dd688": "standout_vehicles_blip",
+    "native_vehicle_model_809683a6": "standout_vehicles_blip",
+    "native_vehicle_model_e1ffe934": "standout_vehicles_blip",
+    "native_vehicle_model_c05db7e1": "standout_vehicles_blip",
+    "native_vehicle_model_443aefb6": "standout_vehicles_blip",
+    "native_vehicle_model_64c2dcaf": "standout_vehicles_blip",
+    "native_vehicle_model_7cd0a336": "standout_vehicles_blip",
+    "native_vehicle_model_ddb81e25": "standout_vehicles_blip",
+    "native_vehicle_model_a85f3a53": "standout_vehicles_blip",
+    "native_vehicle_model_f4ad296a": "standout_vehicles_blip",
+    "native_vehicle_model_caeaccef": "standout_vehicles_blip",
+    "native_vehicle_model_2e7a61e1": "standout_vehicles_blip",
+    "native_vehicle_model_2a72beab": "standout_vehicles_blip",
+    "native_vehicle_model_812a4f6f": "standout_vehicles_blip",
+    "native_vehicle_model_26560ca1": "standout_vehicles_blip",
+    "native_vehicle_model_3cc7f596": "standout_vehicles_blip",
+    "native_vehicle_model_3d8bfbdc": "standout_vehicles_blip",
+    "native_vehicle_model_d9484c05": "standout_vehicles_blip",
+    "native_vehicle_model_c4a0e84a": "standout_vehicles_blip",
+    "native_vehicle_model_ea794ba2": "standout_vehicles_blip",
+    "native_vehicle_model_07f1287f": "standout_vehicles_blip",
+    "native_region_cafes_takeout": "cafes_takeout_blip",
+    "native_region_convenience_stores": "convenience_stores_blip",
+    "native_world_atms": "atms_blip",
+    "atm_towables": "atm_towables_blip",
+    "native_world_basketball_hoops": "basketball_hoops_blip",
+    "native_world_arcade_machines": "arcade_machines_blip",
+    "native_vice_city_portal": "easter_eggs_blip",
+    "native_ufo_abduction": "easter_eggs_blip",
+    "native_presidential_bunkers": "easter_eggs_blip",
+    "native_crab_research_station": "easter_eggs_blip",
+    "native_skunk_ape_mystery": "easter_eggs_blip",
+    "native_moreau_mysteries": "easter_eggs_blip",
+    "grayson_ghost_cat": "easter_eggs_blip",
+    "easter_eggs_dexter": "easter_eggs_blip",
+    "easter_eggs_misc": "easter_eggs_blip",
+    "easter_eggs_ghost_ship": "easter_eggs_blip",
+    "easter_eggs_circles_of_hell": "easter_eggs_blip",
+    "random_encounter_target_practice": "random_encounters_blip",
+    "random_encounter_smuggling_plane": "random_encounters_blip",
+    "random_encounter_burning_car": "random_encounters_blip",
+    "random_encounter_bank_getaway": "random_encounters_blip",
+    "random_encounter_smash_and_grab": "random_encounters_blip",
+    "random_encounter_banana_robbery": "random_encounters_blip",
+    "random_encounter_night_unloading": "random_encounters_blip",
+    "random_encounter_stuck_van": "random_encounters_blip",
+    "random_encounter_hunting_accident": "random_encounters_blip",
+    "random_encounter_sobriety_test": "random_encounters_blip",
+    "random_encounter_roadside_search": "random_encounters_blip",
+    "random_encounter_dirty_cops": "random_encounters_blip",
+    "random_encounter_van_robbery": "random_encounters_blip",
+    "random_encounter_gang_execution": "random_encounters_blip",
+    "random_encounter_broken_down_car": "random_encounters_blip",
+    "random_encounter_bridge_jumpers": "random_encounters_blip",
+    "random_encounter_couch_trap": "random_encounters_blip",
+    "random_encounter_polar_bear_protest": "random_encounters_blip",
+    "random_encounter_bear_encounter": "random_encounters_blip",
+    "random_encounter_overpass_vandals": "random_encounters_blip",
+    "random_encounter_carjacking": "random_encounters_blip",
+    "random_encounter_police_drug_bust": "random_encounters_blip",
+    "random_encounter_roadside_arrest": "random_encounters_blip",
+    "random_encounter_police_car_drunk": "random_encounters_blip",
+    "random_encounter_drive_thru_argument": "random_encounters_blip",
+    "random_encounter_scooter_robber": "random_encounters_blip",
+    "random_encounter_police_raid": "random_encounters_blip",
+    "random_encounter_bridge_influencer": "random_encounters_blip",
+    "random_encounter_m7_initiation": "random_encounters_blip",
+    "random_encounter_botched_robbery": "random_encounters_blip",
+    "random_encounter_bud_alien_hunter": "random_encounters_blip",
+    "random_encounter_tow_truck_scuffle": "random_encounters_blip",
+    "random_encounter_fox_pursuit": "random_encounters_blip",
+    "random_encounter_vr_gamer": "random_encounters_blip",
+    "random_encounter_swamp_witch": "random_encounters_blip",
+    "random_encounter_haunted_road": "random_encounters_blip",
+    "random_encounter_street_ambush": "random_encounters_blip",
+    "random_encounter_drive_by": "random_encounters_blip",
+    "random_encounter_police_escape": "random_encounters_blip",
+    "random_encounter_pursuit_ambush": "random_encounters_blip",
+    "random_encounter_suspicious_car": "random_encounters_blip",
+    "random_encounter_skunk_ape_traces": "random_encounters_blip",
+    "random_encounter_package_delivery": "random_encounters_blip",
+    "random_encounter_escaped_prisoners": "random_encounters_blip",
+    "random_encounter_crop_dusting": "random_encounters_blip",
+    "random_encounter_hostage_rescue": "random_encounters_blip",
+    "random_encounter_car_dealership_theft": "random_encounters_blip",
+    "random_encounter_anti_chimpanzee_protest": "random_encounters_blip",
+    "random_encounter_jimmy_sea_captain": "random_encounters_blip",
+    "random_encounter_missing_wife": "random_encounters_blip",
+    "random_encounter_influencing_gone_fatal": "random_encounters_blip",
+    "random_encounter_paleo_bro": "random_encounters_blip",
+    "random_encounter_caravan_fight": "random_encounters_blip",
+    "random_encounter_lab_explosion": "random_encounters_blip",
+    "random_encounter_hold_up": "random_encounters_blip",
+    "random_encounter_scooter_race": "random_encounters_blip",
+    "random_encounter_gasoline_bath": "random_encounters_blip",
+    "random_encounter_influencer_antenna": "random_encounters_blip",
+    "random_encounter_jet_ski_dog_destination": "random_encounters_blip",
+    "random_encounter_armored_truck_robbery": "random_encounters_blip",
+    "random_encounter_bulletproof_car_demo": "random_encounters_blip",
+    "random_encounter_emergency_landing": "random_encounters_blip",
+    "random_encounter_tootsie_the_cow": "random_encounters_blip",
+    "random_encounter_kolt_revenge": "random_encounters_blip",
+    "random_encounter_street_percussionist": "random_encounters_blip",
+    "random_encounter_scarlet_sun": "random_encounters_blip",
+    "random_encounter_robbed_naked_man": "random_encounters_blip",
+    "random_encounter_atm_theft": "random_encounters_blip",
+    "random_encounter_gas_station_robbery": "random_encounters_blip",
+    "random_encounter_former_ceo": "random_encounters_blip",
+    "native_low_end_jewelry_stores": "low_end_jewelry_stores_blip",
+    "native_high_end_jewelry_stores": "high_end_jewelry_stores_blip",
+    "native_jewelry_stores_unclassified": "low_end_jewelry_stores_blip",
+    "native_world_fuel_pumps": "gas_stations_blip",
+    "native_world_bus_stops": "bus_stops_blip",
+    "native_operation_the_guardia_brothers": "the_guardia_brothers_blip",
+    "native_operation_final_chapter": "final_chapter_blip",
+    "native_operation_kingfishers": "kingfishers_blip",
+    "native_operation_kolt_associates": "kolt_associates_blip",
+    "native_operation_la_polilla_negra": "la_polilla_negra_blip",
+    "native_operation_m7": "m7_blip",
+    "native_operation_ptt_youngin": "ptt_youngin_blip",
+    "native_operation_san4san": "san4san_blip",
+    "native_racing_venue_thrillbilly_mud_club": "thrillbilly_mud_club_blip",
+    "native_racing_venue_ambrosia_raceway": "ambrosia_raceway_blip",
+    "native_racing_venue_gellhorn_raceway": "gellhorn_raceway_blip",
+    "native_racing_venue_hamlet_boone_speedway": "hamlet_boone_speedway_blip",
+    "racing_challenges": "racing_challenges_blip",
+    "racing_introductions": "racing_introductions_blip",
+    "animal_crackers": "animal_crackers_blip",
+    "hit_n_run_vc": "hit_n_run_vc_blip",
+    "top_fun_drones": "top_fun_drones_blip",
+    "native_minigolf_venues": "mini_golf_courses_blip",
+    "native_golf_courses": "golf_courses_blip",
+    "native_cards_jack_of_hearts": "jack_of_hearts_blip",
+    "native_cards_corkers": "jack_of_hearts_blip",
+    "native_cards_panic": "jack_of_hearts_blip",
+    "native_cards_narcos": "jack_of_hearts_blip",
+    "native_cards_manatees": "jack_of_hearts_blip",
+    "native_cards_wrath": "jack_of_hearts_blip",
+    "native_cards_pounders": "jack_of_hearts_blip",
+    "native_cards_nine1nine": "nine1nine_blip",
+    "native_cards_delights": "delights_blip",
+    "native_cards_flamingos": "jack_of_hearts_blip",
+    "native_cards_swingers": "jack_of_hearts_blip",
+    "native_cards_penetrators": "jack_of_hearts_blip",
+    "native_cards_clubfutbol": "jack_of_hearts_blip",
+    "native_cards_bywrestling": "jack_of_hearts_blip",
+    "native_cards_hooker": "jack_of_hearts_blip",
+    "native_cards_ratface": "jack_of_hearts_blip",
+    "native_cards_amhero": "jack_of_hearts_blip",
+    "native_cards_eduni": "jack_of_hearts_blip",
+    "native_book_swaps": "book_swaps_blip",
+    "native_waink_landmarks": "landmarks_blip",
+    "native_waink_curiosities": "curiosities_blip",
+    "native_waink_sculptures": "sculptures_blip",
+    "native_unique_playlists": "unique_playlists_blip",
+    "native_waink_peewees_billboards": "1010_murals_blip",
+    "native_waink_no_flusher_tags": "no_flusher_tags_blip",
+    "native_underwater_discoveries": "underwater_discoveries_blip",
+    "native_ahol_street_art": "ahol_street_art_blip",
+    "native_1010_murals": "1010_murals_blip",
+    "native_cocaine_flamingos": "cocaine_flamingos_blip",
+    "native_style_magazines": "magazines_blip",
+    "native_tattoo_magazines": "magazines_blip_native_tattoo_magazines",
+    "native_reading_collectibles": "magazines_blip_native_reading_collectibles",
+    "native_luxury_watches": "luxury_watches_blip",
+    "native_kenton_relics": "kentons_treasures_blip",
+    "native_doubloons": "kentons_treasures_blip",
+    "native_scoop_containers": "scoop_containers_blip",
+    "native_knife_flights": "knife_flights_blip",
+    "native_under_bridges": "under_bridges_blip",
+    "native_fishing_hotspots": "fishing_hotspots_blip",
+    "criminals": "criminals_blip",
+    "native_vehicle_model_b9ab1496": "standout_vehicles_blip",
+    "native_vehicle_model_2189d250": "standout_vehicles_blip",
+    "native_vehicle_model_2ea68690": "standout_vehicles_blip",
+    "native_vehicle_model_b39b0ae6": "standout_vehicles_blip",
+    "native_vehicle_model_2f03547b": "standout_vehicles_blip",
+    "native_vehicle_model_fcfcb68b": "standout_vehicles_blip",
+    "native_vehicle_model_a09e15fd": "standout_vehicles_blip",
+    "native_vehicle_model_6c1af021": "standout_vehicles_blip",
+    "native_vehicle_model_615872f5": "standout_vehicles_blip",
+    "native_vehicle_model_0443b4f4": "standout_vehicles_blip",
+    "native_vehicle_model_3d29cd2b": "standout_vehicles_blip",
+    "native_vehicle_model_f55d2f7a": "standout_vehicles_blip",
+    "native_vehicle_model_a9cd7aa5": "standout_vehicles_blip",
+    "native_vehicle_model_2b7f9de3": "standout_vehicles_blip",
+    "native_vehicle_model_817afaad": "standout_vehicles_blip",
+    "native_world_pool_tables": "pool_tables_blip",
+    "native_meditations": "meditations_blip",
+    "native_kentons_treasures": "kentons_treasures_blip",
+    "native_wyman_cars": "blip_collectible_wyman",
+    "native_meteorites": "meteorites_blip",
+    "kitty_litter_labs": "blip_location_synthetic_lab",
+    "kirk_effigy": "blip_mission_kirk"
+  },
+  "markers": {
+    "native_service_18d000_3": "blip_store_mod_bike_american",
+    "native_service_18e000_3": "blip_store_mod_bike_racing",
+    "native_service_18f000_3": "blip_store_mod_bike_offroad",
+    "native_service_362000_3": "blip_store_mod_car_lowrider",
+    "native_service_363000_3": "blip_store_mod_car_street",
+    "native_service_364000_3": "blip_store_mod_car_vintage",
+    "native_service_366000_3": "blip_store_mod_car_race",
+    "native_service_367000_3": "blip_store_mod_car_vinyl",
+    "native_service_368000_3": "blip_store_mod_car_hotrod",
+    "native_service_369000_3": "blip_store_mod_car_vinyl",
+    "native_service_36b000_3": "blip_store_mod_car_donk",
+    "native_service_36c000_3": "blip_store_mod_car_highend",
+    "native_service_36d000_3": "blip_store_mod_car_highend",
+    "native_service_36e000_3": "blip_store_mod_car_offroad",
+    "native_service_36f000_3": "blip_store_mod_car_muscle",
+    "native_service_415000_3": "blip_store_mod_car_vintage",
+    "native_shop_region_f881c000_497044644": "hot_dog_stands_blip",
+    "native_shop_region_f881c000_1755520299": "hot_dog_stands_blip",
+    "native_shop_region_f881c000_3231702970": "hot_dog_stands_blip",
+    "native_shop_region_f8845000_3246932289": "hot_dog_stands_blip",
+    "native_shop_region_f884d000_633845697": "hot_dog_stands_blip",
+    "native_shop_region_f8877000_578711213": "hot_dog_stands_blip",
+    "native_shop_region_f8877000_1505479530": "hot_dog_stands_blip",
+    "native_shop_region_f887f000_1012595999": "hot_dog_stands_blip",
+    "native_shop_region_f8898000_2452018472": "hot_dog_stands_blip",
+    "native_shop_region_f885a000_2498284496": "ice_cream_blip",
+    "native_shop_region_f8863000_3156598797": "ice_cream_blip",
+    "native_shop_region_f8867000_1477188592": "ice_cream_blip",
+    "native_shop_region_f886d000_4245671322": "ice_cream_blip",
+    "native_shop_region_f8821000_196726057": "ice_cream_blip",
+    "native_shop_region_f882a000_3153075004": "hot_dog_stands_blip",
+    "race_meet_keep_it_pg_races": "blip_activity_racing_muscle",
+    "race_meet_supercar_races": "blip_activity_racing_sport",
+    "race_meet_superbike_races": "blip_activity_racing_bike",
+    "race_meet_oval_track_races": "blip_activity_mudclub_billy",
+    "race_meet_dirt_track_races": "blip_activity_mudclub_billy",
+    "race_meet_demolition_races": "blip_activity_racing_demolition",
+    "race_meet_elimination_races": "blip_activity_dirt_racing",
+    "wyman_scrapyard": "garages_blip"
+  },
+  "artwork": {
+    "ammu_nations_blip": {
+      "sprite": "blip_store_gun",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "casual_street_blip": {
+      "sprite": "blip_store_clothes",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "hair_beauty_blip": {
+      "sprite": "blip_store_barber",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "tattoos_blip": {
+      "sprite": "blip_store_tattoo",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "thrift_blip": {
+      "sprite": "blip_store_clothes_thrift",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_door": {
+      "sprite": "blip_door"
+    },
+    "standout_vehicles_blip": {
+      "sprite": "blip_car",
+      "tint": "#ffd464"
+    },
+    "safes_blip": {
+      "sprite": "safes_blip"
+    },
+    "rental_vehicles_blip": {
+      "sprite": "rental_vehicles_blip"
+    },
+    "train_stations_blip": {
+      "sprite": "blip_location_train_station",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "ferry_terminals_blip": {
+      "sprite": "ferry_terminals_blip"
+    },
+    "purchasable_garages_blip": {
+      "sprite": "blip_garage_purchased",
+      "background": "blip_location_bg",
+      "fill": "#22e8cd"
+    },
+    "garages_blip": {
+      "sprite": "blip_garage",
+      "background": "blip_location_bg",
+      "fill": "#22e8cd"
+    },
+    "contacts_blip": {
+      "sprite": "blip_location_donnie_trailer",
+      "background": "blip_location_bg",
+      "fill": "#b9e6b9"
+    },
+    "blip_mission_randy": {
+      "sprite": "blip_mission_randy",
+      "background": "blip_mission_bg",
+      "fill": "#b9e6b9"
+    },
+    "blip_mission_moses": {
+      "sprite": "blip_mission_moses",
+      "background": "blip_mission_bg",
+      "fill": "#b9e6b9"
+    },
+    "blip_mission_yasmani": {
+      "sprite": "blip_mission_yasmani",
+      "background": "blip_mission_bg",
+      "fill": "#b9e6b9"
+    },
+    "blip_mission_tyrone": {
+      "sprite": "blip_mission_tyrone",
+      "background": "blip_mission_bg",
+      "fill": "#b9e6b9"
+    },
+    "blip_location_lock_up": {
+      "sprite": "blip_location_lock_up",
+      "background": "blip_location_bg",
+      "fill": "#b9e6b9"
+    },
+    "gas_stations_blip": {
+      "sprite": "blip_store_gas_station",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "mod_shops_blip": {
+      "sprite": "blip_store_mod_vehicle",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_bike_american": {
+      "sprite": "blip_store_mod_bike_american",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_bike_racing": {
+      "sprite": "blip_store_mod_bike_racing",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_bike_offroad": {
+      "sprite": "blip_store_mod_bike_offroad",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_car_lowrider": {
+      "sprite": "blip_store_mod_car_lowrider",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_car_street": {
+      "sprite": "blip_store_mod_car_street",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_car_vintage": {
+      "sprite": "blip_store_mod_car_vintage",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_car_race": {
+      "sprite": "blip_store_mod_car_race",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_car_vinyl": {
+      "sprite": "blip_store_mod_car_vinyl",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_car_hotrod": {
+      "sprite": "blip_store_mod_car_hotrod",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_car_donk": {
+      "sprite": "blip_store_mod_car_donk",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_car_highend": {
+      "sprite": "blip_store_mod_car_highend",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_car_offroad": {
+      "sprite": "blip_store_mod_car_offroad",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "blip_store_mod_car_muscle": {
+      "sprite": "blip_store_mod_car_muscle",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "pay_n_spray_blip": {
+      "sprite": "blip_store_paynspray",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "gyms_blip": {
+      "sprite": "blip_activity_gym",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "bars_blip": {
+      "sprite": "blip_store_bar",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "street_food_blip": {
+      "sprite": "blip_store_food_takeaway",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "hot_dog_stands_blip": {
+      "sprite": "blip_store_kiosk",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "ice_cream_blip": {
+      "sprite": "blip_store_ice_cream",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "banks_blip": {
+      "sprite": "blip_location_bank",
+      "background": "blip_gang_bg",
+      "fill": "#77d777"
+    },
+    "big_banks_blip": {
+      "sprite": "blip_location_bank_high_value",
+      "background": "blip_gang_bg",
+      "fill": "#77d777"
+    },
+    "clubs_blip": {
+      "sprite": "blip_location_nightclub",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "liquor_stores_blip": {
+      "sprite": "blip_store_liquor",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "car_washes_blip": {
+      "sprite": "blip_store_car_wash",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "shooting_ranges_blip": {
+      "sprite": "blip_activity_shooting_range",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "pawn_shops_blip": {
+      "sprite": "blip_store_pawn",
+      "background": "blip_gang_bg",
+      "fill": "#77d777"
+    },
+    "payday_loans_blip": {
+      "sprite": "blip_store_loans",
+      "background": "blip_gang_bg",
+      "fill": "#77d777"
+    },
+    "fast_food_blip": {
+      "sprite": "blip_store_food_takeaway",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "souvenir_swimwear_blip": {
+      "sprite": "blip_store_clothes_souvenir",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "electronics_blip": {
+      "sprite": "blip_store_electronics",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "formal_blip": {
+      "sprite": "blip_store_clothes_formal",
+      "background": "blip_location_bg",
+      "fill": "#ffdad5"
+    },
+    "base_jumps_blip": {
+      "sprite": "base_jumps_blip"
+    },
+    "electric_chargers_blip": {
+      "sprite": "electric_chargers_blip"
+    },
+    "stunt_jumps_blip": {
+      "sprite": "stunt_jumps_blip"
+    },
+    "cafes_takeout_blip": {
+      "sprite": "blip_store_food_takeaway",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "convenience_stores_blip": {
+      "sprite": "blip_store_convenience",
+      "background": "blip_location_bg",
+      "fill": "#d9e6f9"
+    },
+    "atms_blip": {
+      "sprite": "atms_blip"
+    },
+    "atm_towables_blip": {
+      "sprite": "blip_ambient_atm",
+      "tint": "#77d777"
+    },
+    "basketball_hoops_blip": {
+      "sprite": "basketball_hoops_blip"
+    },
+    "arcade_machines_blip": {
+      "sprite": "arcade_machines_blip"
+    },
+    "easter_eggs_blip": {
+      "sprite": "easter_eggs_blip",
+      "size": 1.1093
+    },
+    "random_encounters_blip": {
+      "sprite": "random_encounters_blip"
+    },
+    "low_end_jewelry_stores_blip": {
+      "sprite": "blip_store_jewelry",
+      "background": "blip_gang_bg",
+      "fill": "#77d777"
+    },
+    "high_end_jewelry_stores_blip": {
+      "sprite": "blip_store_jewelry_high_value",
+      "background": "blip_gang_bg",
+      "fill": "#77d777"
+    },
+    "bus_stops_blip": {
+      "sprite": "bus_stops_blip"
+    },
+    "the_guardia_brothers_blip": {
+      "sprite": "blip_gang_guardiabrothers",
+      "background": "blip_gang_bg",
+      "fill": "#ffd464"
+    },
+    "final_chapter_blip": {
+      "sprite": "blip_gang_final_chapter",
+      "background": "blip_gang_bg",
+      "fill": "#ffd464"
+    },
+    "kingfishers_blip": {
+      "sprite": "blip_gang_kingfishers",
+      "background": "blip_gang_bg",
+      "fill": "#ffd464"
+    },
+    "kolt_associates_blip": {
+      "sprite": "blip_gang_kolts",
+      "background": "blip_gang_bg",
+      "fill": "#ffd464"
+    },
+    "la_polilla_negra_blip": {
+      "sprite": "blip_gang_pollilanegra",
+      "background": "blip_gang_bg",
+      "fill": "#ffd464"
+    },
+    "m7_blip": {
+      "sprite": "blip_gang_m7",
+      "background": "blip_gang_bg",
+      "fill": "#ffd464"
+    },
+    "ptt_youngin_blip": {
+      "sprite": "blip_gang_ptty",
+      "background": "blip_gang_bg",
+      "fill": "#ffd464"
+    },
+    "san4san_blip": {
+      "sprite": "blip_gang_san4san",
+      "background": "blip_gang_bg",
+      "fill": "#ffd464"
+    },
+    "thrillbilly_mud_club_blip": {
+      "sprite": "blip_activity_mudclub",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "ambrosia_raceway_blip": {
+      "sprite": "blip_activity_racing_track",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "gellhorn_raceway_blip": {
+      "sprite": "blip_activity_racing_track",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "hamlet_boone_speedway_blip": {
+      "sprite": "blip_activity_racing_track",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "racing_challenges_blip": {
+      "sprite": "blip_activity_racing_challenge",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "racing_introductions_blip": {
+      "sprite": "blip_activity_racing_track",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "blip_activity_racing_muscle": {
+      "sprite": "blip_activity_racing_muscle",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "blip_activity_racing_sport": {
+      "sprite": "blip_activity_racing_sport",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "blip_activity_racing_bike": {
+      "sprite": "blip_activity_racing_bike",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "animal_crackers_blip": {
+      "sprite": "blip_activity_racing_offroad",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "blip_activity_mudclub_billy": {
+      "sprite": "blip_activity_mudclub_billy",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "hit_n_run_vc_blip": {
+      "sprite": "blip_activity_racing_street",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "blip_activity_racing_demolition": {
+      "sprite": "blip_activity_racing_demolition",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "top_fun_drones_blip": {
+      "sprite": "blip_activity_racing_drone",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "blip_activity_dirt_racing": {
+      "sprite": "blip_activity_dirt_racing",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "mini_golf_courses_blip": {
+      "sprite": "blip_activity_golf",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "golf_courses_blip": {
+      "sprite": "blip_activity_golf",
+      "background": "blip_location_bg",
+      "fill": "#9eb6f4"
+    },
+    "jack_of_hearts_blip": {
+      "sprite": "jack_of_hearts_blip",
+      "tint": "#ffd464"
+    },
+    "nine1nine_blip": {
+      "sprite": "nine1nine_blip",
+      "tint": "#ffd464"
+    },
+    "delights_blip": {
+      "sprite": "delights_blip",
+      "tint": "#ffd464"
+    },
+    "book_swaps_blip": {
+      "sprite": "book_swaps_blip"
+    },
+    "landmarks_blip": {
+      "sprite": "landmarks_blip"
+    },
+    "curiosities_blip": {
+      "sprite": "curiosities_blip"
+    },
+    "sculptures_blip": {
+      "sprite": "sculptures_blip"
+    },
+    "unique_playlists_blip": {
+      "sprite": "unique_playlists_blip"
+    },
+    "1010_murals_blip": {
+      "sprite": "1010_murals_blip"
+    },
+    "no_flusher_tags_blip": {
+      "sprite": "no_flusher_tags_blip",
+      "size": 1.1333
+    },
+    "underwater_discoveries_blip": {
+      "sprite": "underwater_discoveries_blip"
+    },
+    "ahol_street_art_blip": {
+      "sprite": "ahol_street_art_blip",
+      "size": 1.2667
+    },
+    "cocaine_flamingos_blip": {
+      "sprite": "cocaine_flamingos_blip"
+    },
+    "magazines_blip": {
+      "sprite": "magazines_blip",
+      "tint": "#9eb6f4"
+    },
+    "magazines_blip_native_tattoo_magazines": {
+      "sprite": "magazines_blip",
+      "tint": "#e386b7"
+    },
+    "magazines_blip_native_reading_collectibles": {
+      "sprite": "magazines_blip",
+      "tint": "#ffd464"
+    },
+    "luxury_watches_blip": {
+      "sprite": "luxury_watches_blip",
+      "tint": "#ffd464"
+    },
+    "kentons_treasures_blip": {
+      "sprite": "kentons_treasures_blip",
+      "size": 1.1333
+    },
+    "scoop_containers_blip": {
+      "sprite": "scoop_containers_blip",
+      "tint": "#ffd464"
+    },
+    "knife_flights_blip": {
+      "sprite": "knife_flights_blip"
+    },
+    "under_bridges_blip": {
+      "sprite": "under_bridges_blip"
+    },
+    "fishing_hotspots_blip": {
+      "sprite": "fishing_hotspots_blip",
+      "tint": "#c6a0f7"
+    },
+    "criminals_blip": {
+      "sprite": "blip_location_gang_hideout",
+      "background": "blip_gang_bg",
+      "fill": "#ffd464"
+    },
+    "pool_tables_blip": {
+      "sprite": "pool_tables_blip"
+    },
+    "meditations_blip": {
+      "sprite": "meditations_blip",
+      "background": "blip_mission_bg",
+      "fill": "#c6a0f7",
+      "scale": 0.73,
+      "backgroundScale": 0.875
+    },
+    "blip_collectible_wyman": {
+      "sprite": "blip_car",
+      "tint": "#22e8cd"
+    },
+    "meteorites_blip": {
+      "sprite": "meteorites_blip",
+      "size": 1.2667
+    },
+    "blip_location_synthetic_lab": {
+      "sprite": "blip_location_synthetic_lab",
+      "background": "blip_mission_bg",
+      "fill": "#c6a0f7",
+      "scale": 0.73,
+      "backgroundScale": 0.875
+    },
+    "blip_mission_kirk": {
+      "sprite": "blip_mission_kirk",
+      "background": "blip_mission_bg",
+      "fill": "#000000",
+      "tint": "#e386b7",
+      "size": 1.1093
+    }
+  }
+}

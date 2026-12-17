@@ -1,0 +1,572 @@
+[
+  {
+    "name": "Leonida Keys",
+    "x": -2509.847,
+    "y": -5759.287,
+    "zoom": 0
+  },
+  {
+    "name": "Port Gellhorn",
+    "x": -6500.611,
+    "y": 3967.729,
+    "zoom": 0
+  },
+  {
+    "name": "Vice City",
+    "x": -672.92,
+    "y": -391.152,
+    "zoom": 0
+  },
+  {
+    "name": "Ambrosia",
+    "x": -2852.484,
+    "y": 3900.987,
+    "zoom": 1
+  },
+  {
+    "name": "Grassrivers",
+    "x": -3600.707,
+    "y": -4429.9,
+    "zoom": 1
+  },
+  {
+    "name": "Kelly County",
+    "x": -5765.696,
+    "y": 3189.087,
+    "zoom": 1
+  },
+  {
+    "name": "Leonard County",
+    "x": -963.841,
+    "y": 4086.434,
+    "zoom": 1
+  },
+  {
+    "name": "Lummox County",
+    "x": -3936.535,
+    "y": 7443.363,
+    "zoom": 1
+  },
+  {
+    "name": "Mariana County",
+    "x": -5261.955,
+    "y": -3872.975,
+    "zoom": 1
+  },
+  {
+    "name": "Mount Kalaga National Park",
+    "x": -3572.175,
+    "y": 6615.17,
+    "zoom": 1
+  },
+  {
+    "name": "Vice Beach",
+    "x": 1353.606,
+    "y": 888.819,
+    "zoom": 1
+  },
+  {
+    "name": "Vice-Dale County",
+    "x": -686.116,
+    "y": -446.055,
+    "zoom": 1
+  },
+  {
+    "name": "Abismo Key",
+    "x": -4296.477,
+    "y": -7458.129,
+    "zoom": 2
+  },
+  {
+    "name": "Belpoint",
+    "x": -8395.722,
+    "y": 180.867,
+    "zoom": 2
+  },
+  {
+    "name": "Belville",
+    "x": -1155.221,
+    "y": 3375.717,
+    "zoom": 2
+  },
+  {
+    "name": "Bobcat Key",
+    "x": -6382.737,
+    "y": -1894.606,
+    "zoom": 2
+  },
+  {
+    "name": "Bonanza",
+    "x": -4108.164,
+    "y": 8429.357,
+    "zoom": 2
+  },
+  {
+    "name": "Buckskin Swamp",
+    "x": -3834.44,
+    "y": 1202.889,
+    "zoom": 2
+  },
+  {
+    "name": "Capri",
+    "x": -6951.756,
+    "y": 227.393,
+    "zoom": 2
+  },
+  {
+    "name": "Corsair Key",
+    "x": -844.528,
+    "y": -3910.991,
+    "zoom": 2
+  },
+  {
+    "name": "Crude Islands",
+    "x": -8490.355,
+    "y": 2232.532,
+    "zoom": 2
+  },
+  {
+    "name": "Draper Island",
+    "x": -7771.955,
+    "y": 4753.877,
+    "zoom": 2
+  },
+  {
+    "name": "East Lummox County",
+    "x": -1646.184,
+    "y": 7450.983,
+    "zoom": 2
+  },
+  {
+    "name": "Emerald Springs",
+    "x": -3936.226,
+    "y": 2612.135,
+    "zoom": 2
+  },
+  {
+    "name": "Featherstone Islands",
+    "x": -5328.992,
+    "y": 8314.503,
+    "zoom": 2
+  },
+  {
+    "name": "Frampton Islands",
+    "x": -1542.419,
+    "y": 8323.469,
+    "zoom": 2
+  },
+  {
+    "name": "Frogswater",
+    "x": -4177.664,
+    "y": 4222.208,
+    "zoom": 2
+  },
+  {
+    "name": "Gellhorn",
+    "x": -6240.368,
+    "y": 2345.542,
+    "zoom": 2
+  },
+  {
+    "name": "Grayson",
+    "x": -5532.651,
+    "y": 6902.027,
+    "zoom": 2
+  },
+  {
+    "name": "Gulf of Leonida",
+    "x": -10561.919,
+    "y": 5585.196,
+    "zoom": 2
+  },
+  {
+    "name": "Hamlet",
+    "x": -2743.362,
+    "y": -3296.573,
+    "zoom": 2
+  },
+  {
+    "name": "Hyde Island",
+    "x": -2333.62,
+    "y": 9025.154,
+    "zoom": 2
+  },
+  {
+    "name": "Key Lento",
+    "x": -2608.968,
+    "y": -6326.331,
+    "zoom": 2
+  },
+  {
+    "name": "Lake Leonida",
+    "x": -1986.019,
+    "y": 4786.367,
+    "zoom": 2
+  },
+  {
+    "name": "Little Hardin Island",
+    "x": 450.268,
+    "y": 5920.64,
+    "zoom": 2
+  },
+  {
+    "name": "Manifest Canyon",
+    "x": -5471.727,
+    "y": 5249.837,
+    "zoom": 2
+  },
+  {
+    "name": "Maroon Key",
+    "x": -4530.343,
+    "y": -6770.218,
+    "zoom": 2
+  },
+  {
+    "name": "Mile Zero Air Station",
+    "x": -6954.083,
+    "y": -6655.744,
+    "zoom": 2
+  },
+  {
+    "name": "Millport",
+    "x": -1197.38,
+    "y": 6615.32,
+    "zoom": 2
+  },
+  {
+    "name": "Moreau",
+    "x": -3555.615,
+    "y": 7817.177,
+    "zoom": 2
+  },
+  {
+    "name": "North Kelly County",
+    "x": -3664.886,
+    "y": 5340.048,
+    "zoom": 2
+  },
+  {
+    "name": "North Leonard County",
+    "x": -2106.64,
+    "y": 5585.254,
+    "zoom": 2
+  },
+  {
+    "name": "North Mariana County",
+    "x": -4541.609,
+    "y": -1166.648,
+    "zoom": 2
+  },
+  {
+    "name": "Permit Keys",
+    "x": -5807.828,
+    "y": -6280.759,
+    "zoom": 2
+  },
+  {
+    "name": "Riquezas Keys",
+    "x": -8057.958,
+    "y": -5971.172,
+    "zoom": 2
+  },
+  {
+    "name": "Saint Attaway Islands",
+    "x": -3188.664,
+    "y": 8642.041,
+    "zoom": 2
+  },
+  {
+    "name": "Sandbars",
+    "x": -9012.819,
+    "y": 2933.373,
+    "zoom": 2
+  },
+  {
+    "name": "Shoeless Keys",
+    "x": -2846.444,
+    "y": -5216.15,
+    "zoom": 2
+  },
+  {
+    "name": "South Kelly County",
+    "x": -5673.658,
+    "y": 726.068,
+    "zoom": 2
+  },
+  {
+    "name": "South Leonard County",
+    "x": -1966.359,
+    "y": 2105.751,
+    "zoom": 2
+  },
+  {
+    "name": "South Vice-Dale County",
+    "x": -1960.637,
+    "y": -2907.207,
+    "zoom": 2
+  },
+  {
+    "name": "South West Lummox County",
+    "x": -5416.821,
+    "y": 6482.176,
+    "zoom": 2
+  },
+  {
+    "name": "Southwind",
+    "x": -6382.93,
+    "y": -6440.229,
+    "zoom": 2
+  },
+  {
+    "name": "VCIA",
+    "x": -2569.06,
+    "y": -768.582,
+    "zoom": 2
+  },
+  {
+    "name": "Waning Sands",
+    "x": -359.053,
+    "y": 4614.854,
+    "zoom": 2
+  },
+  {
+    "name": "Watson Bay",
+    "x": -4732.917,
+    "y": -3302.73,
+    "zoom": 2
+  },
+  {
+    "name": "West Vice-Dale County",
+    "x": -4074.558,
+    "y": 33.32,
+    "zoom": 2
+  },
+  {
+    "name": "Wild Hog Point",
+    "x": -7625.066,
+    "y": 3197.9,
+    "zoom": 2
+  },
+  {
+    "name": "Zephyr Islands",
+    "x": -6995.399,
+    "y": 6180.082,
+    "zoom": 2
+  },
+  {
+    "name": "Big Pine",
+    "x": -5200.754,
+    "y": -1826.886,
+    "zoom": 3
+  },
+  {
+    "name": "Bluegrass",
+    "x": -2456.97,
+    "y": -2045.3,
+    "zoom": 3
+  },
+  {
+    "name": "Lake Tallaloko",
+    "x": -1781.463,
+    "y": 7127.43,
+    "zoom": 3
+  },
+  {
+    "name": "Leonida Bay",
+    "x": -5632.927,
+    "y": -5145.45,
+    "zoom": 3
+  },
+  {
+    "name": "Pelican Valley",
+    "x": -3732.487,
+    "y": -4061.872,
+    "zoom": 3
+  },
+  {
+    "name": "Rusty Town",
+    "x": -6873.546,
+    "y": 624.936,
+    "zoom": 3
+  },
+  {
+    "name": "Balsero",
+    "x": -2275.606,
+    "y": 944.198,
+    "zoom": 4
+  },
+  {
+    "name": "Bayside",
+    "x": -95.863,
+    "y": 1399.403,
+    "zoom": 4
+  },
+  {
+    "name": "Catalan Key",
+    "x": -235.216,
+    "y": -2117.763,
+    "zoom": 4
+  },
+  {
+    "name": "Crosstown",
+    "x": -725.421,
+    "y": 1035.472,
+    "zoom": 4
+  },
+  {
+    "name": "Dalton Island",
+    "x": 1849.06,
+    "y": -1365.871,
+    "zoom": 4
+  },
+  {
+    "name": "Decor District",
+    "x": -149.462,
+    "y": 2199.375,
+    "zoom": 4
+  },
+  {
+    "name": "Downtown",
+    "x": -514.583,
+    "y": -46.945,
+    "zoom": 4
+  },
+  {
+    "name": "Gloriana Key",
+    "x": 756.389,
+    "y": -1646.881,
+    "zoom": 4
+  },
+  {
+    "name": "Kalaga Reservoir",
+    "x": -2902.538,
+    "y": 6720.913,
+    "zoom": 4
+  },
+  {
+    "name": "La Perle",
+    "x": -867.575,
+    "y": 1649.275,
+    "zoom": 4
+  },
+  {
+    "name": "Leaf Links",
+    "x": 567.219,
+    "y": 2505.402,
+    "zoom": 4
+  },
+  {
+    "name": "Little Cuba",
+    "x": -1197.367,
+    "y": 93.692,
+    "zoom": 4
+  },
+  {
+    "name": "Manifest Reservoir",
+    "x": -4583.438,
+    "y": 5814.268,
+    "zoom": 4
+  },
+  {
+    "name": "Ocean Beach",
+    "x": 1780.201,
+    "y": 312.913,
+    "zoom": 4
+  },
+  {
+    "name": "Peacock Bay",
+    "x": -1105.097,
+    "y": -2145.782,
+    "zoom": 4
+  },
+  {
+    "name": "Port Vice City",
+    "x": 723.266,
+    "y": -525.203,
+    "zoom": 4
+  },
+  {
+    "name": "Rialto Islands",
+    "x": 527.312,
+    "y": 1217.666,
+    "zoom": 4
+  },
+  {
+    "name": "Rockridge",
+    "x": -1363.665,
+    "y": 904.248,
+    "zoom": 4
+  },
+  {
+    "name": "Salton",
+    "x": -1703.125,
+    "y": 17.764,
+    "zoom": 4
+  },
+  {
+    "name": "Southside",
+    "x": -1831.18,
+    "y": -2146.585,
+    "zoom": 4
+  },
+  {
+    "name": "Starfish Island",
+    "x": 772.632,
+    "y": 511.683,
+    "zoom": 4
+  },
+  {
+    "name": "Stockyard",
+    "x": -349.639,
+    "y": 1872.238,
+    "zoom": 4
+  },
+  {
+    "name": "Tequesta",
+    "x": -832.255,
+    "y": -1140.633,
+    "zoom": 4
+  },
+  {
+    "name": "Tequesta Retreat",
+    "x": -146.374,
+    "y": -1062.392,
+    "zoom": 4
+  },
+  {
+    "name": "Washington Beach",
+    "x": 1462.992,
+    "y": 2189.693,
+    "zoom": 4
+  },
+  {
+    "name": "Waxman Island",
+    "x": 497.592,
+    "y": 288.055,
+    "zoom": 4
+  },
+  {
+    "name": "Abajo Village",
+    "x": -822.076,
+    "y": -247.371,
+    "zoom": 5
+  },
+  {
+    "name": "Artist Village",
+    "x": -2924.415,
+    "y": -6381.753,
+    "zoom": 5
+  },
+  {
+    "name": "Elwood Lewis Village",
+    "x": -957.882,
+    "y": -1038.195,
+    "zoom": 5
+  },
+  {
+    "name": "Peacock Estates",
+    "x": -1128.676,
+    "y": -2601.197,
+    "zoom": 5
+  }
+]

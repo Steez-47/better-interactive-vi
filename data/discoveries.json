@@ -1,0 +1,4100 @@
+{
+  "vehicles": {
+    "8316534f": [
+      "216Cstreamer",
+      null
+    ],
+    "aae49679": [
+      "Crake",
+      null
+    ],
+    "ca495705": [
+      "Dodo",
+      "native_vehicle_model_ca495705"
+    ],
+    "39d6779e": [
+      "Bottcher Duster",
+      "native_vehicle_model_39d6779e"
+    ],
+    "05071b2d": [
+      "300-H",
+      null
+    ],
+    "3f119114": [
+      "Jet",
+      null
+    ],
+    "8e6971d3": [
+      "015A",
+      "native_vehicle_model_8e6971d3"
+    ],
+    "8c0b8052": [
+      "Lapwing Mallard",
+      "native_vehicle_model_8c0b8052"
+    ],
+    "97e55d11": [
+      "Mammatus",
+      "native_vehicle_model_97e55d11"
+    ],
+    "9d0450ca": [
+      "Maverick",
+      "native_vehicle_model_9d0450ca"
+    ],
+    "b2cf7250": [
+      "Lapwing Nimbus",
+      "native_vehicle_model_b2cf7250"
+    ],
+    "d4ae63d9": [
+      "Sea Sparrow",
+      "native_vehicle_model_d4ae63d9"
+    ],
+    "b79c1bf5": [
+      "Shamal",
+      null
+    ],
+    "881b4b5a": [
+      "SuperVolito",
+      null
+    ],
+    "ebc24df2": [
+      "Swift",
+      null
+    ],
+    "920016f1": [
+      "Buckingham Volatus",
+      "native_vehicle_model_920016f1"
+    ],
+    "2d6d913b": [
+      "Alvino V1",
+      "native_vehicle_model_2d6d913b"
+    ],
+    "afca1a4f": [
+      "Bravado Aphid",
+      "native_vehicle_model_afca1a4f"
+    ],
+    "81e38f7f": [
+      "Avarus",
+      "native_vehicle_model_81e38f7f"
+    ],
+    "e5ba6858": [
+      "Nagasaki Street Blazer",
+      "native_vehicle_model_e5ba6858"
+    ],
+    "43779c54": [
+      "BMX",
+      "native_vehicle_model_43779c54"
+    ],
+    "00abb0c0": [
+      "Nagasaki Carbon RS",
+      "native_vehicle_model_00abb0c0"
+    ],
+    "17420102": [
+      "'72 Western Cliffhanger",
+      "native_vehicle_model_17420102"
+    ],
+    "1aba13b5": [
+      "Cruiser",
+      "native_vehicle_model_1aba13b5"
+    ],
+    "20898aff": [
+      "Walter Crusher",
+      "native_vehicle_model_20898aff"
+    ],
+    "9c669788": [
+      "Double",
+      null
+    ],
+    "015e402d": [
+      "FAN-E",
+      null
+    ],
+    "6882fa73": [
+      "'72 Enduro",
+      "native_vehicle_model_6882fa73"
+    ],
+    "7324e3d9": [
+      "Erode",
+      "native_vehicle_model_7324e3d9"
+    ],
+    "794cb30c": [
+      "Esskey",
+      null
+    ],
+    "25676eaf": [
+      "Fcr",
+      null
+    ],
+    "26321e67": [
+      "Lectro",
+      null
+    ],
+    "4ec25b53": [
+      "Lombike",
+      null
+    ],
+    "a5325278": [
+      "Manchez",
+      "native_vehicle_model_a5325278"
+    ],
+    "b16e0de6": [
+      "Boomazoom",
+      "native_vehicle_model_a9cd7aa5"
+    ],
+    "4b70d427": [
+      "Nightblade",
+      "native_vehicle_model_4b70d427"
+    ],
+    "a91f52d1": [
+      "Nimbe",
+      "native_vehicle_model_a91f52d1"
+    ],
+    "8a7c7ac3": [
+      "Ragno",
+      "native_vehicle_model_8a7c7ac3"
+    ],
+    "2ef89e46": [
+      "Sanchez",
+      "native_vehicle_model_2ef89e46"
+    ],
+    "f4e1aa15": [
+      "Scorcher",
+      "native_vehicle_model_f4e1aa15"
+    ],
+    "4e4efe36": [
+      "SFB 1000",
+      null
+    ],
+    "0aaa8b43": [
+      "Sovereign 107",
+      "native_vehicle_model_0aaa8b43"
+    ],
+    "4339cd69": [
+      "Endurex Aerobike",
+      "native_vehicle_model_4339cd69"
+    ],
+    "11cbc051": [
+      "Dinka Verus",
+      "native_vehicle_model_11cbc051"
+    ],
+    "de05fb87": [
+      "Western Zombie Bobber",
+      "native_vehicle_model_de05fb87"
+    ],
+    "8777ee43": [
+      "Akane",
+      "native_vehicle_model_8777ee43"
+    ],
+    "32f45821": [
+      "'93 Dundreary Arcturus",
+      "native_vehicle_model_32f45821"
+    ],
+    "3dee5eda": [
+      "'85 Blista",
+      "native_vehicle_model_3dee5eda"
+    ],
+    "68a5d1ef": [
+      "Cypher",
+      "native_vehicle_model_68a5d1ef"
+    ],
+    "28eab80f": [
+      "Obey 8F Drafter",
+      "native_vehicle_model_28eab80f"
+    ],
+    "0bba2261": [
+      "'90 Elegy",
+      "native_vehicle_model_0bba2261"
+    ],
+    "e43c11e5": [
+      "Fathom FR36",
+      "native_vehicle_model_e43c11e5"
+    ],
+    "7836ce2f": [
+      "'85 Futo",
+      "native_vehicle_model_7836ce2f"
+    ],
+    "23ca25f2": [
+      "'32 Hustler",
+      "native_vehicle_model_23ca25f2"
+    ],
+    "2a083060": [
+      "'90 Lasso",
+      "native_vehicle_model_2a083060"
+    ],
+    "e550775b": [
+      "Paragon",
+      "native_vehicle_model_e550775b"
+    ],
+    "e9805550": [
+      "Penumbra",
+      "native_vehicle_model_e9805550"
+    ],
+    "d3be5f0c": [
+      "'97 Maibatsu Penumbra FF",
+      "native_vehicle_model_d3be5f0c"
+    ],
+    "f26ceff9": [
+      "'82 Ruiner",
+      "native_vehicle_model_f26ceff9"
+    ],
+    "34cfa6fa": [
+      "Schutzen",
+      "native_vehicle_model_34cfa6fa"
+    ],
+    "a42fc3a5": [
+      "Vectre",
+      "native_vehicle_model_a42fc3a5"
+    ],
+    "8cf5cae1": [
+      "Buckingham Windsor Drop",
+      "native_vehicle_model_8cf5cae1"
+    ],
+    "b8e2ae18": [
+      "APOC",
+      "native_vehicle_model_b8e2ae18"
+    ],
+    "d756460c": [
+      "Buccaneer",
+      null
+    ],
+    "14d69010": [
+      "'65 Dundreary Chino",
+      "native_vehicle_model_14d69010"
+    ],
+    "3c4e2113": [
+      "'64 Invetero Coquette",
+      "native_vehicle_model_3c4e2113"
+    ],
+    "0443b4f4": [
+      "'55 Declasse Bobcat 500",
+      "native_vehicle_model_0443b4f4"
+    ],
+    "fa9d4065": [
+      "'59 Albany Devanity",
+      "native_vehicle_model_fa9d4065"
+    ],
+    "4c3fff49": [
+      "Deviant",
+      null
+    ],
+    "04ce68ac": [
+      "Dominator",
+      "native_vehicle_model_04ce68ac"
+    ],
+    "196f9418": [
+      "Vapid Dominator ASP",
+      "native_vehicle_model_196f9418"
+    ],
+    "e5b3aca1": [
+      "Dominator GT",
+      "native_vehicle_model_e5b3aca1"
+    ],
+    "e2234987": [
+      "'65 Dominator",
+      "native_vehicle_model_e2234987"
+    ],
+    "cb84df29": [
+      "'70 Ganado",
+      "native_vehicle_model_cb84df29"
+    ],
+    "734c5e50": [
+      "Gauntlet Hellfire",
+      "native_vehicle_model_734c5e50"
+    ],
+    "817afaad": [
+      "'69 Bravado Gauntlet Custom",
+      "native_vehicle_model_817afaad"
+    ],
+    "00e83c17": [
+      "Hermes",
+      null
+    ],
+    "81634188": [
+      "'77 Manana",
+      "native_vehicle_model_81634188"
+    ],
+    "831a21d5": [
+      "'77 Phoenix",
+      "native_vehicle_model_831a21d5"
+    ],
+    "59e0fbf3": [
+      "'72 Picador",
+      "native_vehicle_model_59e0fbf3"
+    ],
+    "2b7f9de3": [
+      "'56 Vapid Slamvan",
+      "native_vehicle_model_2b7f9de3"
+    ],
+    "a6a7128a": [
+      "'68 Stallion",
+      "native_vehicle_model_a6a7128a"
+    ],
+    "2bd3b846": [
+      "'55 Stanier",
+      null
+    ],
+    "59b35f0c": [
+      "Transgressor",
+      null
+    ],
+    "56d42971": [
+      "'72 Tulip",
+      "native_vehicle_model_56d42971"
+    ],
+    "1004eda4": [
+      "'78 Declasse Tulip M-100",
+      "native_vehicle_model_1004eda4"
+    ],
+    "fd128dfd": [
+      "'74 Vamos",
+      "native_vehicle_model_fd128dfd"
+    ],
+    "1635c007": [
+      "Declasse Vigero ZX Convertible",
+      "native_vehicle_model_1635c007"
+    ],
+    "6f946279": [
+      "Yosemite",
+      null
+    ],
+    "fefd644f": [
+      "Bison",
+      "native_vehicle_model_fefd644f"
+    ],
+    "17b17bf8": [
+      "Bison 1800",
+      "native_vehicle_model_17b17bf8"
+    ],
+    "50a8bee2": [
+      "Bison 3800",
+      "native_vehicle_model_50a8bee2"
+    ],
+    "ab092c04": [
+      "'95 Bison 900",
+      "native_vehicle_model_ab092c04"
+    ],
+    "3fc5d440": [
+      "'84 Declasse Bobcat XL",
+      "native_vehicle_model_3fc5d440"
+    ],
+    "f3a5f200": [
+      "Caracara 4x4",
+      "native_vehicle_model_f3a5f200"
+    ],
+    "28b67aca": [
+      "Contender",
+      "native_vehicle_model_28b67aca"
+    ],
+    "4e393796": [
+      "Vapid Montagne Pickup",
+      "native_vehicle_model_4e393796"
+    ],
+    "52db01e0": [
+      "'86 Rancher",
+      "native_vehicle_model_52db01e0"
+    ],
+    "b802dd46": [
+      "'84 Rebel",
+      "native_vehicle_model_b802dd46"
+    ],
+    "39dd8bb8": [
+      "Reclaimer",
+      "native_vehicle_model_39dd8bb8"
+    ],
+    "b9ab1496": [
+      "'70 Vapid Reclaimer",
+      "native_vehicle_model_b9ab1496"
+    ],
+    "a4a4e453": [
+      "Riata",
+      null
+    ],
+    "ddc0337e": [
+      "Sandking XL",
+      "native_vehicle_model_ddc0337e"
+    ],
+    "5255a737": [
+      "Vapid Sandking XT",
+      "native_vehicle_model_5255a737"
+    ],
+    "62d848c4": [
+      "'81 Declasse Walton",
+      "native_vehicle_model_62d848c4"
+    ],
+    "8ef5e388": [
+      "Yosemite 1500",
+      "native_vehicle_model_8ef5e388"
+    ],
+    "fdaebf27": [
+      "Aleutian",
+      null
+    ],
+    "e8ee6ce3": [
+      "Allander",
+      "native_vehicle_model_e8ee6ce3"
+    ],
+    "258c9364": [
+      "Astron",
+      "native_vehicle_model_258c9364"
+    ],
+    "08852855": [
+      "Baller",
+      "native_vehicle_model_08852855"
+    ],
+    "cc8a305c": [
+      "Baller ST-D",
+      "native_vehicle_model_cc8a305c"
+    ],
+    "c29f8f4e": [
+      "Cavalcade XL",
+      "native_vehicle_model_c29f8f4e"
+    ],
+    "cf37bcc3": [
+      "'82 Crawler",
+      "native_vehicle_model_cf37bcc3"
+    ],
+    "d2389392": [
+      "Dorado",
+      "native_vehicle_model_d2389392"
+    ],
+    "462fe277": [
+      "Dubsta",
+      "native_vehicle_model_462fe277"
+    ],
+    "9628879c": [
+      "Granger",
+      "native_vehicle_model_9628879c"
+    ],
+    "1677cbb9": [
+      "Granger 3600LX",
+      "native_vehicle_model_1677cbb9"
+    ],
+    "d7c7b446": [
+      "Bravado Gresley XT",
+      "native_vehicle_model_d7c7b446"
+    ],
+    "ea6a047f": [
+      "'95 Hellion",
+      "native_vehicle_model_ea6a047f"
+    ],
+    "1b8165d3": [
+      "Jubilee",
+      "native_vehicle_model_1b8165d3"
+    ],
+    "f8c2e0e7": [
+      "Canis Kamacho",
+      "native_vehicle_model_f8c2e0e7"
+    ],
+    "ce0b9f22": [
+      "Landstalker XL",
+      "native_vehicle_model_ce0b9f22"
+    ],
+    "36848602": [
+      "Canis Mesa",
+      "native_vehicle_model_36848602"
+    ],
+    "e1b7c320": [
+      "Montagne",
+      "native_vehicle_model_e1b7c320"
+    ],
+    "16c43d15": [
+      "Montagne XL",
+      "native_vehicle_model_16c43d15"
+    ],
+    "d77e5276": [
+      "Rebla GTS",
+      "native_vehicle_model_d77e5276"
+    ],
+    "457926d1": [
+      "Riataclassic",
+      null
+    ],
+    "ba5334ac": [
+      "Toros",
+      "native_vehicle_model_ba5334ac"
+    ],
+    "47bbcf2e": [
+      "XLS",
+      "native_vehicle_model_47bbcf2e"
+    ],
+    "b98738f8": [
+      "Animus",
+      "native_vehicle_model_b98738f8"
+    ],
+    "d3d366b1": [
+      "Asterope GZ",
+      "native_vehicle_model_d3d366b1"
+    ],
+    "ff2cd77b": [
+      "Bogan",
+      "native_vehicle_model_ff2cd77b"
+    ],
+    "edd516c6": [
+      "'07 Buffalo",
+      "native_vehicle_model_edd516c6"
+    ],
+    "36f2d2cf": [
+      "'19 Buffalo",
+      "native_vehicle_model_36f2d2cf"
+    ],
+    "16186345": [
+      "Chavos XS",
+      "native_vehicle_model_16186345"
+    ],
+    "d7278283": [
+      "'85 Emperor",
+      "native_vehicle_model_d7278283"
+    ],
+    "3a196cea": [
+      "'98 Feroci",
+      "native_vehicle_model_3a196cea"
+    ],
+    "edb3aebd": [
+      "Greta",
+      "native_vehicle_model_edb3aebd"
+    ],
+    "7eaac5f4": [
+      "'92 Grouse",
+      "native_vehicle_model_7eaac5f4"
+    ],
+    "e3788bb1": [
+      "'95 Impaler SZ",
+      "native_vehicle_model_e3788bb1"
+    ],
+    "f55d2f7a": [
+      "'80 Impaler",
+      "native_vehicle_model_f55d2f7a"
+    ],
+    "34dd8aa1": [
+      "Intruder",
+      "native_vehicle_model_34dd8aa1"
+    ],
+    "f38c4245": [
+      "Jugular",
+      "native_vehicle_model_f38c4245"
+    ],
+    "57a536c6": [
+      "Lowline",
+      "native_vehicle_model_57a536c6"
+    ],
+    "8a6354b8": [
+      "'20 Impaler",
+      "native_vehicle_model_8a6354b8"
+    ],
+    "615872f5": [
+      "'71 Parkland",
+      "native_vehicle_model_615872f5"
+    ],
+    "20fe4623": [
+      "Schyster PMP 700",
+      "native_vehicle_model_20fe4623"
+    ],
+    "bb6b404f": [
+      "Albany Primo",
+      "native_vehicle_model_bb6b404f"
+    ],
+    "a4d99b7d": [
+      "Raiden",
+      "native_vehicle_model_a4d99b7d"
+    ],
+    "cff986eb": [
+      "Schafter S",
+      "native_vehicle_model_cff986eb"
+    ],
+    "a7ede74d": [
+      "'98 Stanier",
+      "native_vehicle_model_a7ede74d"
+    ],
+    "33f2dea5": [
+      "Stanier G2",
+      "native_vehicle_model_33f2dea5"
+    ],
+    "3adb9758": [
+      "Sugoi",
+      "native_vehicle_model_3adb9758"
+    ],
+    "cc891feb": [
+      "'61 Sirius Sungrazer",
+      "native_vehicle_model_cc891feb"
+    ],
+    "b5d306a4": [
+      "Tailgater S",
+      "native_vehicle_model_b5d306a4"
+    ],
+    "56cdee7d": [
+      "V-STR",
+      "native_vehicle_model_56cdee7d"
+    ],
+    "fe77eae6": [
+      "Transient",
+      "native_vehicle_model_737daec2"
+    ],
+    "dcbe2e3f": [
+      "Woodland",
+      null
+    ],
+    "c1e908d2": [
+      "Banshee",
+      "native_vehicle_model_c1e908d2"
+    ],
+    "7b8ab45f": [
+      "Carbonizzare",
+      "native_vehicle_model_7b8ab45f"
+    ],
+    "440851d8": [
+      "Comet S2",
+      "native_vehicle_model_440851d8"
+    ],
+    "c189e231": [
+      "'88 Pfister Comet",
+      "native_vehicle_model_c189e231"
+    ],
+    "067bc037": [
+      "Coquette",
+      "native_vehicle_model_067bc037"
+    ],
+    "98f65a5e": [
+      "Coquette D10",
+      "native_vehicle_model_98f65a5e"
+    ],
+    "4dc079d7": [
+      "Pfister Growler",
+      "native_vehicle_model_4dc079d7"
+    ],
+    "63171d46": [
+      "'64 Mamba GT",
+      null
+    ],
+    "91ca96ee": [
+      "Neon",
+      "native_vehicle_model_91ca96ee"
+    ],
+    "a774b5a6": [
+      "Schafter V12",
+      "native_vehicle_model_a774b5a6"
+    ],
+    "fc878c91": [
+      "'85 Sentinel",
+      "native_vehicle_model_fc878c91"
+    ],
+    "39da2754": [
+      "Sultan",
+      "native_vehicle_model_39da2754"
+    ],
+    "070da056": [
+      "Wymankitcar",
+      null
+    ],
+    "0d4e5f4d": [
+      "'95 Cheetah",
+      null
+    ],
+    "4ee74355": [
+      "Progen Emerus",
+      "native_vehicle_model_4ee74355"
+    ],
+    "3944d5a0": [
+      "Furia",
+      "native_vehicle_model_3944d5a0"
+    ],
+    "ac33179c": [
+      "'96 Infernus",
+      "native_vehicle_model_ac33179c"
+    ],
+    "bb78956a": [
+      "Itali RSX",
+      "native_vehicle_model_bb78956a"
+    ],
+    "1044926f": [
+      "Tempesta",
+      "native_vehicle_model_1044926f"
+    ],
+    "3e3d1f59": [
+      "Thrax",
+      null
+    ],
+    "78529595": [
+      "Vitello",
+      "native_vehicle_model_78529595"
+    ],
+    "d757d97d": [
+      "Zorrusso",
+      "native_vehicle_model_d757d97d"
+    ],
+    "5d0aac8f": [
+      "Airtug",
+      "native_vehicle_model_5d0aac8f"
+    ],
+    "44623884": [
+      "Caddy",
+      "native_vehicle_model_44623884"
+    ],
+    "dff0594c": [
+      "'82 Maibatsu Caddy",
+      "native_vehicle_model_dff0594c"
+    ],
+    "58e49664": [
+      "Lifta",
+      "native_vehicle_model_58e49664"
+    ],
+    "77f52591": [
+      "Golfcarthotrod",
+      null
+    ],
+    "cd935ef9": [
+      "Brute Ripley",
+      "native_vehicle_model_cd935ef9"
+    ],
+    "744ca80d": [
+      "Taco",
+      null
+    ],
+    "5dbbf4ba": [
+      "TH42 Telehandler",
+      "native_vehicle_model_5dbbf4ba"
+    ],
+    "b12314e0": [
+      "'80 Yankee",
+      "native_vehicle_model_b12314e0"
+    ],
+    "898eccea": [
+      "Boxville",
+      "native_vehicle_model_898eccea"
+    ],
+    "afbb2ca4": [
+      "'98 Burrito",
+      "native_vehicle_model_afbb2ca4"
+    ],
+    "f8d48e7a": [
+      "'78 Osprey Journey",
+      "native_vehicle_model_f8d48e7a"
+    ],
+    "ed7eada4": [
+      "Sojourn",
+      "native_vehicle_model_ed7eada4"
+    ],
+    "3e5dc117": [
+      "'83 Willard Moocher",
+      "native_vehicle_model_3e5dc117"
+    ],
+    "4543b74d": [
+      "Rumpo",
+      "native_vehicle_model_4543b74d"
+    ],
+    "ae679517": [
+      "Shifter",
+      "native_vehicle_model_ae679517"
+    ],
+    "875550ce": [
+      "Vapid Shuttle",
+      "native_vehicle_model_875550ce"
+    ],
+    "cfb3870c": [
+      "Speedo",
+      "native_vehicle_model_cfb3870c"
+    ],
+    "5f1cde43": [
+      "Benefactor Spritz",
+      "native_vehicle_model_5f1cde43"
+    ],
+    "11598105": [
+      "'95 Willard Trotter",
+      "native_vehicle_model_11598105"
+    ],
+    "ae2cc02a": [
+      "Vivanite",
+      "native_vehicle_model_ae2cc02a"
+    ],
+    "3d29cd2b": [
+      "'74 Bravado Youga",
+      "native_vehicle_model_3d29cd2b"
+    ],
+    "1779bdf3": [
+      "'79 Bravado Youga XL",
+      "native_vehicle_model_1779bdf3"
+    ],
+    "e54c8bcf": [
+      "Airboat 09",
+      "native_vehicle_model_32e37f93"
+    ],
+    "b66ead61": [
+      "Azure",
+      null
+    ],
+    "3c7261b2": [
+      "Blade 500",
+      "native_vehicle_model_3c7261b2"
+    ],
+    "1b0b0c83": [
+      "S23 CCS",
+      "native_vehicle_model_270b486f"
+    ],
+    "6c2bb75f": [
+      "Calder",
+      null
+    ],
+    "69f61675": [
+      "Clarion",
+      "native_vehicle_model_69f61675"
+    ],
+    "68874308": [
+      "Rugger Cretacean",
+      "native_vehicle_model_68874308"
+    ],
+    "50f2d941": [
+      "Calder Dibnah",
+      "native_vehicle_model_50f2d941"
+    ],
+    "3d961290": [
+      "Como",
+      "native_vehicle_model_3d961290"
+    ],
+    "0273c534": [
+      "Hulls Flatdeck",
+      "native_vehicle_model_0273c534"
+    ],
+    "255fc509": [
+      "Rugger Fortune",
+      "native_vehicle_model_255fc509"
+    ],
+    "4912da6a": [
+      "Hemming",
+      "native_vehicle_model_4912da6a"
+    ],
+    "e593f7e3": [
+      "Kayak",
+      "native_vehicle_model_e593f7e3"
+    ],
+    "ba1a380d": [
+      "L35P",
+      "native_vehicle_model_8332a49a"
+    ],
+    "c1ce1183": [
+      "Calder Marquis",
+      "native_vehicle_model_c1ce1183"
+    ],
+    "8c308d16": [
+      "Nepa",
+      "native_vehicle_model_8c308d16"
+    ],
+    "220b7718": [
+      "Hulls Pontoon",
+      "native_vehicle_model_220b7718"
+    ],
+    "f219af13": [
+      "Rhode",
+      "native_vehicle_model_f219af13"
+    ],
+    "7d7c88c0": [
+      "Sea Enchantress",
+      "native_vehicle_model_65ec9656"
+    ],
+    "345b8f37": [
+      "Hydroblast",
+      "native_vehicle_model_c2974024"
+    ],
+    "e36b87a2": [
+      "Seashark Sedna",
+      "native_vehicle_model_e36b87a2"
+    ],
+    "5f677ec0": [
+      "Shasa",
+      "native_vehicle_model_5f677ec0"
+    ],
+    "928c8bbc": [
+      "Lure Predator L20S",
+      "native_vehicle_model_928c8bbc"
+    ],
+    "7c0d5fbd": [
+      "700 GT",
+      "native_vehicle_model_7c0d5fbd"
+    ],
+    "17df5ec2": [
+      "Squalo",
+      "native_vehicle_model_17df5ec2"
+    ],
+    "bdfea41a": [
+      "Nagasaki Tao",
+      "native_vehicle_model_bdfea41a"
+    ],
+    "aa8e730d": [
+      "Calder Torlan",
+      "native_vehicle_model_aa8e730d"
+    ],
+    "c50e1fdc": [
+      "Yakuruna",
+      "native_vehicle_model_c50e1fdc"
+    ]
+  },
+  "animals": {
+    "df411a45": [
+      "American Alligator",
+      "alligator_american"
+    ],
+    "62c90b38": [
+      "Unique Swamp Alligator",
+      "alligator_legendary"
+    ],
+    "5822a301": [
+      "Albino American Alligator",
+      "alligator_rare_albino"
+    ],
+    "857c0438": [
+      "Two-Headed Gator",
+      null
+    ],
+    "73fc7c74": [
+      "American Anhinga",
+      "anhinga"
+    ],
+    "a99ef737": [
+      "Nine-Banded Armadillo",
+      "armadillo_ninebanded"
+    ],
+    "56aaa2a6": [
+      "Great Barracuda",
+      "barracuda_great"
+    ],
+    "cc618a71": [
+      "Largemouth Bass",
+      "bass_largemouth"
+    ],
+    "b79b226b": [
+      "Rock Sea Bass",
+      "bass_rocksea"
+    ],
+    "04f5c87c": [
+      "Striped Bass",
+      "bass_striped"
+    ],
+    "cb49e3be": [
+      "Big Brown Bat",
+      "bat_bigbrown"
+    ],
+    "165901f7": [
+      "American Black Bear",
+      "bear_americanblack"
+    ],
+    "151d06a0": [
+      "Unique Black Bear",
+      "bear_black_legendary"
+    ],
+    "2ad85b94": [
+      "Bluegill",
+      "bluegill_generic"
+    ],
+    "9cffb50a": [
+      "Unique Wild Boar",
+      "boar_legendary"
+    ],
+    "3583dd57": [
+      "Spotted Wild Boar",
+      "boar_rare_spotted"
+    ],
+    "367d1200": [
+      "Wild Boar",
+      "boar_wild"
+    ],
+    "a21653a7": [
+      "Leonida Bobcat",
+      "bobcat_florida"
+    ],
+    "a7efba2b": [
+      "Leonida Black Bobcat",
+      "bobcat_florida_rare_black"
+    ],
+    "00b907d4": [
+      "Albino Spectacled Caiman",
+      "caiman_spectacled_rare_albino"
+    ],
+    "d168511d": [
+      "Spectacled Caiman",
+      "caiman_spectacled"
+    ],
+    "0266fdf6": [
+      "Crested Caracara",
+      "caracara_crested"
+    ],
+    "1543a59f": [
+      "Northern Cardinal",
+      "cardinal_northern"
+    ],
+    "bcb3feb3": [
+      "Koi",
+      "carp_koi"
+    ],
+    "81b93766": [
+      "American Shorthair",
+      "cat_americanshorthair"
+    ],
+    "4ad63e19": [
+      "Balinese",
+      "cat_balinese"
+    ],
+    "07cc8fb1": [
+      "Bengal",
+      "cat_bengal"
+    ],
+    "27d25e3a": [
+      "Blotched Tabby",
+      null
+    ],
+    "33bcc265": [
+      "Bombay",
+      "cat_bombay"
+    ],
+    "8491d7e5": [
+      "CALICO",
+      "cat_calico"
+    ],
+    "8e62cb7b": [
+      "Chocolate Longhair",
+      null
+    ],
+    "85e2c0e2": [
+      "Cream Longhair",
+      "cat_creamlonghair"
+    ],
+    "d44d8182": [
+      "Tabby",
+      null
+    ],
+    "4e4be138": [
+      "Ginger Longhair",
+      null
+    ],
+    "00d46bcb": [
+      "Ginger Tabby",
+      "cat_gingertabby"
+    ],
+    "d64bc5c6": [
+      "Mackerel Tabby",
+      "cat_mackereltabby"
+    ],
+    "6540c48f": [
+      "Bullworth Longhair",
+      null
+    ],
+    "fd3719c8": [
+      "Persian",
+      "cat_persian"
+    ],
+    "b78afa00": [
+      "Ragdoll",
+      null
+    ],
+    "cda001f1": [
+      "Red Tabby",
+      "cat_redtabby"
+    ],
+    "e9d5a97a": [
+      "Russian Blue",
+      "cat_russianblue"
+    ],
+    "1bb6d54c": [
+      "Striped Tabby",
+      "cat_stripedtabby"
+    ],
+    "4b6e5b0d": [
+      "Channel Catfish",
+      "catfish_channel"
+    ],
+    "caca9025": [
+      "Black-Capped Chickadee",
+      "chickadee_carolina"
+    ],
+    "07cea999": [
+      "Cubalaya Chicken",
+      "chicken_cubalaya"
+    ],
+    "c412574d": [
+      "Leghorn Chicken",
+      "chicken_leghorn"
+    ],
+    "d0b25953": [
+      "Western Chimpanzee",
+      "chimpanzee_western"
+    ],
+    "7eaa62c0": [
+      "Lake Chubsucker",
+      "chubsucker_lake"
+    ],
+    "8ed6592c": [
+      "Cobia",
+      "cobia"
+    ],
+    "444188b1": [
+      "Yellow-Crested Cockatoo",
+      "cockatoo_yellowcrested"
+    ],
+    "35837f52": [
+      "Double-Crested Cormorant",
+      "cormorant_doublecrested"
+    ],
+    "e084c821": [
+      "Northern Coyote",
+      "coyote"
+    ],
+    "c038cabb": [
+      "Unique Coyote",
+      "coyote_legendary"
+    ],
+    "ee9f2447": [
+      "Northern Black Coyote",
+      "coyote_rare_black"
+    ],
+    "c3eab4fd": [
+      "Northern Silver Coyote",
+      "coyote_rare_northernsilver"
+    ],
+    "2deb48ec": [
+      "Blue Land Crab",
+      "crab_blueland"
+    ],
+    "1d0911a5": [
+      "Leonida Stone Crab",
+      "crab_stone"
+    ],
+    "9d60cdcb": [
+      "Karkinos",
+      "crab_mutated"
+    ],
+    "9fa41c79": [
+      "Karkinos",
+      "crab_mutated"
+    ],
+    "19156725": [
+      "Whooping Crane",
+      "crane_whooping"
+    ],
+    "3627b478": [
+      "American Crocodile",
+      "crocodile_american"
+    ],
+    "3c1dae67": [
+      "Unique Crocodile",
+      "crocodile_legendary"
+    ],
+    "d54dbad6": [
+      "Mutated American Crocodile",
+      "crocodile_american_mutated"
+    ],
+    "5596ec3d": [
+      "American Crow",
+      "crow_american"
+    ],
+    "46f4d7cf": [
+      "Yellowtail Damselfish",
+      "damselfish_yellowtail"
+    ],
+    "6e8f7845": [
+      "Unique Buck",
+      "deer_legendary"
+    ],
+    "46c560e0": [
+      "Piebald Whitetail Buck",
+      "deer_whitetailed_male_rare_piebald"
+    ],
+    "c491966e": [
+      "Dodo",
+      null
+    ],
+    "66deba3e": [
+      "AMERICAN FOXHOUND",
+      "dog_americanfoxhound"
+    ],
+    "0ab89353": [
+      "American Pit Bull Terrier",
+      "dog_pitbullterrier"
+    ],
+    "462e72d1": [
+      "Australian Shepherd",
+      "dog_australianshepherd"
+    ],
+    "951a7ccf": [
+      "Belgian Malinois",
+      "dog_belgianmalinois"
+    ],
+    "a05d2912": [
+      "Border Collie",
+      "dog_bordercollie"
+    ],
+    "70a85a94": [
+      "Boxer",
+      "dog_boxer"
+    ],
+    "2cc8014b": [
+      "Gloriana Dog",
+      "dog_carolina"
+    ],
+    "0724cbb5": [
+      "Catahoula Cur",
+      "dog_catahoulacur"
+    ],
+    "777b2590": [
+      "Chihuahua",
+      "dog_chihuahua"
+    ],
+    "f314ad72": [
+      "Doberman Pinscher",
+      "dog_dobermanpinscher"
+    ],
+    "10ec6eed": [
+      "French Bulldog",
+      "dog_frenchbulldog"
+    ],
+    "87c6b9bb": [
+      "GERMAN SHEPHERD",
+      "dog_germanshepherd"
+    ],
+    "3a230028": [
+      "Labrador Retriever",
+      "dog_labradorretriever"
+    ],
+    "eeb34a87": [
+      "Maltese Dog",
+      "dog_maltese"
+    ],
+    "2e21307c": [
+      "Rottweiler",
+      "dog_rottweiler"
+    ],
+    "1c9b6a91": [
+      "Standard Poodle",
+      "dog_poodle"
+    ],
+    "5974ddb3": [
+      "Yorkshire Terrier",
+      "dog_yorkshireterrier"
+    ],
+    "404c5502": [
+      "Bottlenose Dolphin",
+      "dolphin_bottlenose"
+    ],
+    "9cdf771f": [
+      "Short-Beaked Common Dolphin",
+      "dolphin_shortbeakedcommon"
+    ],
+    "b862bacb": [
+      "Mahi-Mahi",
+      "dolphinfish_common"
+    ],
+    "c6195bdf": [
+      "Black Drum",
+      "drum_black"
+    ],
+    "251bb470": [
+      "American Pekin Duck",
+      "duck_pekin"
+    ],
+    "6d96dc11": [
+      "Mottled Duck",
+      "duck_mottled"
+    ],
+    "de6b234d": [
+      "Mutated Mottled Duck",
+      "duck_mottled_mutated"
+    ],
+    "e8227060": [
+      "Mosaic Mottled Duck",
+      null
+    ],
+    "70032674": [
+      "Bald Eagle",
+      "eagle_bald"
+    ],
+    "7c7681e7": [
+      "Golden Eagle",
+      "eagle_golden"
+    ],
+    "d00869fd": [
+      "American Eel",
+      "eel_american"
+    ],
+    "c58fba09": [
+      "Green Moray Eel",
+      "eel_greenmoray"
+    ],
+    "835084a5": [
+      "Spotted Moray Eel",
+      "eel_spottedmoray"
+    ],
+    "1f5018c9": [
+      "Great Egret",
+      "egret_great"
+    ],
+    "5b723672": [
+      "Peregrine Falcon",
+      "falcon_americanperegrine"
+    ],
+    "29b9dfd5": [
+      "American Goldfinch",
+      "finch_americangold"
+    ],
+    "9c1fd4cc": [
+      "House Finch",
+      "finch_house"
+    ],
+    "250b3f7a": [
+      "American Flamingo",
+      "flamingo"
+    ],
+    "cde64dea": [
+      "Red Fox",
+      "fox_americanred"
+    ],
+    "8431ef2c": [
+      "Gray Fox",
+      "fox_gray"
+    ],
+    "fdc10b19": [
+      "Unique White Fox",
+      "fox_legendary"
+    ],
+    "71165689": [
+      "Black Fox",
+      "fox_gray_rare_black"
+    ],
+    "65d7cc8d": [
+      "Golden Fox",
+      "fox_americanred_rare_golden"
+    ],
+    "6db22e99": [
+      "Frankenfish",
+      null
+    ],
+    "c1717516": [
+      "Magnificent Frigatebird",
+      "frigatebird_magnificent"
+    ],
+    "413e3af9": [
+      "American Bullfrog",
+      "frog_americanbull"
+    ],
+    "ba294a22": [
+      "Green Tree Frog",
+      "frog_greentree"
+    ],
+    "f0c86a2b": [
+      "Southern Leopard Frog",
+      "frog_southernleopard"
+    ],
+    "daa2f025": [
+      "Purple Gallinule",
+      "gallinule_purple"
+    ],
+    "a6ed44da": [
+      "Northern Gannet",
+      "gannet_northern"
+    ],
+    "e8b31a63": [
+      "Leonida Gar",
+      "gar_florida"
+    ],
+    "8daa9fe7": [
+      "Alpine Goat",
+      "goat_alpine"
+    ],
+    "a986d6ec": [
+      "Canada Goose",
+      "goose_canada"
+    ],
+    "c8b62bda": [
+      "House Cat",
+      null
+    ],
+    "5bacfb3d": [
+      "Whitetail Deer",
+      "deer_whitetailed"
+    ],
+    "3a399858": [
+      "Holstein Cattle",
+      "cattle_holstein"
+    ],
+    "e799f1ce": [
+      "Atlantic Goliath Grouper",
+      "grouper_atlanticgoliath"
+    ],
+    "3f3adef9": [
+      "Black Grouper",
+      "grouper_black"
+    ],
+    "005c83f5": [
+      "Tiger Grouper",
+      "grouper_tiger"
+    ],
+    "eca84d50": [
+      "Bluestriped Grunt",
+      "grunt_bluestriped"
+    ],
+    "0b5affda": [
+      "Herring Gull",
+      "seagull_americanherring"
+    ],
+    "4f586774": [
+      "Laughing Gull",
+      "seagull_laughing"
+    ],
+    "d191726a": [
+      "Red-Shouldered Hawk",
+      "hawk_redshouldered"
+    ],
+    "9107c3c0": [
+      "Red-Tailed Hawk",
+      "hawk_redtailed"
+    ],
+    "c76702d8": [
+      "Great Blue Heron",
+      "heron_greatblue"
+    ],
+    "5bf9f6cf": [
+      "Tricolored Heron",
+      "heron_tricolored"
+    ],
+    "45635700": [
+      "Atlantic Thread Herring",
+      "herring_atlanticthread"
+    ],
+    "1dfc64a1": [
+      "Hogfish",
+      "hogfish"
+    ],
+    "cabe972f": [
+      "American Quarter Horse",
+      "horse"
+    ],
+    "4ec70a32": [
+      "Glossy Ibis",
+      "ibis_glossy"
+    ],
+    "d2bb603f": [
+      "American White Ibis",
+      "ibis_americanwhite"
+    ],
+    "b3667cdd": [
+      "Green Iguana",
+      "iguana_green"
+    ],
+    "51a7ec17": [
+      "Blue Axanthic Iguana",
+      "iguana_green_rare_blue"
+    ],
+    "cb57b1a2": [
+      "Super Red Iguana",
+      null
+    ],
+    "f714ec29": [
+      "Greater Amberjack",
+      "jack_greateramber"
+    ],
+    "37b83a0a": [
+      "Blue Jay",
+      "jay_floridablue"
+    ],
+    "c9216f81": [
+      "Scrub Jay",
+      "jay_scrub"
+    ],
+    "940b96f3": [
+      "Portuguese Man O' War",
+      null
+    ],
+    "c8120fbc": [
+      "Moon Jellyfish",
+      "jellyfish_moon"
+    ],
+    "7e11fcbc": [
+      "Killdeer",
+      "killdeer"
+    ],
+    "baed459c": [
+      "Red Lionfish",
+      "lionfish_red"
+    ],
+    "7a8b913f": [
+      "Common Loon",
+      "loon_common"
+    ],
+    "eb64c942": [
+      "Rhesus Macaque",
+      "macaque_rhesus"
+    ],
+    "61747f94": [
+      "ATLANTIC SPANISH MACKEREL",
+      "mackerel_atlanticspanish"
+    ],
+    "90823389": [
+      "Leonida Manatee",
+      null
+    ],
+    "9c02e9f5": [
+      "Northern Mockingbird",
+      "mockingbird_northern"
+    ],
+    "8f654394": [
+      "Nile Monitor",
+      "monitor_nile"
+    ],
+    "ef2c47e1": [
+      "White-Headed Capuchin",
+      "monkey_capuchin"
+    ],
+    "6d1ffbe3": [
+      "House Mouse",
+      "mouse_house"
+    ],
+    "ca90372f": [
+      "Round-Tailed Muskrat",
+      "muskrat_roundtailed"
+    ],
+    "21d94d34": [
+      "Nutria",
+      "nutria"
+    ],
+    "ac3d0087": [
+      "Gloriana Opossum",
+      "opossum_virginia"
+    ],
+    "70d0e1ad": [
+      "Orca",
+      "orca"
+    ],
+    "cb9e409a": [
+      "New World Oriole",
+      "oriole_baltimore"
+    ],
+    "d70829b9": [
+      "Orchard Oriole",
+      "oriole_orchard"
+    ],
+    "9f93fe80": [
+      "Spot-Breasted Oriole",
+      "oriole_spotbreasted"
+    ],
+    "8d4ec948": [
+      "Western Osprey",
+      "osprey_western"
+    ],
+    "62ac7c3d": [
+      "North American River Otter",
+      "otter_river"
+    ],
+    "e5764c5d": [
+      "North American White River Otter",
+      null
+    ],
+    "f50c5205": [
+      "American Barn Owl",
+      "owl_barn"
+    ],
+    "cd829785": [
+      "Eastern Great Horned Owl",
+      "owl_greathorned"
+    ],
+    "246aeef1": [
+      "Leonida Panther",
+      "panther_florida"
+    ],
+    "71d3bbd3": [
+      "Unique Panther",
+      "panther_legendary"
+    ],
+    "0b50cead": [
+      "Leonida Black Panther",
+      "panther_florida_rare_black"
+    ],
+    "fbafeb0d": [
+      "Monk Parakeet",
+      "parakeet_monk"
+    ],
+    "574144c5": [
+      "Blue-and-Yellow Macaw",
+      "parrot_blueyellowmacaw"
+    ],
+    "6b0d5e1b": [
+      "Red-Crowned Parrot",
+      "parrot_amazonredcrowned"
+    ],
+    "b0cd019e": [
+      "Scarlet Macaw",
+      "parrot_scarletmacaw"
+    ],
+    "a241d267": [
+      "Stoplight Parrotfish",
+      "parrotfish_stoplight"
+    ],
+    "31043138": [
+      "Indian Peacock",
+      "peafowl_indian"
+    ],
+    "a25587d6": [
+      "American White Pelican",
+      "pelican_americanwhite"
+    ],
+    "23703141": [
+      "Eastern Brown Pelican",
+      "pelican_easternbrown"
+    ],
+    "d2281996": [
+      "Mutated Eastern Brown Pelican",
+      "pelican_easternbrown_mutated"
+    ],
+    "b739ba37": [
+      "Permit",
+      "permit"
+    ],
+    "f9630b59": [
+      "Redfin Pickerel",
+      "pickerel_redfin"
+    ],
+    "5a1374b0": [
+      "American Yorkshire Pig",
+      "pig_americanyorkshire"
+    ],
+    "333ad4e7": [
+      "Rock Pigeon",
+      "pigeon_rock"
+    ],
+    "df47f33b": [
+      "Polar Bear",
+      "polarbear"
+    ],
+    "bd605cc5": [
+      "Littlehead Porgy",
+      "porgy_littlehead"
+    ],
+    "355331fa": [
+      "Eastern Cottontail Rabbit",
+      "rabbit_easterncottontail"
+    ],
+    "3aa89429": [
+      "Marsh Rabbit",
+      "rabbit_marsh"
+    ],
+    "88af0c2e": [
+      "Soot-Spotted Cottontail Rabbit",
+      "rabbit_rare_whiteblack"
+    ],
+    "83fdec2b": [
+      "Northern Raccoon",
+      "raccoon_northern"
+    ],
+    "4a86d088": [
+      "Northern Albino Raccoon",
+      "raccoon_northern_rare_albino"
+    ],
+    "3c0a41cc": [
+      "Brown Rat",
+      "rat_brown"
+    ],
+    "9c7fc79a": [
+      "Giant Oceanic Manta Ray",
+      "ray_giantoceanicmanta"
+    ],
+    "cee70e5d": [
+      "Spotted Eagle Ray",
+      "ray_spottedeagle"
+    ],
+    "f2913183": [
+      "American Robin",
+      "robin_american"
+    ],
+    "6949e56c": [
+      "Atlantic Sailfish",
+      null
+    ],
+    "b07a757b": [
+      "Salt Fish",
+      "salt_fish"
+    ],
+    "c0705a06": [
+      "Sanderling",
+      "sanderling"
+    ],
+    "e054f679": [
+      "Spotted Sandpiper",
+      "sandpiper_spotted"
+    ],
+    "aabfb011": [
+      "Mutated American Herring Gull",
+      "seagull_americanherring_mutated"
+    ],
+    "c67a7afc": [
+      "Blacktip Shark",
+      "shark_blacktip"
+    ],
+    "1532cfac": [
+      "Bull Shark",
+      "shark_bull"
+    ],
+    "4f2851c2": [
+      "Great Hammerhead Shark",
+      "shark_greathammerhead"
+    ],
+    "26e9ec5b": [
+      "Nurse Shark",
+      "shark_nurse"
+    ],
+    "50e64db9": [
+      "Tiger Shark",
+      "shark_tiger"
+    ],
+    "b3d54f69": [
+      "Gulf Coast Ewe",
+      null
+    ],
+    "615b0213": [
+      "Eastern Spotted Skunk",
+      "skunk_easternspotted"
+    ],
+    "e409b818": [
+      "Burmese Python",
+      "snake_pythonburmese"
+    ],
+    "4ac7e236": [
+      "Corn Snake",
+      "snakes_corn"
+    ],
+    "5f35f70b": [
+      "Leonida Cottonmouth Snake",
+      "snake_cottonmouth"
+    ],
+    "bdca9b8c": [
+      "Eastern Coral Snake",
+      "snake_easterncoral"
+    ],
+    "9ad2d0c6": [
+      "Eastern Diamondback Rattlesnake",
+      "snake_easterndiamondbackrattle"
+    ],
+    "8a1f42bf": [
+      "Leonida Kingsnake",
+      "snake_kingflorida"
+    ],
+    "e7b0e759": [
+      "Northern Red Snapper",
+      "snapper_northern_red"
+    ],
+    "540498dd": [
+      "Yellowtail Snapper",
+      "snapper_yellowtail"
+    ],
+    "34ac23da": [
+      "Common Snook",
+      "snook_common"
+    ],
+    "78c24538": [
+      "Atlantic Spadefish",
+      "spadefish_atlantic"
+    ],
+    "8b81e831": [
+      "House Sparrow",
+      "sparrow_house"
+    ],
+    "b38b403f": [
+      "Roseate Spoonbill",
+      "spoonbill_roseate"
+    ],
+    "420acb0e": [
+      "Eastern Gray Squirrel",
+      "squirrel_easterngray"
+    ],
+    "e4dc33ca": [
+      "Atlantic Stingray",
+      "stingray_atlantic"
+    ],
+    "5ea27276": [
+      "Wood Stork",
+      "stork_wood"
+    ],
+    "dbc7d34d": [
+      "Candy Fish",
+      "sugarfish"
+    ],
+    "a4f1cff2": [
+      "Redbreast Sunfish",
+      "sunfish_redbreast"
+    ],
+    "a32f6045": [
+      "Trumpeter Swan",
+      "swan_trumpeter"
+    ],
+    "fed1b338": [
+      "North Atlantic Swordfish",
+      null
+    ],
+    "15e797b3": [
+      "Atlantic Tarpon",
+      "tarpon_atlantic"
+    ],
+    "e992ee83": [
+      "Caspian Tern",
+      "tern_caspian"
+    ],
+    "83d91ead": [
+      "Bengal Tiger",
+      "tiger"
+    ],
+    "2d7f701d": [
+      "Cane Toad",
+      "toad_cane"
+    ],
+    "44f307a3": [
+      "Southern Toad",
+      "toad_southern"
+    ],
+    "cf5fb808": [
+      "Gopher Tortoise",
+      "tortoise_gopher"
+    ],
+    "c4e9b61a": [
+      "Atlantic Bluefin Tuna",
+      null
+    ],
+    "b53ba1cf": [
+      "Yellowfin Tuna",
+      "tuna_yellowfin"
+    ],
+    "2e92cfed": [
+      "Leonida Wild Turkey",
+      "turkey_wild"
+    ],
+    "3161f5be": [
+      "Leonida Wild White Tom",
+      "turkey_wild_male_rare_white"
+    ],
+    "5587611d": [
+      "Box Turtle",
+      "turtle_floridabox"
+    ],
+    "e41ea0bc": [
+      "Snapping Turtle",
+      "turtle_snapping"
+    ],
+    "6c94f124": [
+      "Softshell Turtle",
+      "turtle_softshell"
+    ],
+    "f3a27289": [
+      "Green Sea Turtle",
+      "turtle_greensea"
+    ],
+    "f744c689": [
+      "Gulf Coast Box Turtle",
+      "turtle_rare_gulfcoast"
+    ],
+    "82536152": [
+      "Black Vulture",
+      "vulture_black"
+    ],
+    "2b8cb794": [
+      "Turkey Vulture",
+      "vulture_turkey"
+    ],
+    "8951565d": [
+      "Humpback Whale",
+      "whale_humpback"
+    ],
+    "9b2f2869": [
+      "Sperm Whale",
+      null
+    ],
+    "86e79b81": [
+      "Red-Bellied Woodpecker",
+      "woodpecker_redbellied"
+    ],
+    "0032ec29": [
+      "Red-Cockaded Woodpecker",
+      "woodpecker_redcockaded"
+    ]
+  },
+  "species": {
+    "alligator_american": "American Alligator",
+    "alligator_golf_course_legendary": "Unique Golf Course Alligator",
+    "alligator_legendary": "Unique Swamp Alligator",
+    "alligator_rare_albino": "Albino American Alligator",
+    "anhinga": "American Anhinga",
+    "armadillo_ninebanded": "Nine-Banded Armadillo",
+    "barracuda_great": "Great Barracuda",
+    "bass_largemouth": "Largemouth Bass",
+    "bass_rocksea": "Rock Sea Bass",
+    "bass_striped": "Striped Bass",
+    "bat_bigbrown": "Big Brown Bat",
+    "bear_americanblack": "American Black Bear",
+    "bear_black_legendary": "Unique Black Bear",
+    "bluegill_generic": "Bluegill",
+    "boar_legendary": "Unique Wild Boar",
+    "boar_rare_spotted": "Spotted Wild Boar",
+    "boar_wild": "Wild Boar",
+    "bobcat_florida": "Leonida Bobcat",
+    "bobcat_florida_rare_black": "Leonida Black Bobcat",
+    "caiman_spectacled": "Spectacled Caiman",
+    "caiman_spectacled_rare_albino": "Albino Spectacled Caiman",
+    "caracara_crested": "Crested Caracara",
+    "cardinal_northern": "Northern Cardinal",
+    "carp_koi": "Koi",
+    "cat_americanshorthair": "American Shorthair",
+    "cat_balinese": "Balinese",
+    "cat_bengal": "Bengal",
+    "cat_bombay": "Bombay",
+    "cat_calico": "Calico",
+    "cat_creamlonghair": "Cream Longhair",
+    "cat_gingertabby": "Ginger Tabby",
+    "cat_mackereltabby": "Mackerel Tabby",
+    "cat_persian": "Persian",
+    "cat_poi_baby": "Baby Bonnet Cat",
+    "cat_poi_discocp": "Patriot Cat",
+    "cat_redtabby": "Red Tabby",
+    "cat_russianblue": "Russian Blue",
+    "cat_stripedtabby": "Striped Tabby",
+    "catfish_channel": "Channel Catfish",
+    "cattle_holstein": "Holstein Cattle",
+    "chickadee_carolina": "Black-Capped Chickadee",
+    "chicken_cubalaya": "Cubalaya Chicken",
+    "chicken_leghorn": "Leghorn Chicken",
+    "chimpanzee_western": "Western Chimpanzee",
+    "chubsucker_lake": "Lake Chubsucker",
+    "cobia": "Cobia",
+    "cockatoo_yellowcrested": "Yellow-Crested Cockatoo",
+    "cormorant_doublecrested": "Double-Crested Cormorant",
+    "coyote": "Northern Coyote",
+    "coyote_legendary": "Unique Coyote",
+    "coyote_rare_black": "Northern Black Coyote",
+    "coyote_rare_northernsilver": "Northern Silver Coyote",
+    "crab_blueland": "Blue Land Crab",
+    "crab_mutated": "Karkinos",
+    "crab_stone": "Leonida Stone Crab",
+    "crane_whooping": "Whooping Crane",
+    "crocodile_american": "American Crocodile",
+    "crocodile_american_mutated": "Mutated American Crocodile",
+    "crocodile_legendary": "Unique Crocodile",
+    "crow_american": "American Crow",
+    "damselfish_yellowtail": "Yellowtail Damselfish",
+    "deer_legendary": "Unique Buck",
+    "deer_whitetailed": "Whitetail Deer",
+    "deer_whitetailed_male_rare_piebald": "Piebald Whitetail Buck",
+    "dog_americanfoxhound": "American Foxhound",
+    "dog_australianshepherd": "Australian Shepherd",
+    "dog_belgianmalinois": "Belgian Malinois",
+    "dog_bordercollie": "Border Collie",
+    "dog_boxer": "Boxer",
+    "dog_carolina": "Gloriana Dog",
+    "dog_catahoulacur": "Catahoula Cur",
+    "dog_chihuahua": "Chihuahua",
+    "dog_dobermanpinscher": "Doberman Pinscher",
+    "dog_frenchbulldog": "French Bulldog",
+    "dog_germanshepherd": "German Shepherd",
+    "dog_labradorretriever": "Labrador Retriever",
+    "dog_maltese": "Maltese Dog",
+    "dog_pitbullterrier": "American Pit Bull Terrier",
+    "dog_poi_badgroom": "Bob-cut Maltese",
+    "dog_poi_cowboy": "Ride 'em Chihuahua",
+    "dog_poi_discodho": "Gertrude",
+    "dog_poi_discohh": "Festive Poodle",
+    "dog_poi_discoufohp": "Alien Frenchie",
+    "dog_poi_doodled": "Cartoon Labrador",
+    "dog_poi_policedressup": "Police Poodle",
+    "dog_poi_rainbow": "Rainbow Poodle",
+    "dog_poi_salon": "Diva Poodle",
+    "dog_poodle": "Standard Poodle",
+    "dog_rottweiler": "Rottweiler",
+    "dog_yorkshireterrier": "Yorkshire Terrier",
+    "dolphin": "Bottlenose Dolphin / Short-Beaked Common Dolphin",
+    "dolphin_bottlenose": "Bottlenose Dolphin",
+    "dolphin_shortbeakedcommon": "Short-Beaked Common Dolphin",
+    "dolphinfish_common": "Mahi-Mahi",
+    "drum_black": "Black Drum",
+    "duck_mottled": "Mottled Duck",
+    "duck_mottled_mutated": "Mutated Mottled Duck",
+    "duck_pekin": "American Pekin Duck",
+    "eagle_bald": "Bald Eagle",
+    "eagle_golden": "Golden Eagle",
+    "eel_american": "American Eel",
+    "eel_greenmoray": "Green Moray Eel",
+    "eel_spottedmoray": "Spotted Moray Eel",
+    "egret_great": "Great Egret",
+    "falcon_americanperegrine": "Peregrine Falcon",
+    "finch_americangold": "American Goldfinch",
+    "finch_house": "House Finch",
+    "flamingo": "American Flamingo",
+    "fox_americanred": "Red Fox",
+    "fox_americanred_rare_golden": "Golden Fox",
+    "fox_gray": "Gray Fox",
+    "fox_gray_rare_black": "Black Fox",
+    "fox_legendary": "Unique White Fox",
+    "frigatebird_magnificent": "Magnificent Frigatebird",
+    "frog_americanbull": "American Bullfrog",
+    "frog_greentree": "Green Tree Frog",
+    "frog_southernleopard": "Southern Leopard Frog",
+    "gallinule_purple": "Purple Gallinule",
+    "gannet_northern": "Northern Gannet",
+    "gar_florida": "Leonida Gar",
+    "goat_alpine": "Alpine Goat",
+    "goose_canada": "Canada Goose",
+    "grouper_atlanticgoliath": "Atlantic Goliath Grouper",
+    "grouper_black": "Black Grouper",
+    "grouper_tiger": "Tiger Grouper",
+    "grunt_bluestriped": "Bluestriped Grunt",
+    "hawk_redshouldered": "Red-Shouldered Hawk",
+    "hawk_redtailed": "Red-Tailed Hawk",
+    "heron_greatblue": "Great Blue Heron",
+    "heron_tricolored": "Tricolored Heron",
+    "herring_atlanticthread": "Atlantic Thread Herring",
+    "hogfish": "Hogfish",
+    "horse": "American Quarter Horse",
+    "ibis_americanwhite": "American White Ibis",
+    "ibis_glossy": "Glossy Ibis",
+    "iguana_green": "Green Iguana",
+    "iguana_green_rare_blue": "Blue Axanthic Iguana",
+    "jack_greateramber": "Greater Amberjack",
+    "jay_floridablue": "Blue Jay",
+    "jay_scrub": "Scrub Jay",
+    "jellyfish_moon": "Moon Jellyfish",
+    "killdeer": "Killdeer",
+    "lionfish_red": "Red Lionfish",
+    "loon_common": "Common Loon",
+    "macaque_rhesus": "Rhesus Macaque",
+    "mackerel_atlanticspanish": "Atlantic Spanish Mackerel",
+    "manatee": "Manatee",
+    "mockingbird_northern": "Northern Mockingbird",
+    "monitor_nile": "Nile Monitor",
+    "monkey_capuchin": "White-Headed Capuchin",
+    "mouse_house": "House Mouse",
+    "muskrat_roundtailed": "Round-Tailed Muskrat",
+    "nutria": "Nutria",
+    "opossum_virginia": "Gloriana Opossum",
+    "orca": "Orca",
+    "oriole_baltimore": "New World Oriole",
+    "oriole_orchard": "Orchard Oriole",
+    "oriole_spotbreasted": "Spot-Breasted Oriole",
+    "osprey_western": "Western Osprey",
+    "otter_river": "North American River Otter",
+    "otter_river_rare_white": "White River Otter",
+    "owl_barn": "American Barn Owl",
+    "owl_greathorned": "Eastern Great Horned Owl",
+    "panther_florida": "Leonida Panther",
+    "panther_florida_rare_black": "Leonida Black Panther",
+    "panther_legendary": "Unique Panther",
+    "parakeet_monk": "Monk Parakeet",
+    "parrot_amazonredcrowned": "Red-Crowned Parrot",
+    "parrot_blueyellowmacaw": "Blue-and-Yellow Macaw",
+    "parrot_scarletmacaw": "Scarlet Macaw",
+    "parrotfish_stoplight": "Stoplight Parrotfish",
+    "peafowl_indian": "Indian Peacock",
+    "pelican_americanwhite": "American White Pelican",
+    "pelican_easternbrown": "Eastern Brown Pelican",
+    "pelican_easternbrown_mutated": "Mutated Eastern Brown Pelican",
+    "permit": "Permit",
+    "pickerel_redfin": "Redfin Pickerel",
+    "pig_americanyorkshire": "American Yorkshire Pig",
+    "pig_poi_dress": "Pretty Pig",
+    "pigeon_rock": "Rock Pigeon",
+    "polarbear": "Polar Bear",
+    "porgy_littlehead": "Littlehead Porgy",
+    "rabbit_easterncottontail": "Eastern Cottontail Rabbit",
+    "rabbit_marsh": "Marsh Rabbit",
+    "rabbit_rare_whiteblack": "Soot-Spotted Cottontail Rabbit",
+    "raccoon_northern": "Northern Raccoon",
+    "raccoon_northern_rare_albino": "Northern Albino Raccoon",
+    "raccoon_poi_leonida": "Snowbird Raccoon",
+    "raccoon_poi_patriotic": "Star-Spangled Raccoon",
+    "rat_brown": "Brown Rat",
+    "ray_giantoceanicmanta": "Giant Oceanic Manta Ray",
+    "ray_spottedeagle": "Spotted Eagle Ray",
+    "robin_american": "American Robin",
+    "salt_fish": "Salt Fish",
+    "sanderling": "Sanderling",
+    "sandpiper_spotted": "Spotted Sandpiper",
+    "seagull_americanherring": "Herring Gull",
+    "seagull_americanherring_mutated": "Mutated American Herring Gull",
+    "seagull_laughing": "Laughing Gull",
+    "shark_blacktip": "Blacktip Shark",
+    "shark_bull": "Bull Shark",
+    "shark_greathammerhead": "Great Hammerhead Shark",
+    "shark_nurse": "Nurse Shark",
+    "shark_tiger": "Tiger Shark",
+    "sheep_gulfcoast": "Gulf Coast Sheep",
+    "skunk_easternspotted": "Eastern Spotted Skunk",
+    "snake_cottonmouth": "Leonida Cottonmouth Snake",
+    "snake_easterncoral": "Eastern Coral Snake",
+    "snake_easterndiamondbackrattle": "Eastern Diamondback Rattlesnake",
+    "snake_kingflorida": "Leonida Kingsnake",
+    "snake_pythonburmese": "Burmese Python",
+    "snakes_corn": "Corn Snake",
+    "snapper_northern_red": "Northern Red Snapper",
+    "snapper_yellowtail": "Yellowtail Snapper",
+    "snook_common": "Common Snook",
+    "spadefish_atlantic": "Atlantic Spadefish",
+    "sparrow_house": "House Sparrow",
+    "spoonbill_roseate": "Roseate Spoonbill",
+    "squirrel_easterngray": "Eastern Gray Squirrel",
+    "stingray_atlantic": "Atlantic Stingray",
+    "stork_wood": "Wood Stork",
+    "sugarfish": "Candy Fish",
+    "sunfish_redbreast": "Redbreast Sunfish",
+    "swan_trumpeter": "Trumpeter Swan",
+    "tarpon_atlantic": "Atlantic Tarpon",
+    "tern_caspian": "Caspian Tern",
+    "tiger": "Bengal Tiger",
+    "toad_cane": "Cane Toad",
+    "toad_southern": "Southern Toad",
+    "tortoise_gopher": "Gopher Tortoise",
+    "tuna_yellowfin": "Yellowfin Tuna",
+    "turkey_wild": "Leonida Wild Turkey",
+    "turkey_wild_male_rare_white": "Leonida Wild White Tom",
+    "turtle_floridabox": "Box Turtle",
+    "turtle_greensea": "Green Sea Turtle",
+    "turtle_rare_gulfcoast": "Gulf Coast Box Turtle",
+    "turtle_snapping": "Snapping Turtle",
+    "turtle_softshell": "Softshell Turtle",
+    "vulture_black": "Black Vulture",
+    "vulture_turkey": "Turkey Vulture",
+    "whale_humpback": "Humpback Whale",
+    "woodpecker_redbellied": "Red-Bellied Woodpecker",
+    "woodpecker_redcockaded": "Red-Cockaded Woodpecker"
+  },
+  "labels": {
+    "00ad684e": "Moreau Sawmill",
+    "0112749f": "Capri",
+    "015e402d": "FAN-E",
+    "01a7a7f9": "Package dropped",
+    "01c5d832": "Save for the Future",
+    "01d91b6e": "The Sniper of La Perle",
+    "0208ac5f": "Golf Club",
+    "025f4f0d": "Oval Trial",
+    "02b349a2": "YOURE ALIVE! THANK FUCK!",
+    "0333b92b": "Bench Press",
+    "03dcd865": "Moses",
+    "0404506d": "Alien Range",
+    "040af4fe": "Lmk how it goes",
+    "04ce68ac": "Dominator",
+    "05071b2d": "300-H",
+    "050b44da": "Ranchers",
+    "058fcf17": "Hang on",
+    "05ed16a9": "Thompson Court Garage",
+    "067bc037": "Coquette",
+    "0750da0e": "Santiago",
+    "087ab740": "Randy started a group chat",
+    "08852855": "Baller",
+    "0a19f121": "Pooch",
+    "0aaa8b43": "Sovereign 107",
+    "0b1a0fdc": "Ginger",
+    "0b307d56": "DWNPLY's Car",
+    "0b6cd7a4": "'77 Bandito",
+    "0bba2261": "'90 Elegy",
+    "0bdac1fa": "Pool - Dalton Island",
+    "0c232650": "Cal's fishing spot",
+    "0c371951": "Moonstone Boutique",
+    "0ce0d434": "Kordell Grant",
+    "0d1d1def": "Leonida Jazz Radio",
+    "0d2a4121": "Bitch I am GREAT",
+    "0d4e5f4d": "'95 Cheetah",
+    "0dc27623": "Almost there",
+    "0e4a22cd": "Endowed - Issue 27",
+    "0ebf4bb1": "Dardan",
+    "0ece52ce": "Hill Climb Trial",
+    "0f5c8469": "Mitchel Auto Center",
+    "1044926f": "Tempesta",
+    "11acf992": "Brittney",
+    "11b184b3": "Mattia",
+    "11ce1ee2": "Lucia's Release",
+    "1296332a": "Shayna",
+    "13737686": "Rhonda",
+    "1484b47b": "Statue Appraisal",
+    "14911c41": "Santino started a group chat",
+    "14c8fe23": "Dip",
+    "15187901": "Red Rocks Meditation",
+    "1540aa85": "César",
+    "1568cab8": "Omw",
+    "160d48a1": "Rafa",
+    "16186345": "Chavos XS",
+    "166a8a22": "Yeah thanks man",
+    "1677cbb9": "Granger 3600LX",
+    "167d345f": "Vice City True Stories",
+    "16c43d15": "Montagne XL",
+    "1763c46a": "for Infernus",
+    "17b17bf8": "Bison 1800",
+    "17df5ec2": "Squalo",
+    "188e09f9": "Plane Crash Notepad",
+    "18af1826": "Chester",
+    "194c4397": "Blast",
+    "1a20e4de": "Billy started a group chat",
+    "1a31c7f5": "7th Avenue Garage",
+    "1a5d16f4": "Danny",
+    "1a7b8239": "Linda",
+    "1a8bccca": "Maze Range",
+    "1aba13b5": "Cruiser",
+    "1ad21c3d": "Raina",
+    "1b03afde": "Elimination Races",
+    "1b0b0c83": "S23 CCS",
+    "1b57da67": "Fix the steps",
+    "1b6687f3": "Charles",
+    "1b8165d3": "Jubilee",
+    "1b87a220": "I'll keep my eyes open.",
+    "1ba69a41": "Pool - Isla Tropical",
+    "1c531151": "Bailey",
+    "1cd3a8bc": "UR JUDGING ME ARENT U",
+    "1d1eabbb": "Golf Club",
+    "1d674b5b": "Jaylah",
+    "1de8947d": "Lure Predator L35P",
+    "1e46dd6f": "Radio La Ola",
+    "1f1a340c": "Fillet Knife",
+    "1f3987ba": "Pool - The White Clam",
+    "1fd859ce": "Bottles on me",
+    "1ff61108": "Worn Stone Meditation",
+    "21a159bd": "Body Copy - Issue 79",
+    "2257c705": "Banshee",
+    "23901020": "Y Hotel",
+    "23ca25f2": "'32 Hustler",
+    "2503266b": "Dunk Will Be In Touch",
+    "253458f6": "Randy",
+    "258c9364": "Astron",
+    "25cf7429": "Buggy",
+    "25dab739": "Port Gellhorn Motel",
+    "25df38e2": "Nate",
+    "26361b31": "ATM",
+    "264d37cc": "Emilio",
+    "27daacd5": "Vinny started a group chat",
+    "2814bd15": "Good luck",
+    "283796a6": "Pool - The Thirsty Wolf",
+    "285e836a": "Ian",
+    "28b67aca": "Contender",
+    "29ebe70a": "Motocross Stunt Run",
+    "29f0dbcf": "Sparky",
+    "29f556f5": "Smart move. Gonna try match",
+    "2a083060": "'90 Lasso",
+    "2a61f86d": "Blueprints and outfits",
+    "2ada4ba0": "Pipe Wrench",
+    "2b14d923": "Golf Club",
+    "2b31f983": "No wayyyyyyyy",
+    "2b7c98dd": "La Perle",
+    "2bd3b846": "'55 Stanier",
+    "2cf61041": "Mandy",
+    "2d0b553a": "Manuel",
+    "2d31ab60": "Radio On-U",
+    "2d6d913b": "Alvino V1",
+    "2db5f597": "Marta",
+    "2e34d933": "For the Tempesta!",
+    "2edafb4b": "Pipe",
+    "2ef89e46": "Sanchez",
+    "2f0ab8d8": "Thx",
+    "2ffb2dd0": "The Lusty Skanker",
+    "2fff33f2": "Seaside Meditation",
+    "3086dd43": "30 mins omw",
+    "30938f74": "Eddie started a group chat",
+    "31d9e4e0": "Levi",
+    "32468987": "Compound Range",
+    "330138b9": "Ciaooooo!!",
+    "33d5374f": "Bayside Apartment",
+    "33e2e9fd": "Pickup",
+    "33f2dea5": "Stanier G2",
+    "340b2f30": "Cherry",
+    "344e2600": "Trigger Happy - Issue 99",
+    "345b2170": "Uhhh on a break FYI",
+    "345b8f37": "Hydroblast",
+    "34cfa6fa": "Schutzen",
+    "34dd8aa1": "Intruder",
+    "356e9963": "We're okay Cal",
+    "36617b8b": "Karim",
+    "36847191": "Pool - Delights",
+    "36d2aabc": "Soooo happy to be here",
+    "36f2d2cf": "'19 Buffalo",
+    "3763291a": "Funny",
+    "3944d5a0": "Furia",
+    "39bfb8d6": "Caden O",
+    "39da2754": "Sultan",
+    "39dd8bb8": "Reclaimer",
+    "39f29f10": "Whitetail Doe",
+    "3a196cea": "'98 Feroci",
+    "3adb9758": "Sugoi",
+    "3b2abad6": "Nicole's place",
+    "3bb4edf6": "Claw Hammer",
+    "3c11dce2": "Rafa's Kidnapping",
+    "3c7fa243": "Paint Wall",
+    "3ca9eeee": "Raul's Next Job",
+    "3cae4c1f": "Be there in 10",
+    "3d90e9ec": "Ricky",
+    "3d961290": "Como",
+    "3dd24c11": "Airgator Airboat 09",
+    "3dee5eda": "'85 Blista",
+    "3def9f33": "Switchblade",
+    "3e223e66": "Jason",
+    "3e2841c6": "HELP",
+    "3e3d1f59": "Thrax",
+    "3feb95d4": "Noted. Thanks for your help",
+    "40848eaf": "3-Point Range",
+    "417a8ccf": "Dorean",
+    "42185437": "NE 15th Street Garage",
+    "4229204a": "Drunk Kings",
+    "43576003": "Raymond",
+    "43779c54": "BMX",
+    "438d152b": "Toros cash",
+    "43ee53b2": "Cool",
+    "440851d8": "Comet S2",
+    "4419e78c": "Delivery fee",
+    "44623884": "Caddy",
+    "44921520": "Swamp Run Trial",
+    "44a8b066": "Exotic Car Clipboard",
+    "4543b74d": "Rumpo",
+    "454b680f": "Mattia started a group chat",
+    "456dd1c9": "Marauders but not anymore",
+    "457db327": "Sorry bro",
+    "45d56ada": "Ambulance",
+    "462fe277": "Dubsta",
+    "46cedb77": "Lollll",
+    "47138630": "Raceway Trial",
+    "477ecee9": "Truck",
+    "47bbcf2e": "XLS",
+    "47eb76ae": "Heist Planning",
+    "4824b700": "Andre",
+    "48312f2f": "Pegassi Residences Garage",
+    "48548c26": "Media Player",
+    "4881b612": "Salton",
+    "4912da6a": "Hemming",
+    "4969611c": "Combat Knife",
+    "49b643bb": "Lucia",
+    "4a77febf": "Taco Fuel",
+    "4ae5818f": "Got that buggy bro. Thanks",
+    "4b0a8e93": "'70 Vapid Ganado",
+    "4b70d427": "Nightblade",
+    "4c4b5c91": "Buck Yourself",
+    "4c7fe17c": "High Rollerz - Issue 37",
+    "4d10ea8c": "Watson Bay",
+    "4d6bfac4": "Pete",
+    "4d7eef27": "Pool - Tisha-Wocka Flea Market",
+    "4df637b3": "Halifax",
+    "4e4efe36": "SFB 1000",
+    "4ec25b53": "Lombike",
+    "4fdf20e8": "Jason's Keys House",
+    "505c423a": "Moses",
+    "507d7316": "BuckMe",
+    "50a8bee2": "Bison 3800",
+    "51002680": "Leaf Links Golf Course",
+    "52d5c2c4": "Symphony FM",
+    "52db01e0": "'86 Rancher",
+    "52f89b7a": "Fuck, Marry, Murder",
+    "534de859": "Oval Track Races",
+    "535741a4": "Wrench",
+    "56b5fe57": "Ocean Beach",
+    "56cdee7d": "V-STR",
+    "56d42971": "'72 Tulip",
+    "56ef51a7": "Kenton",
+    "56ef80e6": "Cops & Robbers Range",
+    "573fe73a": "Claw Hammer",
+    "577d6f39": "Freshen up",
+    "57a536c6": "Lowline",
+    "5869fb39": "The Chamber 106.6",
+    "59240021": "Rusty Anchor",
+    "59b90f34": "Rooftop bar. Acai Dreams",
+    "59d48002": "Giorgio",
+    "59e0fbf3": "'72 Picador",
+    "59ed6f2a": "Yep I see it",
+    "5a37acfd": "Jasir",
+    "5a82f9ae": "Hauler",
+    "5a8f47b8": "I'll send Cal",
+    "5a9ec131": "Brigade",
+    "5adf5302": "And a staging point here",
+    "5b2f2226": "Dino Golf",
+    "5b4ecfed": "Mammoth Dodo",
+    "5c3ff011": "DWNPLY",
+    "5d0888ef": "Port Gellhorn",
+    "5d0aac8f": "Airtug",
+    "5d3d62d6": "EJ",
+    "5eb43f31": "Personal",
+    "5eebe2fe": "Caledonia Boulevard Garage",
+    "5f677ec0": "Shasa",
+    "603d2dcf": "RydeMe",
+    "614fd9e8": "Vela Rota Drive Garage",
+    "615872f5": "'71 Parkland",
+    "61b2e512": "Fix the railing",
+    "63171d46": "'64 Mamba GT",
+    "635cc097": "New Look",
+    "636a7774": "Dobbs",
+    "63809753": "Waning Sands",
+    "63b37718": "Weazel",
+    "65072a02": "Wax",
+    "65246dd2": "Andrea started a group chat",
+    "6531e559": "Wrench",
+    "653b53a4": "Electric Fang Flash Book",
+    "667c948f": "Big House Storage Inc",
+    "6863e6f4": "Not yet",
+    "6868a438": "Briana",
+    "687b69e4": "Villa Range",
+    "6882fa73": "'72 Enduro",
+    "68a5d1ef": "Cypher",
+    "696a7b00": "Too late",
+    "6a8078fe": "Bag",
+    "6a857d2a": "Pool - Riquezas Keys",
+    "6a94c96f": "Import",
+    "6ad7287c": "Angelo's",
+    "6b397be2": "Pool - Sands Of Time",
+    "6c585bec": "Emotion 98.3",
+    "6d3c24f6": "Golf Club",
+    "6d5e5e82": "Zaria",
+    "6de7f4b9": "Free Fire Range",
+    "6e1e621e": "Hall monitor ass nigga",
+    "6ef263fc": "Interest Payment",
+    "6f1dfc45": "Hook Range",
+    "6f35509a": "Kk take it easy",
+    "6f6bd4df": "Hank",
+    "6fa34804": "Scooter Rentals",
+    "6fff74b8": "Raceway Trial",
+    "70b4d254": "just saying hiii.",
+    "70ddcd20": "Port Gellhorn Station Garage",
+    "7146f599": "Clarion",
+    "71b9ed4e": "Skeeters then",
+    "71c3a686": "Unfinished Business",
+    "72e7b75c": "Mallet",
+    "7318e0ed": "Treadmill Program",
+    "7324e3d9": "Erode",
+    "734c5e50": "Gauntlet Hellfire",
+    "7363d940": "Millport",
+    "746f08f7": "I will! love u.",
+    "74fbf8d2": "Golf Club",
+    "75248811": "Santino",
+    "75488e24": "Felipe started a group chat",
+    "7571c5e1": "Y Hotel",
+    "7578f39c": "Two Pricks In The Bush",
+    "757c39fe": "Randy",
+    "75a7416b": "Cal started a group chat",
+    "7612350f": "Hunting Range",
+    "76449cb9": "Cellerica Recruitment",
+    "76b8657e": "Vinny",
+    "770561bb": "Andy",
+    "77186b31": "Annabelle",
+    "7830ab86": "Jojo",
+    "7836ce2f": "'85 Futo",
+    "78529595": "Vitello",
+    "78da0df4": "Brian",
+    "7975eae4": "Billy",
+    "79fd92f9": "King Gator Adventure Golf",
+    "7a03f756": "Boobie started a group chat",
+    "7ab1e160": "Lucia started a group chat",
+    "7acc7a65": "Heist Planning",
+    "7b86b5d0": "Saloon Range",
+    "7b8ab45f": "Carbonizzare",
+    "7c0d5fbd": "700 GT",
+    "7c2728f1": "Abandoned Research Outpost Clipboard",
+    "7cd3b2ce": "The Lusty Wanker",
+    "7d5dbff4": "Mount Hailes Golf Course",
+    "7d70ae29": "Manly Gaze - Issue 36",
+    "7d7c88c0": "Sea Enchantress",
+    "7df0d4a4": "Coming",
+    "7eaac5f4": "'92 Grouse",
+    "7ecd563f": "Bret Vogel",
+    "7f421e57": "Ceecee",
+    "7fc98542": "Police Lowline",
+    "801fd042": "Smooth Sand Meditation",
+    "8038d457": "Tyrone",
+    "808cd82f": "Stay strong, brobro!!",
+    "811ce82d": "Parole Officer",
+    "81634188": "'77 Manana",
+    "81ce664d": "Eddie",
+    "81e38f7f": "Avarus",
+    "821e0878": "On my way",
+    "82aa1e47": "Pool - Zotico's",
+    "831a21d5": "'77 Phoenix",
+    "8320f5e1": "Yolanda",
+    "832895ff": "Andrew",
+    "84023086": "Girl call me rn",
+    "84718d34": "Dashound",
+    "84a626cd": "Kordell",
+    "84d82573": "Here you go hustlaaaaas",
+    "852a4129": "Cool",
+    "8540d13d": "Boobie",
+    "85bd8a44": "Kyle",
+    "861de360": "U got it",
+    "86d0668b": "RON Gas - Little Cuba",
+    "86efbe7a": "Gustavo",
+    "8745fd92": "No problem",
+    "8777ee43": "Akane",
+    "87abc264": "Pool - Tiki Touchdown",
+    "87db2458": "Gloriana Key",
+    "881b4b5a": "SuperVolito",
+    "88836576": "Fuck you",
+    "88eb24d3": "Santiago",
+    "89290e4e": "Flash FM",
+    "898eccea": "Boxville",
+    "8a545ec9": "Vegetable Knife",
+    "8a6354b8": "'20 Impaler",
+    "8a7c7ac3": "Ragno",
+    "8a8f52c7": "Elonzo",
+    "8aa15692": "WKTT",
+    "8aca50b7": "Cecilia",
+    "8b6cc709": "Gellhorn International Raceway",
+    "8b7ee4d6": "Rusty Anchor",
+    "8b9fc224": "Raul",
+    "8c1268e0": "Call Valentina Back",
+    "8c1edd0d": "gettin there. Thanks",
+    "8c308d16": "Nepa",
+    "8d56c37d": "Crosstown Traffic",
+    "8d5efce8": "Go get em",
+    "8e6971d3": "015A",
+    "8ed8dc4e": "Final Act",
+    "8ef5e388": "Yosemite 1500",
+    "8ef7b0fa": "Personal",
+    "90e1654f": "Scooter Bros",
+    "9145ac45": "Looks unreal",
+    "914c61b6": "The Vault Radio",
+    "916b2443": "Fix the wall",
+    "91ca96ee": "Neon",
+    "91e35586": "Crest Kayak",
+    "92b24a47": "Club Hammer",
+    "92e57720": "BMX Stunt Run",
+    "92fd1fb2": "Classic",
+    "938dc279": "Shirley",
+    "941a24bf": "Alright. You're buying",
+    "95d1720a": "Persistence Road Garage",
+    "95ec3d7e": "High quality animal parts",
+    "9628879c": "Granger",
+    "963ea275": "No prob",
+    "96bcdfdc": "Fix Railing",
+    "96c64576": "You guys couldn't handle it",
+    "9702770e": "Drag Trial",
+    "97e55d11": "Mammatus",
+    "984c3a48": "They look like your hostages",
+    "98e79c22": "Chef's Knife",
+    "98f65a5e": "Coquette D10",
+    "9925c067": "Hat",
+    "99cb7e2c": "Vice Beach",
+    "9b1c613c": "Binoculars",
+    "9b1fbf1e": "This shit tough right here",
+    "9b6093d4": "1 here",
+    "9b8234ca": "Judd",
+    "9ba13a38": "Gauntlet Hellfire money",
+    "9ba1aefe": "Wyatt Motors",
+    "9c46d824": "MB2-10",
+    "9d0450ca": "Maverick",
+    "9d84e89b": "SBW off Sunbelt Highway cmon",
+    "9dbbd941": "Kenton",
+    "9eb155fe": "Bonita Court Garage",
+    "9f753203": "Understood",
+    "9fb6189f": "just checkin",
+    "a0686ed1": "Yago",
+    "a08fbc6e": "Donnie",
+    "a14a79ca": "Raceway Introduction",
+    "a17b7528": "Survival Knife",
+    "a19a9f0a": "Deal",
+    "a21d107b": "Rudy",
+    "a2fb1cae": "Gas Can",
+    "a346403a": "Lacy",
+    "a3917cbe": "I can't right now",
+    "a3b75f5c": "Booty Bang Jay WOOO",
+    "a412baa1": "Hamlet",
+    "a42fc3a5": "Vectre",
+    "a4a4e453": "Riata",
+    "a4c6da4f": "Sam",
+    "a4d99b7d": "Raiden",
+    "a512bd28": "K",
+    "a52c0dd7": "Moses",
+    "a5325278": "Manchez",
+    "a6023444": "Camera",
+    "a63b5647": "B3000 Excavator",
+    "a63da5f9": "Foiled - Issue 329",
+    "a6860e7e": "Royce",
+    "a6a7128a": "'68 Stallion",
+    "a774b5a6": "Schafter V12",
+    "a77dcb5f": "Shanese",
+    "a7e557a1": "VCRR",
+    "a7ede74d": "'98 Stanier",
+    "a89e2559": "Frontier Adventure Golf",
+    "a915df65": "Visit Leonida",
+    "a91f52d1": "Nimbe",
+    "a99a8d29": "Carter",
+    "a9a65866": "Cocoteo FM",
+    "aa003741": "Draper Island",
+    "aa3aeb49": "Roxy",
+    "aa3cfeef": "Trixie",
+    "aa762282": "Glasses",
+    "ab092c04": "'95 Bison 900",
+    "abd9ef40": "Loop Range",
+    "abec8a72": "Kat",
+    "ac33179c": "'96 Infernus",
+    "acbc6409": "Worldwide FM",
+    "adae640a": "Children of Wizard Wang",
+    "ae2cc02a": "Vivanite",
+    "ae3bb950": "Take Care Of Jason",
+    "ae679517": "Shifter",
+    "af3fb8d2": "Karim started the group Sinfrontera",
+    "af48437d": "Dalton Island",
+    "af4b8ec6": "King Gator Adventure Golf",
+    "afb47cad": "Brian's Lockup",
+    "afbb2ca4": "'98 Burrito",
+    "b0205e37": "Superbike Races",
+    "b12314e0": "'80 Yankee",
+    "b16e0de6": "Boomazoom",
+    "b1bb2c33": "Treasure Set Lost Incan Gold",
+    "b1d2df11": "Atlantic Court Garage",
+    "b226d290": "Fix Wall",
+    "b39b0ae6": "P-996 LAZER",
+    "b418abcd": "Fix Steps",
+    "b47dd6d2": "DriveShaft - Issue 193",
+    "b4a52050": "Francisco",
+    "b557ba93": "Erjon",
+    "b5d306a4": "Tailgater S",
+    "b6a0a31e": "Wyman",
+    "b6c8f141": "Abe",
+    "b73c0cb1": "Abe started a group chat",
+    "b7fcb5c7": "Stoplight Parrotfish",
+    "b802dd46": "'84 Rebel",
+    "b822a1aa": "Police Riot",
+    "b8537687": "Yeah aight",
+    "b86e5f9b": "Tropik Haze",
+    "b8a80116": "Pool - Grand Majestic",
+    "b8e2ae18": "APOC",
+    "b98738f8": "Animus",
+    "ba1a380d": "L35P",
+    "ba5334ac": "Toros",
+    "bb78956a": "Itali RSX",
+    "bbb8618d": "Nate Bozer",
+    "bbfcbf5e": "See You Again",
+    "bc27cbaa": "Kevin",
+    "bc501f6e": "Mia",
+    "bccc3d5b": "Eh nah",
+    "bd3ee99f": "Gloriana Blues Radio",
+    "bd4f1e73": "Honey FM",
+    "bd6b7da2": "Dook",
+    "bdbe8182": "¡BOMBAZO! - Issue 2342",
+    "bde010d8": "Vice City Real Estate",
+    "bdf54bbb": "Thanks Andrea",
+    "bf2b065a": "Peaches",
+    "bffba745": "Evelyn",
+    "c00677c7": "Store n' Bolt",
+    "c089ce72": "Dinka Chavos XS",
+    "c0a64f83": "Right answer",
+    "c1ce346a": "Prepping the Explosives",
+    "c1e908d2": "Banshee",
+    "c21c946e": "Benicio",
+    "c267bc7c": "Yasmani",
+    "c29f8f4e": "Cavalcade XL",
+    "c36784c5": "Supercar Races",
+    "c3b285b9": "Job payment",
+    "c43a45c3": "Heist Plans in Place",
+    "c441f232": "NINE1NINE",
+    "c489c7ce": "Pool - The Sumerian Hotel",
+    "c50e1fdc": "Yakuruna",
+    "c5af51fc": "Ohhhhhhh",
+    "c64cc482": "Torque Wrench",
+    "c6b06619": "Buckskin Swamp",
+    "c6e1b959": "Pool - Kowaachobee",
+    "c7806850": "Will do",
+    "c93a6878": "V-Rock",
+    "c943252b": "Tourist Trap",
+    "c9787003": "3 here",
+    "c9bb59a4": "Hurry home babe",
+    "ca495705": "Dodo",
+    "cb454ae4": "Paragon",
+    "cb58092b": "Downtown",
+    "cb84df29": "'70 Ganado",
+    "cbb82aee": "Maryam's House",
+    "cbb8525b": "Deadlift",
+    "cbc02b72": "Dirty South Classics",
+    "cbca9aa8": "The Wipe",
+    "cbecb4f9": "Stockyard FM",
+    "cc8a305c": "Baller ST-D",
+    "ccf903a4": "BuckMe Maintenance Fee",
+    "ce0b9f22": "Landstalker XL",
+    "ce2856f1": "Don't keep me waiting",
+    "cecfac55": "Giorgio started a group chat",
+    "ceda6afd": "Ricky",
+    "cf017e32": "Bike",
+    "cf17b687": "Sam the Bookie",
+    "cf37bcc3": "'82 Crawler",
+    "cfb3870c": "Speedo",
+    "cff06d3a": "$500k secured in savings",
+    "cff986eb": "Schafter S",
+    "cffa0472": "Dragway Trial",
+    "d06efeda": "Ugh sorry *You're",
+    "d17e2826": "Metal Detector",
+    "d1d7115d": "Furia payday",
+    "d2389392": "Dorado",
+    "d2cecd1f": "Liz",
+    "d2d4caff": "Pool - Skeeter's Bar",
+    "d3d366b1": "Asterope GZ",
+    "d4569b5a": "Gallivanter Baller ST-D",
+    "d45e1467": "Yasmani",
+    "d47c7bc2": "Swamp Meditation",
+    "d49a5421": "Sunglasses",
+    "d4ae63d9": "Sea Sparrow",
+    "d5b28de0": "Cleaver",
+    "d5fc4074": "Jenna",
+    "d644ae95": "Pool - Jacob's Tavern",
+    "d66e367e": "MonaLi$a",
+    "d6cf5a04": "Damn. Somethin just came up",
+    "d7012b57": "Deposit Cash at an ATM",
+    "d7278283": "'85 Emperor",
+    "d757d97d": "Zorrusso",
+    "d77e5276": "Rebla GTS",
+    "d7cf1098": "Wyman started a group chat",
+    "d80f4a44": "'92 Patriot",
+    "d85c6e4d": "Jewelry",
+    "d8bb47df": "Balsero",
+    "d8c6f977": "Dre'Quan started a group chat",
+    "d8f106eb": "Waterfall Meditation",
+    "d9449166": "Zombie Range",
+    "d972189e": "Francisco Delgado",
+    "da25c76d": "His hair was too perfect",
+    "da361677": "Keep It PG Races",
+    "da78a0ba": "Randy",
+    "dabd068c": "Cheddar Biscuit",
+    "db0e98c4": "Tie Up Loose Ends",
+    "db6118b4": "Shore Court Garage",
+    "db708e85": "Grayson",
+    "dc972f17": "Pipe Wrench",
+    "dca137c0": "Yeah you got it",
+    "ddc0337e": "Sandking XL",
+    "ddf818b0": "Dre'Quan",
+    "de921eef": "Mamacita",
+    "df428bda": "Market Range",
+    "df5734b4": "Ha I'll try not to",
+    "df5e8555": "Pêche - Issue 69",
+    "df908ba3": "Petra",
+    "e0011fc7": "'67 Dominator Buggy",
+    "e03563a1": "Fix Leaky Roof",
+    "e0ebae08": "Celine",
+    "e1312110": "Bombora S23 CCS",
+    "e1591e3c": "Yasmani started a group chat",
+    "e1921a0e": "Scooter Bros",
+    "e1938287": "Y Hotel",
+    "e1b7c320": "Montagne",
+    "e2234987": "'65 Dominator",
+    "e253064e": "Jeremy",
+    "e3788bb1": "'95 Impaler SZ",
+    "e3d4f136": "Circoloco Records Radio",
+    "e4c808a2": "ok cool",
+    "e4c9390e": "Marv",
+    "e54c8bcf": "Airboat 09",
+    "e550775b": "Paragon",
+    "e593f7e3": "Kayak",
+    "e5a6d40c": "Ambrosia",
+    "e5b3aca1": "Dominator GT",
+    "e5d3d762": "Andrea",
+    "e5f2d7a4": "Andrés",
+    "e6ea3151": "Water Wheel Meditation",
+    "e763b972": "Fix the leaky roof",
+    "e7c61ca5": "The Safe Trap",
+    "e7cfacb1": "And 2 here. Have fun",
+    "e8306d4a": "Felipe",
+    "e8ae9c3e": "Tyrone",
+    "e8c0e668": "Buckingham Maverick",
+    "e8e19f36": "Pegassi Residences",
+    "e8ee6ce3": "Allander",
+    "e8fc8704": "Cool",
+    "e9805550": "Penumbra",
+    "e9bd8363": "For the Vitello",
+    "ea3dfaac": "Dunk",
+    "ea6a047f": "'95 Hellion",
+    "eb28ff69": "Pool - Pegassi Residences",
+    "eb8d6d2f": "Cal",
+    "ec3cba44": "lol",
+    "ec4f11ed": "Bae-Luxe",
+    "ed11f1e5": "Dirt Track Trial",
+    "ed7eada4": "Sojourn",
+    "edb3aebd": "Greta",
+    "edd516c6": "'07 Buffalo",
+    "ee2b6c83": "Healthy",
+    "ee369c24": "Cycling Trial",
+    "ee419864": "Vicki",
+    "ef239221": "Omar",
+    "ef31c3e4": "Kaleidoscope FM",
+    "f07d44d9": "Off-roader",
+    "f0a82d0b": "Nicole",
+    "f0e46aee": "Garda",
+    "f13cafa7": "Mamba GT",
+    "f13dbbb8": "Dirt Track Races",
+    "f2082835": "Back Country Radio",
+    "f219af13": "Rhode",
+    "f2202f3c": "Dunk's Trailer",
+    "f22c2ff3": "Joey",
+    "f26ceff9": "'82 Ruiner",
+    "f2d17858": "Paint the wall",
+    "f306ca8d": "Bush",
+    "f3390297": "Same here",
+    "f368edd8": "Valentina",
+    "f370254b": "Bottcher 020",
+    "f38c4245": "Jugular",
+    "f3992334": "AfroBank FM",
+    "f3a5f200": "Caracara 4x4",
+    "f3cd501d": "11:59 - Issue 137",
+    "f4e1aa15": "Scorcher",
+    "f55d2f7a": "'80 Impaler",
+    "f59f9d17": "Claw Hammer",
+    "f5a8ee73": "Goodies",
+    "f5fb6078": "Méndez",
+    "f60f7f72": "Sandy",
+    "f624d3cf": "How's work?",
+    "f6c7bf3c": "Donnie's Trailer",
+    "f6d83176": "Doug",
+    "f7aa5da0": "Vice City FM",
+    "f80a6ecd": "Raina Koleva",
+    "f86abe86": "Jutting Cliff Meditation",
+    "f8fd98a5": "Karim started a group chat",
+    "f951e634": "Bledar",
+    "f9a969e8": "Paradise Garage",
+    "f9b6d75c": "DJ TipDollaz",
+    "fac487e4": "Wyman started a group chat",
+    "fbc2fc24": "Speedway Trial",
+    "fbd419b5": "Pool - Rusty Anchor",
+    "fc166007": "Zach",
+    "fc878c91": "'85 Sentinel",
+    "fcfcb68b": "Cargobob",
+    "fd094486": "Thrillbilly Mud Club Radio",
+    "fd128dfd": "'74 Vamos",
+    "fdc56345": "Andrés started a group chat",
+    "fe2e379d": "Cool. Your move.",
+    "fe77eae6": "Transient",
+    "fee90bdc": "Her address",
+    "fefd644f": "Bison",
+    "ff0ca0e9": "Air Time Stunt Run",
+    "ff2cd77b": "Bogan",
+    "006160b4": "Unique kit",
+    "0085e736": "Discovery category",
+    "00d37f7e": "Timed stunt",
+    "00f581fb": "Stunt",
+    "011ee08f": "Stunt: Land your jump over a boat",
+    "01588dbd": "Unique kit",
+    "018cb956": "Booty FCR 1000",
+    "01a33da4": "Stunt: Land the jump with your partner while listening to Back Country Radio",
+    "020b4d28": "Stunt",
+    "0213b8a7": "Stunt",
+    "025a1674": "Stunt",
+    "029b9ba7": "Refreshments Stall",
+    "02a97e0b": "Zekes Gadgets",
+    "02d33cb6": "Endzone - Ocean Beach",
+    "0344bfeb": "Stunt",
+    "03506874": "Endzone - Ocean Beach",
+    "0357a8e5": "Stunt",
+    "037446ba": "Allegiance Dorado",
+    "03b9c146": "Boiled Peanuts Stand",
+    "03dd8613": "La Costa Poolside Bar",
+    "044a4c13": "Independence Boomazoom",
+    "044c3c63": "Nola - Capri",
+    "045e00fa": "Avalanche Supervolito",
+    "04845f87": "Collectible set",
+    "04ceda3c": "Hank's Waffles",
+    "05695c09": "Revenant Gauntlet",
+    "05cec17e": "Unique kit",
+    "05d2715a": "Unique kit",
+    "05dd9cac": "Stunt",
+    "06004f98": "Y Hotel Indoor Bar",
+    "062f893b": "Narcos Cavalcade",
+    "063f3aef": "Race",
+    "069139f3": "Oxygen Zombie Bobber",
+    "073d2400": "Challenge category",
+    "0809c20f": "Stunt",
+    "0816baf4": "Jackals Caracara",
+    "08891d21": "Marbles - Downtown",
+    "08c254e5": "Unique kit",
+    "08c932bb": "Stunt jump",
+    "08d436c0": "Stunt",
+    "08f67408": "Unique kit",
+    "09231bd7": "Stunt",
+    "092f4a6c": "Cold and Straight",
+    "094d3020": "Dolce Vita RSX",
+    "0985d8b4": "Slinger - Ocean Beach",
+    "099b081e": "Will O' The Wisp Airboat",
+    "0a1d014e": "Tasty Temaki - Ocean Beach",
+    "0a47b971": "Stunt",
+    "0a5e975a": "Preacher's Moocher",
+    "0ac4d013": "Stunt",
+    "0af2fa79": "Stunt",
+    "0b0832e4": "Bembe's Kitchen",
+    "0b0a7803": "Sandwiches",
+    "0b21663a": "Chihuahua Hotdogs - Emerald Springs",
+    "0b360851": "Jackals Sanchez",
+    "0bd5f6b7": "Flipside Enduro",
+    "0c13a8ff": "Stunt",
+    "0c2adc23": "Discovery category",
+    "0c502675": "Stunt: Chain both jumps in the National Park Trail",
+    "0c900c07": "Stunt: Land a backflip over the Center Of Praise & Purpose",
+    "0cd0cedd": "Vodka Tonic",
+    "0cf4860c": "Unique kit",
+    "0d0374ef": "Hyper Ink",
+    "0d96faf7": "Stunt",
+    "0ddac988": "Freddie's Dubsta",
+    "0e21e0eb": "Stunt: Land a front flip",
+    "0e48c701": "Big Shot Baller-STD",
+    "0eba434b": "Stunt",
+    "0ecd7e0d": "Lowrider Boomazoom",
+    "0f51f064": "Unique kit",
+    "0f70a7e9": "Stunt",
+    "0f8eecb0": "Payline Loans 247",
+    "0fd29481": "La Villette Rooftop Bar",
+    "0fd3ce15": "Vice Vinyl Coquette",
+    "1012b3dc": "Tenebrae arcade game",
+    "1022c6ab": "Discovery category",
+    "105e920c": "Stunt: Land the jump using a vehicle from the Pickups category",
+    "10ae2625": "Black Dragon Mallard",
+    "10c74479": "Beer Buggy Bandito",
+    "10ee1f26": "Challenge category",
+    "1129f71f": "Stunt",
+    "115d777d": "Unique kit",
+    "11f8bfbf": "Cereal",
+    "123bae9f": "Stunt",
+    "125302be": "Stunt: Land the jump using a personal vehicle",
+    "127d7901": "Discovery category",
+    "1308883c": "Unique kit",
+    "130f3f5a": "Unique kit",
+    "138ed13e": "Race",
+    "13bbf564": "Black Moth Kamacho",
+    "13c25f39": "Stunt: Land the jump with a 2-star wanted level using a Maibatsu Sanchez",
+    "13c92460": "Nola - Decor District",
+    "143a7aa8": "Chihuahua Hotdogs - Key Lento",
+    "14d9cac7": "Nifty Threads Island Wear",
+    "151fb005": "Golf hole",
+    "1545ad16": "Race",
+    "155acc78": "La Madre Cafeteria",
+    "15a46dc3": "Nola - Ocean Beach",
+    "1612f291": "La Vaca Sabrosa",
+    "16238411": "Donk Caddy",
+    "16e21f8c": "Stunt: Land a double backflip using a Maibatsu Sanchez",
+    "1723b89c": "Stunt",
+    "1759b54c": "Race",
+    "17c9872a": "Unique kit",
+    "17ceb165": "Stunt jump",
+    "17d02126": "Unique kit",
+    "18032f0f": "Pink Champagne Caddy",
+    "182b7e58": "Tiki Touchdown",
+    "183096fe": "Stunt",
+    "18823e2f": "Stunt: Land the jump using a law enforcement vehicle with the siren on",
+    "18b1a6f8": "Stunt",
+    "1974a595": "Stunt",
+    "19d2340d": "Rainbow Ripple L20S",
+    "19f5f481": "Stunt",
+    "19fdb62c": "Raul's Tempesta",
+    "1a4b1e08": "Gang operation slot",
+    "1a59fbd7": "Arcadian Bar",
+    "1a685b97": "Valiant Tempesta",
+    "1b5129ee": "Unique kit",
+    "1b88834a": "Stunt jump",
+    "1beda827": "Stunt group",
+    "1c5d5755": "De'Luge Swimwear",
+    "1c62c94b": "Big City Coconuts",
+    "1c657c50": "Slam Coffee Co.",
+    "1c725b4b": "Stunt",
+    "1c76f73b": "Merry Berry",
+    "1cb803c7": "Stunt",
+    "1cbc0434": "Love Fist Youga",
+    "1cd960c4": "Race",
+    "1ce0eb61": "Stunt",
+    "1d44aaa5": "Kowaachobee Cafe & Bar",
+    "1e1b9ed1": "Stock 305",
+    "1e4e69fa": "Old Glory Caracara",
+    "1e5f29dd": "Lustrous Toros",
+    "1e6617ad": "Berserker Sanchez",
+    "1f065c06": "Unique kit",
+    "1f2c2272": "Princess Jubilee",
+    "1fb0d2b1": "Shiners Leonida - Waxman Island",
+    "1fcc27aa": "Stunt: Land the jump with your partner using a personal vehicle",
+    "202d6e43": "Stunt",
+    "21537da3": "Pay 'n' Spray - Key Lento",
+    "21551272": "Unique kit",
+    "2187c7d1": "Health, Self & Happiness",
+    "21bd4773": "Cup & Squeeze",
+    "21de78c4": "Big Game Airboat",
+    "2202e671": "Lipgloss Vitello",
+    "22818a74": "One-Eyed Willie's Auto Shop",
+    "22eefdd9": "Stunt",
+    "2306d958": "Bakery Stall",
+    "230ecc8d": "Enforcer Coquette",
+    "2370a5c7": "Bareback Bronc BBQ",
+    "2377aa5f": "Valentín's Cuban Cuisine",
+    "23d52189": "Stunt",
+    "24382ad2": "Stunt",
+    "24ef3d35": "Mutated Strawberry",
+    "24f5ae57": "Stunt: Land the jump using a stolen vehicle",
+    "25019e77": "Stunt",
+    "25047c34": "Thirsty Grouse",
+    "2523514e": "Discovery category",
+    "2535bb59": "Under The Bun",
+    "255b1ccd": "1776 Phantom",
+    "25d3a6c9": "Discovery category",
+    "25e2d344": "Stunt: Land the jump with your partner",
+    "2635caf3": "Chihuahua Hotdogs - Balsero",
+    "263e0d6a": "Delights Cabaret",
+    "263e2aae": "Conch King Outdoor Bar",
+    "2665216d": "Stunt",
+    "269da594": "Cognac",
+    "26c6218d": "Stunt",
+    "26c8485e": "Tech Point - Ocean Beach",
+    "26d9e775": "Tenebrae arcade game",
+    "277938c4": "Paradise RV Park Bar",
+    "27b52345": "Stunt",
+    "27f47ba7": "Unique kit",
+    "28c1baf5": "Gang operation slot",
+    "28fd9ebd": "Stunt",
+    "291491c4": "Stunt group",
+    "298d53dc": "DriveShaft Hustler",
+    "2a284189": "Stunt",
+    "2a62bcd3": "Apocalypse Stallion",
+    "2aaa084e": "Stunt",
+    "2ab0c6a8": "Stunt",
+    "2ae05daa": "Unique kit",
+    "2b12592f": "Discovery category",
+    "2b2ee533": "Time Jackers Rewind arcade item",
+    "2bd33b2f": "Stunt",
+    "2c40df1a": "Race",
+    "2cbc5b37": "Stunt",
+    "2cd2d99f": "Mango Juice",
+    "2cedefad": "Unique kit",
+    "2d47c46f": "Stunt",
+    "2d4db59c": "Stunt",
+    "2d6a1fb6": "Crust Fund - Stockyard",
+    "2dcdaca9": "Stunt",
+    "2def85d3": "Unique kit",
+    "2df1c30e": "Stunt",
+    "2df90ee6": "Race",
+    "2e5cbb26": "Unique kit",
+    "2e659782": "Timed stunt",
+    "2ed3e69d": "Sarena's Bargain Store",
+    "2ed87c6a": "Peppermint Stanier",
+    "2edbc51f": "Stunt",
+    "2eeb9ddd": "Meditation spot",
+    "2ef0fa20": "Blazin' Phoenix",
+    "2f046a07": "DriveShaft Sovereign",
+    "2f59d238": "Time Jackers Rewind arcade item",
+    "2f6c8b92": "Bubblegum Growler",
+    "2fbc25bc": "Stunt: Land the jump on the Aggro Feed & Farm Supply roof",
+    "2ff538ab": "Stunt jump",
+    "30f0e1b9": "Stunt jump",
+    "312775e1": "DriveShaft Journey",
+    "314067ea": "Pink Sunset Baller",
+    "317ef7ce": "Stunt",
+    "320734e0": "Stunt",
+    "32417154": "Stunt: Land the jump over a train",
+    "32799967": "Lost Mines Souvenirs",
+    "32f90aa2": "Discovery category",
+    "332ff582": "Stunt",
+    "33660bdf": "Stunt: Par Time Beaten",
+    "337847bd": "Stunt",
+    "33ae71e3": "Discovery category",
+    "341a3c1a": "Stunt",
+    "34c3cbfa": "Empanadas & Pindayho",
+    "3504d25d": "Stunt: Land a front flip",
+    "35b11e27": "Unique kit",
+    "35b31df8": "Stunt",
+    "35dfc5af": "Unique kit",
+    "35dfe3cc": "Race",
+    "367d059f": "Tenebrae arcade game",
+    "36d6adbb": "Kinetic Dominator",
+    "36e73a73": "Beer Nuts Yosemite",
+    "36f4b1b2": "Unique kit",
+    "373d542f": "Stunt: Land the jump on the opposite train tracks",
+    "373eea2d": "Coffee Break Cafe & Deli",
+    "377e2232": "Stunt: Land a double backflip",
+    "37a38f02": "Discovery category",
+    "37a43daf": "Sweet Land Caddy",
+    "37b4d614": "Hornet Growler",
+    "380b7111": "The Wonder Whale",
+    "3849dd79": "Stunt",
+    "38568a26": "Stunt",
+    "38db3490": "Erotic Journey",
+    "38dbf713": "Status RSX",
+    "39221922": "Stunt",
+    "396e7a82": "Unique kit",
+    "3998e6ec": "Race",
+    "39b1807e": "Time Jackers Rewind arcade item",
+    "39b184a6": "Stunt",
+    "39bc793e": "Golf hole",
+    "39ef7a77": "Race",
+    "39fe52a3": "Delights Cabaret Bar",
+    "3a218aac": "Tenebrae arcade game",
+    "3a637067": "Unique kit",
+    "3a97b294": "Race",
+    "3ad2838c": "Alpha Sports - Ocean Beach",
+    "3ade1d7b": "Discovery category",
+    "3b30477e": "Time Jackers Rewind arcade item",
+    "3bc1fa0e": "Race",
+    "3bc3e9f7": "Unique kit",
+    "3c48a423": "Hamlet Thrift",
+    "3c75f6cc": "Stunt jump",
+    "3cb1207f": "Race",
+    "3cb4ba66": "Kyle's Mallard",
+    "3cc94b50": "Washed Ashore Souvenirs",
+    "3cd215a1": "Tenebrae arcade game",
+    "3cfdce23": "Stunt",
+    "3dc7522b": "Stunt",
+    "3ec08179": "Slushsquatch",
+    "3efbb9fc": "Mr Enigma Diet Soda",
+    "3f2a0cf3": "Dr Sheehan's Airboat",
+    "3f2ba53a": "Stunt: Land the jump using a personal vehicle",
+    "3f3f511e": "Rib It Up",
+    "3f707695": "Bareback Cypher",
+    "3f82b740": "Celebration Caddy",
+    "3f8f1b57": "Stunt: Chain both jumps from 7777 Ocean Beach to the Nolan Center while listening to Honey FM",
+    "3f95d755": "Stunt",
+    "3fdae70e": "Yesteryear Boomazoom",
+    "3ff345a5": "Stunt",
+    "400e17fa": "Towels & Refreshments",
+    "403b6182": "Queen Bee Paragon",
+    "403e50e9": "Nola - Peacock Bay",
+    "40500734": "Race",
+    "40825258": "Stunt",
+    "408a86da": "Golf hole",
+    "414c3872": "The Cherry Popper",
+    "4166c660": "Stunt: Chain both jumps on Key Lento Bridge",
+    "418215c2": "Seaspray Emerus",
+    "41bd9821": "Wine Stall",
+    "41e1993b": "Stunt",
+    "41e70b9b": "Stunt",
+    "41e8b397": "Special Ice Cream",
+    "41ed8b56": "Stunt: Land the jump using a vehicle from the Pickups category",
+    "421c7c91": "Beer Monster Marshall",
+    "42dc8bc3": "Discovery category",
+    "436bbda1": "Discovery category",
+    "43a5885a": "Lowballers Customs",
+    "441f396e": "The Lock Box",
+    "446e4517": "Unique kit",
+    "44757dac": "Stunt",
+    "44dd4183": "Stunt: Land the jump with a 2-star wanted level using a Maibatsu Sanchez",
+    "44f2dbf4": "Alpha Sports - Downtown",
+    "45cac0f8": "Bogskimmer Sea Sparrow",
+    "45ed32eb": "Race",
+    "46d98aa4": "Cultist Nightblade",
+    "46dfa44f": "Hellraiser Avarus",
+    "46f03f68": "Cellerica Shamal",
+    "46f27850": "Stunt: Land a backflip",
+    "47056b70": "Alpha Sports - Ocean Beach",
+    "471d5527": "Stunt",
+    "47206146": "Stunt",
+    "47bd0bef": "Starboard Souvenirs",
+    "47d83d92": "Stunt",
+    "47dedad1": "Discovery category",
+    "480d6074": "Wildland Zoo Beach Bar",
+    "4833fb7d": "Mojito Mae's",
+    "483cd1d0": "Unique kit",
+    "4849131c": "Race",
+    "48821fc4": "Stunt",
+    "48c11098": "Unique kit",
+    "48c74474": "Stunt: Land the jump with a 2-star wanted level using a Maibatsu Sanchez",
+    "490c0408": "Trippin' Picador",
+    "49850e10": "Trouble & Strife",
+    "4a355801": "Y Hotel Outdoor Bar",
+    "4a48c34c": "Survivor Riata",
+    "4a80ce4d": "Stunt jump",
+    "4ae5035f": "Stunt",
+    "4b1f92f9": "Stunt: Par Time Beaten",
+    "4b2d2d9d": "Unique kit",
+    "4b79e561": "Stunt: Land a front flip",
+    "4b893432": "Vice Decor District Stall",
+    "4b9c7fd5": "Stunt",
+    "4bb52dd3": "Tenebrae arcade game",
+    "4bf307af": "Bump & Grind Coffee",
+    "4c11961c": "Burnished Alvino",
+    "4c89ea30": "Rogue Rag",
+    "4cbe5b97": "Courtyard Bar",
+    "4ce2f7e6": "Time Jackers Rewind arcade item",
+    "4cff1eea": "Urban Edge Food Counter",
+    "4d1e5d04": "Glamis Hotel Rooftop Bar",
+    "4d228969": "The Rusty Anchor",
+    "4d933cb0": "Stunt: Land the jump using a quad bike",
+    "4d960c99": "Jagua Club Lounge",
+    "4e00d208": "Orange Juice",
+    "4e34a0d5": "Royal Ruby Emerus",
+    "4e7cb866": "Meditation spot",
+    "4e90391d": "Tenebrae arcade game",
+    "4ebcb975": "Broken Oak Bobcat",
+    "4f1173e1": "Stunt",
+    "4f540df1": "Pay 'n' Spray - Hamlet",
+    "4fa68fa3": "Discovery category",
+    "50100729": "Stunt",
+    "50883601": "Mosaic Dibnah",
+    "509c7fdf": "Delights Cabaret Bar",
+    "50b63a11": "Tenebrae arcade game",
+    "5116b407": "Stunt",
+    "5116b582": "Stunt",
+    "5146cde3": "Cold Case L35P",
+    "51657300": "Stunt",
+    "51f1da72": "Stunt",
+    "51f511dc": "Red Apple Orchard Rancher",
+    "520f3da1": "Race",
+    "523d21a6": "Stunt",
+    "526c57b9": "Turbo Ruiner",
+    "5291df9f": "Soup",
+    "52eb6f34": "Stunt: Land the jump with a distance over 76m",
+    "534c361a": "Brimstone Golfer",
+    "535d1894": "Brewtiful Coffee Co. - Capri",
+    "53647e29": "Stunt",
+    "537ee853": "Big Cat Furia",
+    "539f8131": "Stunt: Land a backflip over Gellhorn International Raceway",
+    "53f706eb": "Swampy Sal's Caddy",
+    "547657f9": "Urban Legendz",
+    "548b3c8b": "Ocean View Rooftop Bar",
+    "549fc059": "Rustler's Grill",
+    "54aa62be": "Stunt: Land a backflip over the train tracks",
+    "551d3097": "Stunt",
+    "555feac5": "Meditation spot",
+    "559c7f38": "Stunt: Land the jump on Interstate 97",
+    "55a97d21": "GELLHORN OUTFITTERS",
+    "55d2367e": "Gold Rush Tempesta",
+    "55d2c2b4": "Stunt: Land the jump using any stolen Bravado Bison",
+    "563da9c4": "Big City Coconuts - Waxman Island",
+    "568917c0": "Ambergris Torlan",
+    "5694f1b2": "Stunt",
+    "56cefbb3": "Buttermilk Comet Retro",
+    "56ea0338": "Pay 'n' Spray - Grassrivers",
+    "57db8c4c": "The Thirsty Wolf",
+    "5816ea87": "Stunt",
+    "58a4c853": "Stunt jump",
+    "58aa0cbe": "Daisy Stanier",
+    "58cf004b": "Ayoka Jewelers",
+    "58cf2623": "Stunt",
+    "593d7116": "Stunt: Land the jump on the Mariner's Highway",
+    "594426ca": "Bimyou",
+    "59595ae4": "Stunt jump",
+    "59907ece": "Ferruccio Tucci - Waning Sands",
+    "59950d80": "Stunt",
+    "599e0938": "Safia Restaurant",
+    "59bca626": "Stunt",
+    "59d4ddb1": "Stunt",
+    "5a422dd7": "Stunt: Land the jump using a Declasse Burrito",
+    "5b7a79e4": "Stunt: Land the jump with your partner using a stolen vehicle",
+    "5b8b48c4": "ROSITA",
+    "5ba71c65": "Black Dragon Maverick",
+    "5c07a028": "Unique kit",
+    "5c1e5464": "Trash Rebel",
+    "5c2da8fa": "Unique kit",
+    "5c31e538": "Stunt",
+    "5c4b4037": "Unique kit",
+    "5c64ab57": "Stunt",
+    "5c947bdc": "Bodega De Mora",
+    "5cc52481": "Unique kit",
+    "5d815186": "Discovery category",
+    "5da8564d": "Podium Sports - Southside",
+    "5dbf59ab": "Drip Drops",
+    "5e401a88": "Stunt",
+    "5e5310d8": "Golf hole",
+    "5e763118": "Stunt: Land a double backflip using a Maibatsu Sanchez",
+    "5e8ef6cd": "Unique kit",
+    "5e98869c": "Stunt jump",
+    "5f1b3379": "Unique kit",
+    "5f3a5be2": "Tempesta",
+    "5f3ef66d": "Discovery category",
+    "5f8935b4": "Frontier Mini Golf",
+    "5f9821b1": "Stunt",
+    "5fbc2528": "Stunt: Par Time Beaten",
+    "601d27c0": "Stunt: Chain both jumps from Sixth & Harper to Ocean Beach Plus",
+    "606014f6": "Golf hole",
+    "60b399c2": "Discovery category",
+    "613dc328": "Kiosk",
+    "619d1f5c": "Gravekeeper Walton",
+    "61b99994": "Double T",
+    "61e99a44": "Collectible set",
+    "62850abd": "Stunt: Land the jump going over 112kph using a motorcycle",
+    "6290d1bc": "Stunt: Land the jump with a 4-star wanted level",
+    "62fc6d09": "Race",
+    "630c692b": "Stunt",
+    "631ba30a": "Discovery category",
+    "631cc8b4": "Griot Pork Sandwich",
+    "632f5612": "Black Widow Emerus",
+    "6360df66": "Tenebrae arcade game",
+    "6394c1a8": "Stunt",
+    "63a09d9a": "Lacewing Maverick",
+    "63b6cbda": "Stunt",
+    "643c81e5": "Stunt",
+    "64515f9b": "Unique kit",
+    "645305ce": "Unique kit",
+    "64a7f37a": "Meditation spot",
+    "64fccfb8": "Future Leonida Art Museum Bar",
+    "650e4fe1": "Golf hole",
+    "6529959d": "Timed stunt",
+    "653ee8f7": "Sweety Hollows Sub Zero",
+    "657ebfd1": "Stunt: Land the jump over the Howe Dairy barn while listening to Gloriana Blues Radio",
+    "65ac24f1": "Thicc Esskey",
+    "65ef5216": "King of Swing Youga",
+    "66766cdb": "Liquor Store",
+    "669d46bc": "Springtime Sungrazer",
+    "67633201": "Tequila Soda",
+    "678823fa": "Stunt: Par Time Beaten",
+    "67c08f86": "Meditation spot",
+    "685c3489": "Pawn & Gun - Port Gellhorn",
+    "686d7d0f": "Stunt",
+    "68866258": "Game Horde",
+    "68b51293": "Coffee",
+    "691b8672": "Stunt jump",
+    "697fac4f": "Skeeter's",
+    "69aa2ff2": "Aline's Thrift Store",
+    "69cfd0d0": "Stunt",
+    "69d07a10": "Stunt",
+    "69fddb54": "Eager Beaver Express",
+    "6a4c2d08": "Thrillbilly Mud Club Merch Stall",
+    "6a65c8fa": "Black Bear Cafe",
+    "6a8f503d": "Shining Sea Squalo",
+    "6b1d9c99": "247 - Ocean Beach",
+    "6b2283c9": "The Good Dough Bagel Co. - Downtown",
+    "6bab5a75": "Stunt",
+    "6bcd32e7": "Stunt",
+    "6bfb171d": "Stunt",
+    "6c8848f1": "Unique kit",
+    "6c8a9ad5": "The Sweetie Pie Cafe",
+    "6d2f22dc": "Camo Caddy",
+    "6d387e11": "Stunt jump",
+    "6d56f11b": "Stunt",
+    "6d686ade": "Seashell Boomazoom",
+    "6d7f58cb": "Jamaican Patty",
+    "6ded9d8f": "Igigi Food & Wine",
+    "6e327d08": "Stunt",
+    "6e42f79b": "Emilio's Lectro",
+    "6ec04c31": "Unique kit",
+    "6ee4bce0": "Unique kit",
+    "6f1efbd7": "DriveShaft Marshall",
+    "6f2b0961": "Unique kit",
+    "6f6105f6": "The Cheeky Mutineer",
+    "6fde0a4b": "El Jardin",
+    "7030d80d": "Discovery category",
+    "704b9a5f": "Discovery category",
+    "709bef6d": "The Ripe Guys",
+    "70db70f1": "The Wonder Whale Picnic Area",
+    "70df9e28": "DriveShaft Devanity",
+    "7118f4a5": "Stunt jump",
+    "712b218c": "Love Fist Shamal",
+    "71600328": "Richardson Hunting Supplies",
+    "7222387a": "Golf hole",
+    "722c001c": "Tenebrae arcade game",
+    "724dea60": "Golf hole",
+    "725f9ac8": "Breakfast Muffin and Cappuccino",
+    "72b922bc": "Unique kit",
+    "72c66294": "Rampant Stallion",
+    "7320d769": "Stunt",
+    "735ec08d": "Glamor Caddy",
+    "73f064af": "Stunt",
+    "7428dfe9": "Unique kit",
+    "742b8e43": "Stunt",
+    "744d5d3e": "Stunt",
+    "74533f17": "Collectible set",
+    "7467d053": "Stunt: Land the jump using a personal vehicle",
+    "7495d600": "Stunt",
+    "74b5f13b": "Palmis Liquor",
+    "74ca74bc": "Stunt: Par Time Beaten",
+    "74d4c27a": "Unique kit",
+    "74de4e70": "Stunt",
+    "74fc6096": "Lagoon Schafter",
+    "752a6268": "Stunt: Land the jump in the LPL parking lot",
+    "7563e914": "Xero Food Mart - Buckskin Swamp",
+    "75b418f5": "Stunt: Land the jump using a yellow taxi",
+    "76148139": "Stunt",
+    "767b1717": "Stunt",
+    "76905c13": "Stunt",
+    "76fb5767": "Gang operation slot",
+    "770c2153": "Atlantic Volatus",
+    "7721af4b": "Unique kit",
+    "7766a407": "Fleeca - Key Lento",
+    "77969da8": "Gill Grabber",
+    "77a71568": "Stunt",
+    "77b08bf5": "Stunt",
+    "77b518f2": "Twinstripe Vigero",
+    "77dc764b": "BARGAIN WORLD",
+    "78204b07": "Stunt",
+    "78511f25": "Liberal Whine",
+    "787ad1e0": "Stunt: Par Time Beaten",
+    "788cb89d": "Stunt: Land a front flip",
+    "78dd4c11": "Stunt jump",
+    "7927fc97": "Ocean Beach Liquor",
+    "79774720": "Golf hole",
+    "797cf81e": "Discovery category",
+    "79bbbacb": "Stunt: Land the jump using a stolen vehicle",
+    "79cbf7c9": "Spec Ops Boomazoom",
+    "79d10781": "Unique kit",
+    "79e2877b": "Unique kit",
+    "7a73e6ea": "Sunset Sanchez",
+    "7a88f79b": "Race",
+    "7ac3dff0": "Stunt",
+    "7ac90154": "Discovery category",
+    "7ae7b4c0": "Discovery category",
+    "7aef4d19": "Stunt",
+    "7b0242d6": "Stunt",
+    "7b053f0a": "Chrome Street Blazer",
+    "7b59c3a3": "Kunzite Rosé Champagne",
+    "7b7190a7": "Tenebrae arcade game",
+    "7b889598": "Blazing Mallard",
+    "7b8de296": "Stunt",
+    "7bad172a": "Murica Dominator",
+    "7bdc57ca": "Stunt",
+    "7be59364": "Stunt",
+    "7c030329": "Stunt",
+    "7c6a1448": "Meditation spot",
+    "7c7d34c6": "Stunt jump",
+    "7d619dc5": "Jason's Squalo",
+    "7d65545f": "Tactical Outlet Guns",
+    "7d8b886b": "Stunt jump",
+    "7d9cbdb3": "Stunt",
+    "7db67b08": "Discovery category",
+    "7decaf49": "Stunt",
+    "7e56e367": "Stunt: Chain both jumps on Saltrock Bridge",
+    "7e7c4236": "Henshaw Rhode",
+    "7e808a37": "Stunt",
+    "7e8e1a62": "Lombank - Bayside",
+    "7ec36336": "Dogfight FCR",
+    "7f0ba314": "Stunt jump",
+    "7f3252b7": "Kowaachobee Airboat",
+    "7f7dc726": "Unique kit",
+    "7fa651cc": "The Lock Box",
+    "7fe14bbb": "Discovery category",
+    "7fe2862f": "Stunt",
+    "7ff6b297": "Pacific Manchez",
+    "80255e69": "Gilded Dubsta",
+    "802d95a2": "Maximo Grill",
+    "80ab3a7b": "Dirt Merchants",
+    "80bcf7b3": "Unique kit",
+    "80bedf2f": "Stunt: Par Time Beaten",
+    "80d4b024": "Red Wine",
+    "811407e3": "Unique kit",
+    "815ce5c6": "Stunt",
+    "81e91db5": "Stunt",
+    "81fcc1e8": "Discovery category",
+    "82271314": "Red Queen Dubsta",
+    "82641850": "Unique kit",
+    "826be95a": "Noodles",
+    "82a9d80c": "Timed stunt",
+    "82ba768a": "Stunt",
+    "82e4f979": "Stunt",
+    "8300a562": "Unique kit",
+    "8335543e": "Meditation spot",
+    "8367f319": "Unique kit",
+    "8370dd52": "Collectible set",
+    "837e43b6": "Diamond Jubilee",
+    "838385b4": "Stunt",
+    "83939bd0": "Burger Stall",
+    "83b4e4c6": "Stunt: Par Time Beaten",
+    "83e87480": "Lot6",
+    "83f4ec0b": "Stunt",
+    "84d429ac": "Stunt",
+    "8544f3fa": "Gang operation slot",
+    "85458502": "Stunt jump group",
+    "85690151": "Discovery category",
+    "85d18b51": "Stunt: Land the jump with your partner using a stolen vehicle",
+    "863e76c7": "Righto Cash & Carry",
+    "866a9e0c": "Stunt",
+    "867e1133": "Tactical Caddy",
+    "868114d4": "Stunt",
+    "871abcb8": "Rosé Wine",
+    "8749544a": "DriveShaft Youga",
+    "87501c2a": "Unique kit",
+    "8765a4a1": "Smush! Ganado",
+    "877ce24c": "Wagyu Gold Leaf Burgers & Champagne",
+    "8805a4d0": "WHS - Port Gellhorn",
+    "88330501": "Stunt jump",
+    "88452936": "Tenebrae arcade game",
+    "885bc2a2": "Thongs of Praise",
+    "88c0d82a": "The Savannah Restaurant & Bar",
+    "88dc07a7": "Unique kit",
+    "89b295d6": "Stunt",
+    "89baad39": "Tenebrae arcade game",
+    "8a528867": "Race",
+    "8a5430cf": "Cheshire Rebel",
+    "8a9336ac": "Stunt",
+    "8ace237e": "Discovery category",
+    "8b30431d": "Discovery category",
+    "8b356a9c": "Golf hole",
+    "8b9c1610": "Zenith at the Y Hotel",
+    "8bd29649": "Unique kit",
+    "8bd2aa53": "Discovery category",
+    "8bd907e9": "Soy Boy Gelato",
+    "8bf1e0de": "Key Lento Candy",
+    "8c15816f": "Azalea Street Blazer",
+    "8c9bb4ab": "Meditation spot",
+    "8cc0951b": "Pizza Pete",
+    "8cd6ecfa": "Pineapple Juice",
+    "8d42de3f": "Challenge category",
+    "8d977ebb": "Stunt",
+    "8dc8c123": "Discovery category",
+    "8deee3cd": "Alpha Sports - Ocean Beach",
+    "8e053b2a": "Stunt: Land the jump using a law enforcement vehicle with the siren on",
+    "8e0937f5": "Discovery category",
+    "8e0d0bd2": "Stunt",
+    "8e6916f5": "Stunt",
+    "8e6abbbe": "She's All That Blista",
+    "8ed57340": "Stunt: Land the jump using a personal vehicle",
+    "8f0fd7f0": "Ajax Gym Poolside Bar",
+    "8f842006": "Dirt Rocket Zombie Bobber",
+    "8ff13393": "Tenebrae arcade game",
+    "90190435": "Discovery category",
+    "903454c4": "Key Lento Yard Sale",
+    "9040ae2e": "Stunt jump",
+    "9091783d": "Stunt: Land the jump using a vehicle from the Vans category",
+    "90c3765c": "Emerald Springs Country Store",
+    "9129d639": "Burning Cypher",
+    "912b3d8f": "Stunt",
+    "9132e266": "Meditation spot",
+    "91837c54": "Chihuahua Hotdogs - Waxman Island",
+    "91e23d92": "La Parrilla Cubana",
+    "9249b6f6": "Beach Rose Apartments Poolside Bar",
+    "92772724": "Honeycomb Emerus",
+    "92853ecf": "Sweet Releaf",
+    "92ec799f": "Stunt jump",
+    "933828f9": "Race",
+    "93b474d6": "Stunt",
+    "93d47bc9": "Stunt",
+    "944b917c": "Stunt: Land the jump using a stolen vehicle",
+    "951f3006": "Golf hole",
+    "958ea035": "Stunt: Land the jump over a motorhome",
+    "959456db": "Orange Juice Stall",
+    "95953e01": "Stunt",
+    "959544ac": "Race",
+    "95ae3114": "Stunt",
+    "961640d5": "Juice Stall",
+    "968b33a9": "Race",
+    "969dfe31": "Unique kit",
+    "96c501bf": "Golf hole",
+    "96ceebce": "Stunt: Land the jump over the abandoned barn",
+    "96f0c196": "Tenebrae arcade game",
+    "9717e189": "Ferruccio Tucci - Decor District",
+    "973cc978": "Stunt",
+    "97470e64": "Lucciano's",
+    "976ea50d": "Stunt: Land a backflip",
+    "9789190a": "Fatstaks Dubsta",
+    "97f2e8d3": "Discovery category",
+    "98100555": "Stunt",
+    "984d3e15": "Stunt",
+    "98981d83": "Lemonade",
+    "98a297ba": "Time Jackers Rewind arcade item",
+    "99f63944": "Nightlight Schafter",
+    "9a614ff8": "Stunt",
+    "9a6fa054": "Unique kit",
+    "9a82cdb1": "Tenebrae arcade game",
+    "9a94a4aa": "Rico Huxley Hotels Rooftop Bar",
+    "9ad1c50d": "Guarapo",
+    "9b0e2588": "Gibson Brothers Bank",
+    "9bf8f077": "Donk Boomazoom",
+    "9c38a86b": "Thrillbilly Mud Club Bar",
+    "9c5a4c65": "Tenebrae arcade game",
+    "9c63a76d": "Stunt jump",
+    "9cfd1970": "Ocean Pearl CB69",
+    "9d21f05d": "La Cabine",
+    "9d2d2556": "Dante's Vitello",
+    "9d4d1a7f": "Stunt jump",
+    "9d8ef090": "Shiners Leonida - Downtown",
+    "9daf7626": "Unique kit",
+    "9dd99902": "Stunt: Par Time Beaten",
+    "9ddd0a6e": "Unique kit",
+    "9e283742": "The Pier Hotel Poolside Bar",
+    "9e2d607e": "Stunt",
+    "9e5cf14b": "Stunt",
+    "9e7aec30": "Effluvia",
+    "9e8cd385": "Tenebrae arcade game",
+    "9edfcc01": "Stunt: Par Time Beaten",
+    "9ef3195e": "Discovery category",
+    "9f0fc47c": "Unique kit",
+    "9f3a1d68": "The Hog House Bar",
+    "9f7b5075": "Ambrosia Raceway Park Bar",
+    "9f9d5ccd": "Chumbox Seafood",
+    "9fbb8d0f": "Cotton Candy Devanity",
+    "9fcfcdb7": "Timed stunt",
+    "a01e3b91": "Fruit Outlet Walton",
+    "a0cfdd13": "Meditation spot",
+    "a0f63cea": "Bread",
+    "a12c7e4e": "Capri Classic",
+    "a15322a7": "Unique kit",
+    "a157be14": "Ferruccio Tucci - Ocean Beach",
+    "a1613b42": "Blue Drake Penumbra",
+    "a17a84c9": "Stunt: Land the jump on Interstate 97",
+    "a18dfe8c": "Rideout Customs",
+    "a1d16713": "Stunt: Land the jump using a Vapid Marshall",
+    "a1e55f8e": "Tenebrae arcade game",
+    "a1fa81f9": "Meteor Duster",
+    "a2181f36": "Unique kit",
+    "a2af9359": "Unique kit",
+    "a2d09ceb": "Riverbank Waterside Bar",
+    "a2ee4924": "Stunt",
+    "a3088621": "Meditation spot",
+    "a3a46531": "Stunt",
+    "a3a6e7c7": "La Medusa",
+    "a48faacf": "Jamaican Patty",
+    "a4c5cb84": "Stunt",
+    "a506a081": "Collectible set",
+    "a50cdd12": "Hotel Valetta Poolside Bar",
+    "a57a8e77": "Manatee's Rest",
+    "a5aef8d8": "Stunt: Land the jump over the lower rooftop with a 4-star wanted level",
+    "a5b8dcbf": "Stunt: Par Time Beaten",
+    "a5ea3d46": "Emperor",
+    "a5f07d52": "Unique kit",
+    "a5fc669a": "Oubliette Coquette",
+    "a63c9cbe": "Stunt",
+    "a6678999": "Cherry Popper Boxville",
+    "a6bc8c2f": "Three Sheets Liquor",
+    "a6d60f50": "Chido! - Stockyard",
+    "a703f269": "Unique kit",
+    "a80211b2": "Unique kit",
+    "a829a502": "The Baker's Rack",
+    "a85c4039": "Rico Huxley Hotels Poolside Bar",
+    "a8a66062": "Hollow Earth Stall",
+    "a8afbecf": "Gold Scarab Windsor",
+    "a90176a3": "Stunt",
+    "a91d7c20": "Stunt: Land a backflip through the Black Holes sign",
+    "a9382b16": "Crastenburg Hotel Poolside Bar",
+    "a9710164": "Race",
+    "a973392d": "Druthers State Bank",
+    "a9d97c52": "Stunt",
+    "aa203560": "Rum and eCola",
+    "aa2412b9": "Shrimp and Save Shifter",
+    "aa806dac": "Tenebrae arcade game",
+    "aa87c1c9": "Rudolph Tao",
+    "aa8ce8ca": "Tenebrae arcade game",
+    "aaacf0cd": "Meditation spot",
+    "aad55c3d": "Race",
+    "ab1ad20a": "Unique kit",
+    "ab20f637": "Stunt: Land the jump going over 80kph",
+    "ab43ea3c": "Tenebrae arcade game",
+    "abaeb24c": "Stunt",
+    "abb05d24": "Golf hole",
+    "abbc1708": "Stunt",
+    "abd55d72": "Golf hole",
+    "abdc7b7b": "Muckspreader Bandito",
+    "abe35ea2": "Stunt jump group",
+    "abfc87e8": "Time Jackers Rewind arcade item",
+    "ac079cff": "Sugar Hook'd",
+    "ac47fdc5": "Milk King - Ocean Beach",
+    "ac584927": "Unique kit",
+    "ac8494b7": "Discount Sunglasses",
+    "ac9d92d1": "Stunt",
+    "acc5c529": "Discovery category",
+    "ad78ec06": "Coffee Stall",
+    "adbd45ed": "Unique kit",
+    "adeae663": "Discovery category",
+    "adfa3106": "Stunt: Land the jump using a vehicle from the Pickups category",
+    "ae2f6d34": "Finns Reclaimer",
+    "ae8b9add": "Nate's Bar",
+    "aec7c278": "Stunt: Land the jump on West Royale Street",
+    "aefb8ba2": "Stunt",
+    "af1c78ce": "Stunt",
+    "af3bc026": "AJAX GYM DELI/CAFE",
+    "af5144f5": "Stunt",
+    "af71f266": "Immortal BMX",
+    "af8a7ea8": "Home Bar",
+    "afab26e8": "Challenge category",
+    "afd9761e": "Tenebrae arcade game",
+    "afecf08b": "Tipsy Palms Beach Bar",
+    "b0196546": "Stunt jump",
+    "b027188a": "Stunt",
+    "b02e1560": "Stunt",
+    "b06b6dd0": "Homeslice - Downtown",
+    "b099e9cb": "Stunt",
+    "b0b9812d": "Stunt: Land the jump going over 64kph using a yellow taxi",
+    "b0bf6723": "Stunt",
+    "b0db3705": "Chihuahua Hotdogs - Grassrivers",
+    "b1315f87": "Pussycat Mammatus",
+    "b141812b": "Whisler Motorsport",
+    "b18664dc": "Stunt",
+    "b18f7182": "Punk Putter Caddy",
+    "b1aed06b": "The Emerald Rooftop Bar",
+    "b214522d": "Stunt",
+    "b246908b": "Challenge category",
+    "b2660dd9": "Florence & Co.",
+    "b275fd85": "Unique kit",
+    "b28a4ecb": "Anarchist Dominator",
+    "b2a427ab": "Beach Club Cafe",
+    "b2c82bf7": "Dunk's Bar",
+    "b2d352b0": "Stunt",
+    "b2f2922d": "Bareback Bronc BBQ",
+    "b31668b1": "Stunt: Land the jump inside the LPL parking lot",
+    "b34a29b2": "Discovery category",
+    "b3b0bab3": "Stunt: Land the jump using a stolen Vapid Dominator GT",
+    "b4138891": "Redshaw's General Store",
+    "b4266550": "Stunt",
+    "b448a8a1": "Meditation spot",
+    "b4636c65": "Stunt",
+    "b4fe83c0": "Tenebrae arcade game",
+    "b5185308": "Speedy Boomazoom",
+    "b5435cae": "Stunt: Chain both jumps from Sixth & Harper to Ocean Beach Plus",
+    "b5e2a933": "Sunrise Emperor",
+    "b5fbda3e": "Unique kit",
+    "b60120ef": "Stunt jump",
+    "b626d016": "Stunt: Land the jump over the bridge",
+    "b637068f": "Revolutionary Azure",
+    "b65abcdc": "Stunt",
+    "b6854c5f": "Island Dreams Boat Charters",
+    "b6c94406": "Collectible set",
+    "b7a66c81": "Stunt: Land the jump going over 80kph with a 3-star wanted level",
+    "b7aecd0d": "Stunt jump group",
+    "b7bc87ce": "Stunt",
+    "b7c3d411": "Stunt",
+    "b7c47a8a": "Stunt",
+    "b7c942f8": "GILF Windsor",
+    "b7d2ed87": "Unique kit",
+    "b7ef1a57": "Westbound Azure",
+    "b7f4eb23": "Unique kit",
+    "b852dc90": "Naughty Boy Airboat",
+    "b8530947": "Blood Fever Sovereign",
+    "b85fd62e": "Stunt: Land the jump over the fishing hut",
+    "b8cca887": "Stunt",
+    "b9696e72": "Ferruccio Tucci - Capri",
+    "b98006b8": "Tenebrae arcade game",
+    "b9dffa52": "Race",
+    "b9f3f9ab": "Golf hole",
+    "ba083fa7": "Unique kit",
+    "ba18f9f9": "Golf hole",
+    "ba1e9b50": "Race",
+    "ba2d8fce": "Meditation spot",
+    "ba78a15f": "Stunt: Chain both jumps on Key Lento Bridge",
+    "ba8c8e0e": "Peacock Sovereign",
+    "badb3347": "Stunt",
+    "bb32540e": "Anakala Sam's",
+    "bb5262b2": "Slinger - Tequesta",
+    "bb95d6db": "Stunt",
+    "bc221e68": "Stunt",
+    "bc6ebba5": "Race",
+    "bc93f723": "Jeudy's Restaurant",
+    "bce8b8d8": "Stunt",
+    "bd4d04b3": "Jeb's Snack Bar",
+    "bd646822": "Discovery category",
+    "bd702c0a": "Stunt",
+    "bd923a5b": "Stunt: Land the jump going over 112kph using a vehicle from the Muscle category",
+    "bdbba483": "Discovery category",
+    "bdcf6458": "Vegan Burger",
+    "be559d13": "Stunt jump",
+    "be5c031b": "Stunt",
+    "be61ac82": "Stunt: Land the jump with your partner",
+    "bec111cb": "Stunt",
+    "beffab5d": "Unique kit",
+    "bf432176": "Chameleon Elegy",
+    "bf54853b": "Race",
+    "bf96c584": "Stunt jump",
+    "bfcc5995": "The Banana Hole",
+    "bff78e0c": "Stunt",
+    "c00e35e4": "Cone Castle",
+    "c029c6fd": "Blade",
+    "c02d017c": "Stunt",
+    "c0333875": "White Wine",
+    "c042f50f": "Lennie's Diner",
+    "c1642d0e": "Drifter Elegy",
+    "c1c1e7e8": "Third Eye Youga",
+    "c1c2b33a": "Venomous Marshall",
+    "c257f96f": "Stunt",
+    "c275cc10": "Stunt",
+    "c2f60698": "Nugget Boomazoom",
+    "c37fa272": "Meditation spot",
+    "c38c9fc4": "Tenebrae arcade game",
+    "c3c60a66": "Re:Pear",
+    "c3e3f933": "Timed stunt",
+    "c4513279": "Flamingo Bobcat",
+    "c46acf92": "Lowrider Caddy",
+    "c46da14f": "Margherita Pizzas & Rum Runners",
+    "c4cf404b": "El Rincon Notorio Restaurant",
+    "c4faeec7": "Stunt: Land a front flip while listening to Symphony FM",
+    "c5045e3d": "Golf hole",
+    "c5540659": "The Metro Snack Bar",
+    "c55a915d": "Sandblasted Cliffhanger",
+    "c5c1cfcf": "The Chomp Stop",
+    "c5c83d4d": "Blue Silk Walton",
+    "c5d926c6": "Stunt",
+    "c60d5f39": "Hung Carbon RS",
+    "c66fc8a4": "Stunt: Land the jump using a personal vehicle",
+    "c670813c": "Stunt: Land your jump over a metro train",
+    "c67f51f8": "Cousin Carlo's Akane",
+    "c68b69bd": "Stunt: Par Time Beaten",
+    "c6b07af5": "Pink Licorice Astron",
+    "c6db2963": "Stunt: Chain both jumps by the Waste Transfer Services",
+    "c7833a34": "Monster Futo",
+    "c7a54f5a": "Meditation spot",
+    "c7cd04f0": "Challenge category",
+    "c7d2f575": "Stunt",
+    "c7e86a75": "Dr Froogal",
+    "c7f161b9": "Silver Bullet Mallard",
+    "c80b936b": "Seafoam Picador",
+    "c80fa3d7": "Tenebrae arcade game",
+    "c82e2dbe": "Discovery category",
+    "c83e9fc3": "Donk Verus",
+    "c84cb7ac": "Race",
+    "c85c8052": "Race",
+    "c8aafbb3": "Unique kit",
+    "c8dc08fd": "Stunt",
+    "c91a1358": "Unique kit",
+    "c952ab2a": "Unique kit",
+    "c96a728e": "Stunt",
+    "c9ef827f": "Pay 'n' Spray - Waxman Island",
+    "c9f639bb": "Grand Majestic Champagne Bar",
+    "c9ff270b": "Street Art Squalo",
+    "ca6b1a16": "Unique kit",
+    "ca79e01f": "Stunt",
+    "ca7bc3d0": "Candyman Scorcher",
+    "caa25669": "Stunt group",
+    "caf0b658": "Stunt",
+    "cb0cdade": "Stunt",
+    "cb262fb4": "Stunt: Land the jump with distance over 107m",
+    "cb3a9fd8": "Booty Bang Cavalcade",
+    "cb9699fa": "Discovery category",
+    "cbcf59dd": "Dutch Courage",
+    "cc06388d": "Adventure Golf Desk Deli",
+    "cc3d67f4": "Pay 'n' Spray - Ocean Beach",
+    "cc7c6b7c": "Home Grown Produce",
+    "cc840dfc": "Chicky's Tiki Bar",
+    "ccac12a8": "Stunt jump",
+    "ccb3c3d9": "Stunt",
+    "cccfb24a": "Tenebrae arcade game",
+    "cd240fa5": "Stunt: Par Time Beaten",
+    "cd300831": "Stunt",
+    "cd3a5d4b": "Glacier Erode",
+    "cd74a2d4": "Stunt",
+    "cd8a21a6": "Race",
+    "cf0e1445": "Stunt",
+    "cf3fa435": "Xero Food Mart - Buckskin Swamp",
+    "cf5fc9c5": "Stunt jump",
+    "cf606978": "Slinger - Downtown",
+    "cf647986": "Pay 'n' Spray - Waning Sands",
+    "cf858236": "Stunt",
+    "cfda467b": "Stunt jump group",
+    "d093870d": "Stunt: Chain both jumps from 7777 Ocean Beach to the Nolan Center while listening to Honey FM",
+    "d0a2e0e5": "Alpha Bison",
+    "d1047324": "Stunt",
+    "d146b65b": "Dale's Shopwell",
+    "d14b81ab": "Stunt: Land the jump using a yellow taxi",
+    "d18f5b9a": "Stunt group",
+    "d192446b": "Stunt jump",
+    "d1f3fab5": "Stunt jump",
+    "d1f68892": "Stunt: Land the jump using a stolen vehicle",
+    "d22a3a86": "Stunt",
+    "d28cd5fa": "Fast Cash",
+    "d2cade3c": "Stunt: Par Time Beaten",
+    "d37218a0": "Stunt",
+    "d4124e89": "Stunt: Land the jump with your partner",
+    "d482fd85": "Stunt",
+    "d4d55ddb": "Discovery category",
+    "d4e77e1f": "Battler Picador",
+    "d4f5105d": "Stunt jump",
+    "d4fbabc6": "Zotico's",
+    "d50f585e": "Soaring Phoenix",
+    "d51cefaa": "Uncle Jack's Liquor - Bayside",
+    "d52e7e79": "Mr Enigma Diet Soda",
+    "d56dbb7d": "Stunt",
+    "d593dc9e": "Cross My Heart Tattoos",
+    "d5cf9d99": "Stunt: Land the jump using a convertible with the roof down",
+    "d6034104": "Xero Food Mart - Southside",
+    "d62e9f2a": "Stunt",
+    "d62ec2ce": "Bunch Farms Country Store",
+    "d675a6d4": "Alpha Sports - Waning Sands",
+    "d693412e": "Gator Shack Bison",
+    "d6b6df87": "Stunt: Land the jump going over 160kph",
+    "d6e5c34f": "Endzone - Downtown",
+    "d6e83e46": "Shiners Leonida - Waning Sands",
+    "d70a17ed": "Stunt",
+    "d7118077": "Port Gellhorn Yard Sale",
+    "d75e295d": "Stunt",
+    "d7c0919d": "Unique kit",
+    "d7c5bf8c": "Cellerica Caddy",
+    "d88ca927": "Race",
+    "d8b03e72": "Unique kit",
+    "d8e4c177": "Stunt",
+    "d8fb92df": "Dot Matrix Dibnah",
+    "d915651a": "Pop Art Cypher",
+    "d92038c4": "Stunt",
+    "d935cb32": "Stunt jump",
+    "d93a081b": "Stunt",
+    "d9864cce": "Stunt: Land the jump using a personal vehicle",
+    "da987e69": "RON Stop'N'Snack - Bayside",
+    "dbdefd6c": "Eris",
+    "dc4de70d": "Race",
+    "dc573b3e": "Stunt: Chain both jumps on Saltrock Bridge",
+    "dcbcc23e": "Stunt",
+    "dcc2b4ef": "Stunt: Land the jump going over 120kph",
+    "dcda525f": "Tenebrae arcade game",
+    "dce8433f": "Acid Youga",
+    "dd118bda": "The Toss Spot - Decor District",
+    "dd33fa48": "Stunt",
+    "dd7a21bf": "Stunt",
+    "dd92b1c5": "Stunt",
+    "dd990f6a": "Golf hole",
+    "de18c1db": "Unique kit",
+    "de759e4a": "Stunt",
+    "de99b389": "Stunt",
+    "deafa80c": "Unique kit",
+    "dede6f51": "Mud Club Auto Repair",
+    "df13d6ac": "Stunt: Land the jump over a train using a law enforcement vehicle",
+    "df26d810": "Tenebrae arcade game",
+    "dfb782a4": "Xero Food Mart - Waning Sands",
+    "dfed72ca": "Stunt",
+    "e083e71f": "Unique kit",
+    "e16e9528": "Stunt: Land the jump on the opposite train tracks",
+    "e1a4f886": "Ghost Cruiser",
+    "e2244e3d": "Stunt: Chain both jumps in the National Park Trail",
+    "e24ba0d2": "Stunt jump",
+    "e265a47d": "Alderney Joe's - Salton",
+    "e2b74c00": "Race",
+    "e3229ce3": "Mojito Tempesta",
+    "e3842ff1": "Stunt",
+    "e3c3b1db": "Stunt",
+    "e41c3216": "Stunt",
+    "e429fd09": "Pith Heads",
+    "e45b9e4d": "Royal Sanchez",
+    "e4a8586c": "Booty Bang Nimbus",
+    "e5255b62": "Produce Stall",
+    "e5780132": "Leroy's",
+    "e5f6cd18": "Partytime Caddy",
+    "e5f75fa6": "Tenebrae arcade game",
+    "e77e6a8c": "Key Lento Iced Tea",
+    "e7b926b1": "Stunt",
+    "e7c3b9a5": "Unique kit",
+    "e7db6b29": "Meditation spot",
+    "e803b343": "Robusta Coffee House",
+    "e8689239": "Unique kit",
+    "e88da75d": "Grassrivers Cafe & Deli",
+    "e911179b": "Rocket Slamvan",
+    "e95c6021": "Bullion Gauntlet",
+    "e98e410c": "Stunt jump",
+    "e9bf7da0": "Race",
+    "e9d8676c": "Wine",
+    "e9e04003": "Ferruccio Tucci - Ocean Beach",
+    "e9f95df9": "Lombank - Ocean Beach",
+    "ea10142f": "Meditation spot",
+    "ea384fd4": "Discovery category",
+    "eaa6da44": "Burger Shot - Ocean Beach",
+    "eb2dff92": "A&L Surf Mart",
+    "eb2efa41": "Stunt",
+    "eb43741f": "Volcano Coffee Co. - Downtown",
+    "eb5090fa": "DIY Chavos",
+    "eb670059": "Stunt",
+    "eb73d48f": "Dragonfly Volatus",
+    "ebc5ec72": "Stunt: Land the jump going over 112kph and land a backflip",
+    "ec0dafbb": "Unique kit",
+    "ec6dd54a": "Millionaire BMX",
+    "ecd5c9f9": "Race",
+    "ecf905f1": "Tequesta East Bar",
+    "ed0f8a63": "The Steel Drop",
+    "ed282625": "Sugar Shack",
+    "ed5a8256": "Stunt: Par Time Beaten",
+    "ed6cf49c": "Tenebrae arcade game",
+    "ed77126c": "Stunt group",
+    "ed92e987": "Pizza",
+    "ee05b1a1": "Pharaoh Sanchez",
+    "ee17db65": "Discovery category",
+    "ee50908e": "Stunt: Land the jump with your partner using a personal vehicle",
+    "eeb29300": "Unique kit",
+    "eec4fc57": "Thrillbilly Mud Club Drinks Tent",
+    "ef0aedec": "Stunt",
+    "ef14f6d4": "Tenebrae arcade game",
+    "ef59988d": "Kosher Jerky",
+    "ef6c7c1e": "Stunt: Land the jump using a Grotti Cheetah while listening to Vice City FM",
+    "ef89c2af": "Stunt",
+    "f043d880": "Unique kit",
+    "f04e0f5c": "Stunt",
+    "f0791fb8": "Unique kit",
+    "f07b85e8": "Timed stunt",
+    "f1133594": "Nola - Ocean Beach",
+    "f13a3748": "Citrus Ganado",
+    "f1508669": "Unique kit",
+    "f1e8faa4": "Stunt",
+    "f1f006bd": "Stunt jump group",
+    "f2756387": "Stunt",
+    "f2b32a8f": "Discovery category",
+    "f2f6f630": "Race",
+    "f3608310": "Endzone - Washington Beach",
+    "f3939953": "Getaway Grouse",
+    "f3f80730": "Stunt",
+    "f426f69e": "Stunt",
+    "f4402009": "Stunt",
+    "f472b57b": "Chihuahua Hotdogs - Salton",
+    "f47383d1": "Party Girl Penumbra",
+    "f55db7a2": "Darkling Dominator",
+    "f588cce5": "Alpha Sports - Ocean Beach",
+    "f5bb8e22": "Stunt",
+    "f5d004cf": "Challenge category",
+    "f5edcabf": "Discovery category",
+    "f5f2dfe7": "Timed stunt",
+    "f600aec8": "Race",
+    "f631d500": "Unique kit",
+    "f6a84189": "Tormentor Street Blazer",
+    "f6d0e96e": "Stunt",
+    "f6dd8917": "Stunt",
+    "f6e4d4be": "Stunt",
+    "f780caa4": "Stockyard Speedshop",
+    "f7bc6981": "Stunt",
+    "f7c2d2ad": "Unique kit",
+    "f8008cf3": "Stunt: Par Time Beaten",
+    "f84f55df": "Crystal Beach Club Outdoor Bar",
+    "f8a90741": "Unique kit",
+    "f8b13f4b": "Flower Child Woodland",
+    "f97f47ca": "Stunt: Land your jump over a boat",
+    "f9da6b9d": "Unique kit",
+    "f9f87031": "Stunt jump",
+    "fa0ede68": "Stunt: Land the jump on Interstate 35",
+    "fa30b568": "Stunt",
+    "fa3d2fd7": "Challenge category",
+    "fa3ff29b": "Stunt",
+    "fa94d6c5": "Stunt: Chain both jumps by the Waste Transfer Services",
+    "fab575e7": "COASTAL AUTO CARE",
+    "faba755b": "DriveShaft Gauntlet",
+    "faf10e3f": "Annabelle Hotel Champagne Bar",
+    "fb625129": "Tap-Tap Walton",
+    "fbbcc305": "Leonida Point Champagne Bar",
+    "fbc312fd": "Vapid Dominator Buggy",
+    "fc00abce": "Stunt",
+    "fc237a04": "Race",
+    "fc6ee4fe": "Lucky Longhorn",
+    "fccf9242": "Stunt",
+    "fd08fdf5": "Emerald Zombie Bobber",
+    "fd0d78a2": "Glitterbomb APOC",
+    "fd35e4aa": "Unique kit",
+    "fd706141": "Fate's Brew",
+    "fdc63d86": "Venturas BLVD Elegy",
+    "fe2bd295": "Stunt",
+    "fe4d1730": "Popsicle",
+    "fec8e89f": "Stunt: Par Time Beaten",
+    "fede7f1d": "Tamarro Bar",
+    "feef3372": "Stunt",
+    "fef736ed": "DriveShaft Banshee",
+    "ff2e2530": "Burgers, Fries, and Shakes",
+    "ff38c8ad": "Unique kit",
+    "ff57b260": "Stolen Valor 300-H",
+    "ff679a4b": "Blazed Burgers",
+    "ff7f818a": "Race",
+    "ffa456e0": "Stunt",
+    "fff5c79a": "Mud Crasher Rancher"
+  },
+  "regions": {
+    "ded56fd9": "Abismo Key",
+    "7c331e5d": "Ambrosia",
+    "3e87e216": "Belpoint",
+    "cd4716bd": "Belville",
+    "391f98c4": "Bobcat Key",
+    "ed7d8ec8": "Bonanza",
+    "078e106c": "Buckskin Swamp",
+    "4fbd2782": "Capri",
+    "0b8d34d9": "Corsair Key",
+    "507f928e": "Crude Islands",
+    "a8f27383": "Draper Island",
+    "17b47bc6": "East Lummox County",
+    "9e851ab5": "Emerald Springs",
+    "fd8fca46": "Featherstone Islands",
+    "ea4e29fd": "Frampton Islands",
+    "da3baf92": "Frogswater",
+    "5e9b9f76": "Gellhorn",
+    "594a3502": "Grassrivers",
+    "98e72fd5": "Grayson",
+    "d07be7e5": "Hamlet",
+    "06e05c4b": "Hyde Island",
+    "e1a9ea46": "Kalaga",
+    "1265dbe3": "Kelly County",
+    "eedd0b38": "Key Lento",
+    "efcf44b3": "Leonard County",
+    "55329dd9": "Little Hardin Island",
+    "264f72ad": "Lummox County",
+    "3f961e26": "Manifest Canyon",
+    "f516f56d": "Mariana County",
+    "8fed0e6d": "Maroon Key",
+    "290261ad": "Mile Zero Air Station",
+    "ab6f999e": "Millport",
+    "934fb564": "Moreau",
+    "d47916d2": "North Kelly County",
+    "f644df84": "North Leonard County",
+    "06a92cee": "North Mariana County",
+    "ed27eeb4": "Permit Keys",
+    "eacf7df7": "Port Gellhorn",
+    "043fcfc9": "Richard Barebone National Park",
+    "ace4a350": "Riquezas Keys",
+    "415e35d6": "Saint Attaway Islands",
+    "abd717c3": "Sandbars",
+    "ecf8f604": "Shoeless Keys",
+    "f2419c98": "South Kelly County",
+    "6ad3a80e": "South Leonard County",
+    "cdc7967f": "South Vice-Dale County",
+    "ac9a97bb": "South West Lummox County",
+    "c35db71d": "Southwind",
+    "6f6fc62e": "VCIA",
+    "19d1f577": "Vice Beach",
+    "3d22d248": "Vice City",
+    "9b26e4a2": "Vice-Dale County",
+    "4b7b641a": "Waning Sands",
+    "2d5a9574": "Watson Bay",
+    "56f8964b": "West Vice-Dale County",
+    "c27a272e": "Wild Hog Point",
+    "e3b082b9": "Zephyr Islands"
+  }
+}

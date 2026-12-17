@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.local/
+.cache/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
+.env*
+!example.env
+# Story saves, transfer archives, personal backups and PS5 autosaves stay private.
+[Ss][Aa][Rr][Cc][0-9][0-9][0-9][0-9]*
+[Mm][Ee][Mm][Oo][Rr][Yy].[Dd][Aa][Tt]
+*.sav
+*.jsav
+*.zip
+leonida-backup-*.json
