@@ -51,6 +51,14 @@ export function Settings({
           Progress, personal pins and routes stay in this browser. Export a backup to move them to another
           device. Reset keeps your pins and route.
         </p>
+        {import.meta.env.PROD && /^https?:$/.test(location.protocol) && (
+          <p>
+            <a href="./index.html" download="Leonida-Atlas-Offline.html">
+              Download the offline map
+            </a>
+            . The HTML file starts with an empty checklist. Restore a map backup to bring your progress along.
+          </p>
+        )}
         <div className="section-label">Importing a save</div>
         <p>
           Choose the decrypted ZIP, individual SARC files or memory.dat. Use Compare saves to see new finds
@@ -59,7 +67,14 @@ export function Settings({
         </p>
         <p>
           Icons, street imagery, location photos and optional wildlife positions load from public map servers.
-          Switch to Roads to use the bundled street network.
+          These requests can reveal the area you’re viewing. Switch to Roads to use the bundled street
+          network.
+        </p>
+        <p>
+          <a href="https://github.com/Steez-47/better-interactive-vi#readme" target="_blank" rel="noreferrer">
+            Map guide and source on GitHub
+          </a>
+          . Keep your saves and map backups out of public issues.
         </p>
         <div className="credits">
           <div className="section-label">Credits</div>

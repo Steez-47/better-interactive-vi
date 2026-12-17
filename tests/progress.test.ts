@@ -130,6 +130,17 @@ test('portable road graph supports curved road routes and disconnected water seg
   assert.equal(graph.route([a, a]).distance, 0)
 })
 
+test('the public build rejects private data, duplicate seeds and missing placeholders', async () => {
+  const { assertPublicHtml, embedReport } = await import('../scripts/embed')
+  const template = readFileSync('index.html', 'utf8')
+  assertPublicHtml(template)
+  assert.throws(() => assertPublicHtml(embedReport(template, read(time, [1]))), /empty seed/)
+  assert.throws(() => assertPublicHtml(template + template), /empty seed/)
+  assert.throws(() => assertPublicHtml('<html></html>'), /empty seed/)
+  for (const id of ['atlas-icons', 'atlas-overview'])
+    assert.throws(() => assertPublicHtml(template + `<script id="${id}">data</script>`), /Private map/)
+})
+
 test('the personal build embeds only the selected report and preserves unusual filenames as text', async () => {
   const { embedReport } = await import('../scripts/embed')
   const template = readFileSync('index.html', 'utf8')

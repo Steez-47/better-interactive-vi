@@ -12,7 +12,9 @@ playwright-report/
 # Story saves, transfer archives, personal backups and PS5 autosaves stay private.
 [Ss][Aa][Rr][Cc][0-9][0-9][0-9][0-9]*
 [Mm][Ee][Mm][Oo][Rr][Yy].[Dd][Aa][Tt]
-*.sav
-*.jsav
-*.zip
+*.[Ss][Aa][Vv]
+*.[Jj][Ss][Aa][Vv]
+*.[Zz][Ii][Pp]
+*.pmtiles
+Leonida-Atlas*.html
 leonida-backup-*.json

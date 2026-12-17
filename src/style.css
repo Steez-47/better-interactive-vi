@@ -1633,7 +1633,7 @@ dialog::backdrop {
 .credits p {
   font-size: 11px;
 }
-.credits a {
+.settings a {
   color: var(--soft);
 }
 .credits summary {
@@ -2157,7 +2157,7 @@ dialog::backdrop {
   .brand strong {
     font-size: 23px;
   }
-  .brand svg {
+  .brand img {
     width: 41px;
   }
   .brand small {

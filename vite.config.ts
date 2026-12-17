@@ -6,6 +6,7 @@ import { viteSingleFile } from 'vite-plugin-singlefile'
 // produced separately, so the public build never reads local save data.
 export default defineConfig({
   base: './',
+  publicDir: false,
   assetsInclude: ['**/*.gz'],
   plugins: [react(), viteSingleFile()],
   build: { target: 'es2022', assetsInlineLimit: 10_000_000, reportCompressedSize: false },
@@ -17,9 +18,11 @@ export default defineConfig({
         '**/.git/**',
         '**/.local/**',
         '**/.cache/**',
-        '**/*.zip',
-        '**/SARC*',
-        '**/memory.dat',
+        '**/*.{[zZ][iI][pP],[sS][aA][vV],[jJ][sS][aA][vV],pmtiles}',
+        '**/[sS][aA][rR][cC][0-9][0-9][0-9][0-9]*',
+        '**/[mM][eE][mM][oO][rR][yY].[dD][aA][tT]',
+        '**/Leonida-Atlas*.html',
+        '**/leonida-backup-*.json',
       ],
     },
   },

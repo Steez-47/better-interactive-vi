@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import logo from '../../assets/icon.svg?inline'
 import { artwork, artworkUrl } from '../map/artwork'
 import { symbolFor } from '../map/symbols'
 import {
@@ -156,26 +157,7 @@ export function LayerIcon({
 export function Brand() {
   return (
     <div className="brand">
-      <svg viewBox="0 0 52 46" width="50" height="44" aria-hidden="true">
-        <defs>
-          <linearGradient id="sun" x1="0" x2="0" y1="0" y2="1">
-            <stop stopColor="#ffd185" />
-            <stop offset=".42" stopColor="#ff927c" />
-            <stop offset="1" stopColor="#fb538b" />
-          </linearGradient>
-          <clipPath id="disc">
-            <circle cx="26" cy="23" r="21.5" />
-          </clipPath>
-        </defs>
-        <g clipPath="url(#disc)" fill="url(#sun)">
-          <path d="M2 0H50V21H2ZM2 22.5H50V26H2ZM2 28H50V31H2ZM2 33H50V36H2ZM2 38.5H50V41H2ZM2 43H50V46H2Z" />
-        </g>
-        <path
-          fill="#101620"
-          d="M12 42Q22 30 23 15Q18 18 15 25L15 21 13 23Q13 16 21 13Q15 12 7 16L10 13H8Q14 7 23 11Q24 5 32 4L30 6 33 6Q26 8 25 12Q34 8 40 15L36 14 37 17Q31 13 26 14Q34 17 33 26L30 23 30 26Q28 20 25 16Q25 34 19 44Z"
-        />
-        <path fill="#ff789c" d="M0 43 18 39l15 2 18-3-14 6-17-2z" />
-      </svg>
+      <img src={logo} width="50" height="44" alt="" />
       <div>
         <strong>
           LEONIDA <em>ATLAS</em>

@@ -96,7 +96,7 @@ export function SaveBanner({
         </span>
         <span>
           <strong>Import PS5 save</strong>
-          <small>Drop a decrypted ZIP or save here</small>
+          <small>Decrypted ZIP or save · No upload</small>
         </span>
         <ChevronRight size={17} />
       </button>
